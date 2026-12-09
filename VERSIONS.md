@@ -73,5 +73,5 @@ buster:
 ## Version scheme
 
 `<upstream>-<sury-revision*1000+1>~<dist><BUILD_ID>` where `BUILD_ID` is
-the GitHub run number - rebuilt versions stay monotonic and unique for
-the publisher's dedupe.
+the GitHub run ID - rebuilt versions stay monotonic and unique across
+manual and automated workflows for the publisher's dedupe.

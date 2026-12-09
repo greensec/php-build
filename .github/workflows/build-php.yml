@@ -30,11 +30,29 @@ on:
         options:
           - 'bullseye'
           - 'buster'
+          - 'both'
       release:
         description: 'publish to apt repository'
         type: boolean
         required: true
         default: false
+  workflow_call:
+    inputs:
+      php_branch:
+        description: 'all, one branch, or a comma-separated branch list'
+        type: string
+        required: true
+      dist:
+        description: 'bullseye, buster, or both'
+        type: string
+        required: true
+      release:
+        description: 'publish to apt repository'
+        type: boolean
+        required: true
+    secrets:
+      APT_SIGNING_KEY:
+        required: true
 
 permissions:
   contents: write
@@ -43,23 +61,66 @@ jobs:
   branches:
     runs-on: ubuntu-latest
     outputs:
-      list: ${{ steps.list.outputs.branches }}
+      branches: ${{ steps.list.outputs.branches }}
+      dists: ${{ steps.list.outputs.dists }}
     steps:
       - uses: actions/checkout@v7
       - id: list
+        env:
+          PHP_BRANCH_INPUT: ${{ inputs.php_branch }}
+          DIST_INPUT: ${{ inputs.dist }}
         run: |
-          if [ "${{ inputs.php_branch }}" = "all" ]; then
+          set -euo pipefail
+
+          if [ "$PHP_BRANCH_INPUT" = "all" ]; then
             awk '$1 ~ /^[0-9]/ && $2 == "phpnet" {print $1}' conf/branches.map \
-              | jq -R . | jq -sc . >/tmp/branches.json
+              >/tmp/branches.txt
           else
-            printf '["%s"]\n' "${{ inputs.php_branch }}" >/tmp/branches.json
+            printf '%s\n' "$PHP_BRANCH_INPUT" | tr ',' '\n' \
+              | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' -e '/^$/d' \
+              | awk '!seen[$0]++' >/tmp/branches.txt
           fi
-          cat /tmp/branches.json
-          echo "branches=$(cat /tmp/branches.json)" >> "$GITHUB_OUTPUT"
+          if [ ! -s /tmp/branches.txt ]; then
+            echo "ERROR: empty PHP branch list" >&2
+            exit 1
+          fi
+          while read -r br; do
+            if ! awk -v b="$br" '$1 == b {found=1} END {exit !found}' conf/branches.map; then
+              echo "ERROR: unknown PHP branch '$br'" >&2
+              exit 1
+            fi
+          done </tmp/branches.txt
+
+          case "$DIST_INPUT" in
+            both|all)
+              printf 'bullseye\nbuster\n' >/tmp/dists.txt
+              ;;
+            *)
+              printf '%s\n' "$DIST_INPUT" | tr ',' '\n' \
+                | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' -e '/^$/d' \
+                | awk '!seen[$0]++' >/tmp/dists.txt
+              ;;
+          esac
+          while read -r dist; do
+            case "$dist" in
+              bullseye|buster) ;;
+              *)
+                echo "ERROR: unknown dist '$dist'" >&2
+                exit 1
+                ;;
+            esac
+          done </tmp/dists.txt
+
+          jq -R . /tmp/branches.txt | jq -sc . >/tmp/branches.json
+          jq -R . /tmp/dists.txt | jq -sc . >/tmp/dists.json
+          echo "branches: $(jq -c . /tmp/branches.json)"
+          echo "dists: $(jq -c . /tmp/dists.json)"
+          echo "branches=$(jq -c . /tmp/branches.json)" >>"$GITHUB_OUTPUT"
+          echo "dists=$(jq -c . /tmp/dists.json)" >>"$GITHUB_OUTPUT"
 
   build:
     needs: branches
-    name: "php${{ matrix.php_branch }} for ${{ inputs.dist }}"
+    name: "php${{ matrix.php_branch }} for ${{ matrix.dist }}"
     strategy:
       fail-fast: false
       # serialize matrix jobs at the strategy level - a concurrency group
@@ -67,29 +128,30 @@ jobs:
       # each other
       max-parallel: 1
       matrix:
-        php_branch: ${{ fromJSON(needs.branches.outputs.list) }}
+        php_branch: ${{ fromJSON(needs.branches.outputs.branches) }}
+        dist: ${{ fromJSON(needs.branches.outputs.dists) }}
     # serialize builds - the runner fleet is one box and the publish step
     # pushes to the same gh-pages branch
     concurrency:
-      group: "php-build-${{ inputs.dist }}"
+      group: php-build
       cancel-in-progress: false
     runs-on: [self-hosted, linux, x64]
     container:
-      image: "debian:${{ inputs.dist }}"
+      image: "debian:${{ matrix.dist }}"
       # tmpfs workdir for the build tree (runner has 125G RAM)
       options: --shm-size=32g
     steps:
       - name: Point EOL suites at archive.debian.org
-        if: inputs.dist == 'bullseye' || inputs.dist == 'buster'
+        if: matrix.dist == 'bullseye' || matrix.dist == 'buster'
         run: |
-          sed -i -e '/${{ inputs.dist }}-updates/d' \
+          sed -i -e '/${{ matrix.dist }}-updates/d' \
               -e 's|deb\.debian\.org/debian-security|archive.debian.org/debian-security|g' \
               -e 's|deb\.debian\.org/debian|archive.debian.org/debian|g' \
               -e 's|security\.debian\.org/debian-security|archive.debian.org/debian-security|g' \
               /etc/apt/sources.list
           # bullseye-backports was emptied at EOL; buster-backports still
           # carries debhelper 13 and lives on archive - keep/enable it
-          if [ "${{ inputs.dist }}" = bullseye ]; then
+          if [ "${{ matrix.dist }}" = bullseye ]; then
             sed -i '/bullseye-backports/d' /etc/apt/sources.list
           else
             grep -q buster-backports /etc/apt/sources.list || \
@@ -108,20 +170,20 @@ jobs:
         with:
           path: |
             cache
-          # unique key per run = always save; restore-keys pulls the
+          # unique key per attempt = always save; restore-keys pulls the
           # latest ccache for this branch+dist
-          key: "${{ inputs.dist }}-php${{ matrix.php_branch }}-build-cache-${{ github.run_id }}"
+          key: "${{ matrix.dist }}-php${{ matrix.php_branch }}-build-cache-${{ github.run_id }}-${{ github.run_attempt }}"
           restore-keys: |
-            ${{ inputs.dist }}-php${{ matrix.php_branch }}-build-cache-
-            ${{ inputs.dist }}-php${{ matrix.php_branch }}-
+            ${{ matrix.dist }}-php${{ matrix.php_branch }}-build-cache-
+            ${{ matrix.dist }}-php${{ matrix.php_branch }}-
 
       - name: Build package
         run: ./scripts/build.sh
         env:
           PHP_BRANCH: ${{ matrix.php_branch }}
-          DIST: ${{ inputs.dist }}
+          DIST: ${{ matrix.dist }}
           # keeps rebuilt versions unique for the repo publisher's dedupe
-          BUILD_ID: ${{ github.run_number }}
+          BUILD_ID: ${{ github.run_id }}
 
       - name: Cache build
         uses: actions/cache/save@v6
@@ -129,12 +191,12 @@ jobs:
         with:
           path: |
             cache
-          key: "${{ inputs.dist }}-php${{ matrix.php_branch }}-build-cache-${{ github.run_id }}"
+          key: "${{ matrix.dist }}-php${{ matrix.php_branch }}-build-cache-${{ github.run_id }}-${{ github.run_attempt }}"
 
       - name: Upload deb files
         uses: actions/upload-artifact@v7
         with:
-          name: "php${{ matrix.php_branch }}-${{ inputs.dist }}"
+          name: "php${{ matrix.php_branch }}-${{ matrix.dist }}"
           path: ./out/*.deb
 
       - name: Publish to gh-pages apt repo
@@ -143,7 +205,7 @@ jobs:
         with:
           github_token: ${{ github.token }}
           repo_supported_arch: amd64
-          repo_supported_version: ${{ inputs.dist }}
+          repo_supported_version: ${{ matrix.dist }}
           file: |
             ./out/*.deb
           version_by_filename: true

@@ -37,8 +37,8 @@ Two source strategies per branch (`conf/branches.map`):
 
 | type | branches | source |
 |---|---|---|
-| `phpnet` | 8.2-8.6 | sury's newest `SRC_DIST` (bookworm) **source** package - it already contains the current php.net tarball plus packaging; rebuilt unmodified for `$DIST` |
-| `security` | 5.6-8.1 | [remicollet/php-src-security](https://github.com/remicollet/php-src-security) `PHP-<b>-security-backports` checkout (`buildconf` bootstrap) + newest available packaging (`SRC_DIST` → ondrej Ubuntu PPA `PPA_SUITE` → frozen `$DIST`) |
+| `phpnet` | 8.1-8.6 | sury's newest `SRC_DIST` (bookworm) **source** package - it already contains the current php.net tarball plus packaging; rebuilt unmodified for `$DIST` |
+| `security` | 5.6-8.0 | [remicollet/php-src-security](https://github.com/remicollet/php-src-security) `PHP-<b>-security-backports` checkout (`buildconf` bootstrap) + newest available packaging (`SRC_DIST` → ondrej Ubuntu PPA `PPA_SUITE` → frozen `$DIST`) |
 
 Packages are versioned `<upstream>-<rev*1000+1>~<dist>1` - above any sury
 build hosts have installed - and carry the dist marker the publisher
@@ -54,8 +54,9 @@ which still serves the last builds.
 
 GitHub Actions → `build php packages` → pick branch + dist, tick
 `release` to publish to gh-pages. Choosing `all` fans out to one matrix
-job per `phpnet` branch from `conf/branches.map` (serialized on the
-runner). Artifact-only runs leave the .debs as a workflow artifact.
+job per `phpnet` branch from `conf/branches.map`; choosing `both` as the
+dist includes bullseye and buster (all serialized on the runner).
+Artifact-only runs leave the .debs as a workflow artifact.
 
 Locally:
 
@@ -67,8 +68,13 @@ docker run --rm -v "$PWD:/php-build" -e PHP_BRANCH=8.2 -e DIST=bullseye php-buil
 PHP_BRANCH=8.2 DIST=bullseye ./scripts/build.sh
 ```
 
-`check-upstream.sh` (daily cron workflow) fails when php.net ships a
-newer release than the repo carries for any `phpnet` branch.
+`check-upstream.sh` (daily cron workflow) compares php.net with both
+published suites. When a `phpnet` branch is behind and sury's source
+repository already carries the matching upstream release, the workflow
+automatically builds exactly those branches for bullseye + buster and
+publishes them. If php.net is ahead but sury has not packaged the release
+yet, the run reports `WAIT-SURY` and retries on the next schedule instead
+of wasting a build that would still produce the old version.
 
 ## Patches and packaging overlays
 

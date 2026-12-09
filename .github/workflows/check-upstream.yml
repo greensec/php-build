@@ -8,13 +8,101 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: php-upstream-automation
+  cancel-in-progress: false
+
 jobs:
   check:
     runs-on: ubuntu-latest
+    outputs:
+      branches: ${{ steps.check.outputs.branches }}
+      behind_count: ${{ steps.check.outputs.behind_count }}
+      actionable_count: ${{ steps.check.outputs.actionable_count }}
+      error_count: ${{ steps.check.outputs.error_count }}
+      rc: ${{ steps.check.outputs.rc }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+
       - name: Compare php.net releases vs published repo
-        run: ./scripts/check-upstream.sh
+        id: check
+        run: |
+          rc=0
+          OUTDATED_FILE=/tmp/outdated-branches \
+          SUMMARY_FILE=/tmp/upstream-summary \
+            ./scripts/check-upstream.sh || rc=$?
+
+          branches=""
+          actionable_count=0
+          if [ -f /tmp/outdated-branches ]; then
+            branches=$(paste -sd, /tmp/outdated-branches)
+            actionable_count=$(awk 'NF {n++} END {print n+0}' /tmp/outdated-branches)
+          fi
+
+          summary_value() {
+            sed -n "s/^$1=//p" /tmp/upstream-summary 2>/dev/null | tail -1
+          }
+          behind_count=$(summary_value behind_count)
+          error_count=$(summary_value error_count)
+
+          {
+            echo "branches=$branches"
+            echo "actionable_count=$actionable_count"
+            echo "behind_count=$behind_count"
+            echo "error_count=$error_count"
+            echo "rc=$rc"
+          } >>"$GITHUB_OUTPUT"
         env:
-          DIST: bullseye
+          DISTS: bullseye buster
+
+  build:
+    needs: check
+    if: ${{ needs.check.outputs.actionable_count != '' && needs.check.outputs.actionable_count != '0' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/build-php.yml
+    with:
+      php_branch: ${{ needs.check.outputs.branches }}
+      dist: both
+      release: true
+    secrets:
+      APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+
+  result:
+    needs: [check, build]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify automated remediation
+        env:
+          CHECK_RC: ${{ needs.check.outputs.rc }}
+          BEHIND_COUNT: ${{ needs.check.outputs.behind_count }}
+          ACTIONABLE_COUNT: ${{ needs.check.outputs.actionable_count }}
+          ERROR_COUNT: ${{ needs.check.outputs.error_count }}
+          BUILD_RESULT: ${{ needs.build.result }}
+        run: |
+          echo "check rc: ${CHECK_RC:-missing}"
+          echo "behind branches: ${BEHIND_COUNT:-missing}"
+          echo "buildable branches: ${ACTIONABLE_COUNT:-missing}"
+          echo "check errors: ${ERROR_COUNT:-missing}"
+          echo "build result: ${BUILD_RESULT:-missing}"
+
+          if [ -z "${BEHIND_COUNT:-}" ] || [ -z "${ACTIONABLE_COUNT:-}" ] || [ -z "${ERROR_COUNT:-}" ]; then
+            echo "ERROR: upstream check did not produce a complete summary" >&2
+            exit 1
+          fi
+          if [ "$ERROR_COUNT" -gt 0 ]; then
+            echo "ERROR: upstream/source/repository checks failed" >&2
+            exit 1
+          fi
+          if [ "$BEHIND_COUNT" != "$ACTIONABLE_COUNT" ]; then
+            echo "ERROR: some branches are behind, but sury has no buildable source yet" >&2
+            exit 1
+          fi
+          if [ "$ACTIONABLE_COUNT" -gt 0 ] && [ "$BUILD_RESULT" != success ]; then
+            echo "ERROR: automatic build did not complete successfully" >&2
+            exit 1
+          fi
+
+          echo "upstream automation state is clean"
