@@ -200,7 +200,7 @@ jobs:
           path: ./out/*.deb
 
       - name: Publish to gh-pages apt repo
-        uses: smeinecke/apt-repo-action@v2.2.4
+        uses: smeinecke/apt-repo-action@v2.3.0
         if: inputs.release == true
         with:
           github_token: ${{ github.token }}
