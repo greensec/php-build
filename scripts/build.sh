@@ -80,6 +80,9 @@ cat >/etc/apt/apt.conf.d/99php-build-apt-cache.conf <<EOF
 Dir::Cache::Archives "$APT_CACHE/archives";
 Dir::State::Lists "$APT_CACHE/lists";
 EOF
+# the uplink also drops DNS/connections mid-install - let apt retry
+# transient fetch failures instead of failing the whole install
+echo 'Acquire::Retries "5";' >>/etc/apt/apt.conf.d/99php-build-apt-cache.conf
 # optional caching proxy for the box's uplink (e.g. apt-cacher-ng on the
 # LAN); HTTPS sources get rewritten through the proxy's HTTPS/// scheme
 # further below so their payloads cache instead of tunneling
