@@ -89,12 +89,23 @@ export CCACHE_DIR="${CCACHE_DIR:-$ROOT/cache/ccache}"
 export CCACHE_NOHASHDIR=1 CCACHE_COMPILERCHECK=content
 mkdir -p "$CCACHE_DIR"
 
+# key/tarball fetches hit the runner's slow uplink - retry transient
+# connection failures instead of dying on the first packet loss
+fetch() { # url out
+    local n
+    for n in 1 2 3 4 5; do
+        curl -fsSL "$1" -o "$2" && return 0
+        sleep 5
+    done
+    return 1
+}
+
 install -m0755 -d /etc/apt/keyrings
-curl -fsSL "$SURY/apt.gpg" -o /etc/apt/keyrings/sury.asc
+fetch "$SURY/apt.gpg" /etc/apt/keyrings/sury.asc
 gpg --dearmor --yes </etc/apt/keyrings/sury.asc >/etc/apt/keyrings/sury.gpg
 # the Ubuntu PPA has its own key (classic ondrej key) - fetched over HTTPS
-curl -fsSL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x4F4EA0AAE5267A6C" \
-    -o /etc/apt/keyrings/ppa.asc
+fetch "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x4F4EA0AAE5267A6C" \
+    /etc/apt/keyrings/ppa.asc
 gpg --dearmor --yes </etc/apt/keyrings/ppa.asc >/etc/apt/keyrings/ppa.gpg
 cat >/etc/apt/sources.list.d/sury.list <<EOF
 deb-src [signed-by=/etc/apt/keyrings/sury.gpg] $SURY/ $SRC_DIST main
@@ -123,8 +134,8 @@ esac
 # (security updates only) - the archive lines above still provide the base.
 case "$DIST" in
     buster|bullseye)
-        curl -fsSL https://deb.freexian.com/extended-lts/archive-key.gpg \
-            -o /etc/apt/keyrings/freexian-elts.gpg
+        fetch https://deb.freexian.com/extended-lts/archive-key.gpg \
+            /etc/apt/keyrings/freexian-elts.gpg
         cat >/etc/apt/sources.list.d/freexian-elts.list <<EOF
 deb [signed-by=/etc/apt/keyrings/freexian-elts.gpg] https://deb.freexian.com/extended-lts ${DIST}-lts main contrib non-free
 EOF
@@ -201,8 +212,8 @@ else
     upball=$(ls "${PKG}"_"${base_ver}".orig.tar.* 2>/dev/null | head -n1 || true)
     if [ -z "$upball" ]; then
         upball="php-${base_ver}.tar.xz"
-        curl -fsSL -o "$upball" "https://www.php.net/distributions/$upball" \
-            || curl -fsSL -o "$upball" "https://museum.php.net/php${PHP_BRANCH%%.*}/$upball"
+        fetch "https://www.php.net/distributions/$upball" "$upball" \
+            || fetch "https://museum.php.net/php${PHP_BRANCH%%.*}/$upball" "$upball"
     fi
     tar -xaf "$upball"
     rsync -a --exclude=.git "sec-src/" "php-${base_ver}/"

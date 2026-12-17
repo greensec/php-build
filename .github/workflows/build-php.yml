@@ -205,7 +205,7 @@ jobs:
   # builds (a publish occupies the group until done, like the old in-job step).
   publish:
     needs: [branches, build]
-    if: inputs.release == true && needs.build.result != 'cancelled'
+    if: always() && inputs.release == true && needs.build.result != 'cancelled'
     runs-on: ubuntu-latest
     concurrency:
       group: php-build
