@@ -71,6 +71,24 @@ case "$DIST" in
             /etc/apt/sources.list
         ;;
 esac
+
+# keep downloaded debs + repo indices inside the actions-cached dir - the
+# runner's uplink is slow, so reuse them instead of re-downloading every run
+APT_CACHE="$ROOT/cache/apt/$DIST"
+mkdir -p "$APT_CACHE/archives/partial" "$APT_CACHE/lists/partial"
+cat >/etc/apt/apt.conf.d/99php-build-apt-cache.conf <<EOF
+Dir::Cache::Archives "$APT_CACHE/archives";
+Dir::State::Lists "$APT_CACHE/lists";
+EOF
+# optional caching proxy for the box's uplink (e.g. apt-cacher-ng on the
+# LAN); HTTPS sources get rewritten through the proxy's HTTPS/// scheme
+# further below so their payloads cache instead of tunneling
+: "${APT_PROXY:=}"
+if [ -n "$APT_PROXY" ]; then
+    echo "Acquire::http::Proxy \"$APT_PROXY\";" \
+        >>/etc/apt/apt.conf.d/99php-build-apt-cache.conf
+fi
+
 apt-get update -qq
 apt-get install -y --no-install-recommends \
     build-essential devscripts quilt dpkg-dev equivs ca-certificates \
@@ -158,6 +176,13 @@ Package: libpcre2-8-0 libpcre2-16-0 libpcre2-32-0 libpcre2-posix2 libpcre2-dev l
 Pin: release o=Freexian
 Pin-Priority: 1001
 EOF
+
+# route HTTPS repo payloads through the caching proxy as well: the
+# HTTPS/// prefix makes apt-cacher-ng fetch over TLS and cache the body
+if [ -n "$APT_PROXY" ]; then
+    sed -i -e "s|https://|${APT_PROXY}/HTTPS///|g" \
+        /etc/apt/sources.list /etc/apt/sources.list.d/*.list
+fi
 apt-get update -qq
 
 cd "$WORKDIR"

@@ -176,6 +176,7 @@ jobs:
           restore-keys: |
             ${{ matrix.dist }}-php${{ matrix.php_branch }}-build-cache-
             ${{ matrix.dist }}-php${{ matrix.php_branch }}-
+            ${{ matrix.dist }}-php
 
       - name: Build package
         run: ./scripts/build.sh
@@ -184,6 +185,9 @@ jobs:
           DIST: ${{ matrix.dist }}
           # keeps rebuilt versions unique for the repo publisher's dedupe
           BUILD_ID: ${{ github.run_id }}
+          # optional apt caching proxy for the runner's slow uplink
+          # (e.g. http://192.168.1.5:3142 for apt-cacher-ng on the LAN)
+          APT_PROXY: ${{ vars.APT_PROXY }}
 
       - name: Cache build
         uses: actions/cache/save@v6

@@ -58,6 +58,13 @@ job per `phpnet` branch from `conf/branches.map`; choosing `both` as the
 dist includes bullseye and buster (all serialized on the runner).
 Artifact-only runs leave the .debs as a workflow artifact.
 
+The runner's uplink is slow, so downloaded debs and repo indices persist
+in the actions cache (`cache/apt/<dist>/`) across runs. For heavier reuse
+set the repo variable `APT_PROXY` (e.g. `http://192.168.1.5:3142` for an
+apt-cacher-ng instance on the LAN) - build.sh then routes plain-HTTP repos
+through it and rewrites HTTPS sources to the proxy's `HTTPS///` scheme so
+their payloads cache too.
+
 Locally:
 
 ```sh
