@@ -379,13 +379,21 @@ if [ -d "$ROOT/patches/$PKG" ]; then
     appended=""
     for x in "$ROOT/patches/$PKG"/*.patch; do
         [ -e "$x" ] || continue
-        case "$(basename "$x")" in
+        bn=$(basename "$x")
+        case "$bn" in
             legacy_*) [ -d "$ROOT/debian.$DIST" ] || continue ;;
         esac
-        echo ">>> adding patch $(basename "$x")"
+        # already-in-tree check: once upstream merges a carried patch it
+        # reverse-applies cleanly - pushing would die on rejects (or worse,
+        # duplicate a hunk that still fits with fuzz)
+        if patch -R -p1 --dry-run -f -s < "$x" >/dev/null 2>&1; then
+            echo ">>> skipping patch $bn (already in tree)"
+            continue
+        fi
+        echo ">>> adding patch $bn"
         mkdir -p debian/patches
         cp "$x" debian/patches/
-        basename "$x" >> debian/patches/series
+        echo "$bn" >> debian/patches/series
         appended=1
     done
     # apply the appended entries - appending to the series alone leaves
