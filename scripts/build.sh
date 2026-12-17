@@ -88,8 +88,13 @@ echo 'Acquire::Retries "5";' >>/etc/apt/apt.conf.d/99php-build-apt-cache.conf
 # further below so their payloads cache instead of tunneling
 : "${APT_PROXY:=}"
 if [ -n "$APT_PROXY" ]; then
-    echo "Acquire::http::Proxy \"$APT_PROXY\";" \
-        >>/etc/apt/apt.conf.d/99php-build-apt-cache.conf
+    # rewritten https sources below point at the proxy itself - keep them
+    # DIRECT or apt tunnels the self-referential URL through the proxy
+    proxy_host=${APT_PROXY#*://}; proxy_host=${proxy_host%%[:/]*}
+    {
+        echo "Acquire::http::Proxy \"$APT_PROXY\";"
+        echo "Acquire::http::Proxy::$proxy_host \"DIRECT\";"
+    } >>/etc/apt/apt.conf.d/99php-build-apt-cache.conf
 fi
 
 apt-get update -qq
