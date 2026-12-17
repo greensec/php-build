@@ -1,17 +1,17 @@
 Package: libapache2-mod-php
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 40
-Depends: libapache2-mod-php8.4
+Installed-Size: 43
+Depends: libapache2-mod-php8.6
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/libapache2-mod-php_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 8120
-SHA256: d359b5de3c8760211c5d4f8fcb1314b2fd93d75a7df8814b4a52a731691caaa8
-SHA1: ea0df3714b4f64ec12bc1096327acbfc6fb112d9
-MD5sum: b158ccccb1bfb5b2c116062e2fc6c2b5
+Filename: pool/main/p/php-defaults/libapache2-mod-php_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8556
+SHA256: 56bd59d4bca7db5ae7254dc2ed2275e13f18bfe2b9bf333fb5f4bfc077b19fc7
+SHA1: d0878a64b583c973f00b10c4fb5812922a5358b4
+MD5sum: 5d30ccc9a07691fa00e2b1e9eadd1227
 Description: server-side, HTML-embedded scripting language (Apache 2 module) (default)
  This package provides the PHP module for the Apache 2 webserver.
  .
@@ -19,8 +19,8 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module) (de
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: libapache2-mod-php5.6
 Source: php5.6
@@ -174,22 +174,22 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libapache2-mod-php7.4
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4595
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-38001~buster72), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 4599
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~buster50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
-Suggests: php-pear
+Suggests: php-pear, tzdata-legacy
 Provides: libapache2-mod-php, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: httpd
-Filename: pool/main/p/php7.4/libapache2-mod-php7.4_7.4.33-38001~buster72_amd64.deb
-Size: 1379896
-SHA256: 3caa73e1e766fc14a505e56130d279deeb9684a11ee77137cf1ca1d645237a7a
-SHA1: 4450b0b4498909ede7d0253b2ac421de4537805e
-MD5sum: aa2e1daf745bc4c018e44183c0431852
+Filename: pool/main/p/php7.4/libapache2-mod-php7.4_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1383212
+SHA256: 87f0fc15eb66299973456e4e446c648b230f34b60d0289b176e74c3b3d659f7d
+SHA1: 3f19b251a9cc5927489ca74184d65e1061bef5be
+MD5sum: 82dd0f9f7342570952d436b09353f425
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
  found in the apache2-mpm-prefork package).  Please note that this package
@@ -415,19 +415,19 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
  for web development and can be embedded into HTML.
 
 Package: libphp-embed
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: libphp8.4-embed
+Installed-Size: 15
+Depends: libphp8.6-embed
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/libphp-embed_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7972
-SHA256: e6c35999309e1d86f96bf38fa5db9e9294baa1d7afaf5204dcd4f21b359671e2
-SHA1: a8d0f4ec6742289099f7ddd26d2d0c7e4834f480
-MD5sum: a2b77899512ebba66c9cdcfb8deb9842
+Filename: pool/main/p/php-defaults/libphp-embed_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8412
+SHA256: 2680b57282773198be6b52ab7f5d1b84b2d324ca3875856407dcfa3f73b455e8
+SHA1: 969252259595b1564e0841bfbb953fea95439213
+MD5sum: becec93bfa2b1462f4a5d0585d8b7d83
 Description: HTML-embedded scripting language (Embedded SAPI library) (default)
  This package provides the library /usr/lib/libphp.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -436,8 +436,8 @@ Description: HTML-embedded scripting language (Embedded SAPI library) (default)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: libphp5.6-embed
 Source: php5.6
@@ -601,21 +601,21 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: libphp7.4-embed
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4584
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-38001~buster72), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4588
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~buster50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: libphp-embed, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/libphp7.4-embed_7.4.33-38001~buster72_amd64.deb
-Size: 1378860
-SHA256: f422e255a3f75ada622001dd3b83b1f598f5ce990f8ac6013992561243631022
-SHA1: 727666adf5c1c2750765b28442394b83416479c4
-MD5sum: 783a946d6bed15e92c88c8d0a2bdf729
+Filename: pool/main/p/php7.4/libphp7.4-embed_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1379628
+SHA256: 1a0b396c52504df9ea38fddfa81fcaf11eb4978fc7e89179e3f3f615e68e8ab8
+SHA1: 2ef3a49b2b32099e99c2e94cdf1af906cbb5c912
+MD5sum: e8b10ed6339486e3f7c0152e8534f079
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp7.4.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -858,60 +858,60 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
  have been warned.
 
 Package: php
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php8.4
+Installed-Size: 15
+Depends: php8.6
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7888
-SHA256: 33d3d706515565bd29ce3a119e0412dd48cb9de9ee2ef1852e3d124acbdf9eb2
-SHA1: 38a17db7e1010828ed2e95c00134f558996249f4
-MD5sum: d9a447673090e7c1bd10f1942b288e18
+Filename: pool/main/p/php-defaults/php_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8328
+SHA256: b8e364fd89921323d99503b8deaf9690c011e6b28aef8a4c021485eaf00e5b99
+SHA1: 4042a065c363349fcbf045975bb2411cbe277906
+MD5sum: 21c55758d3d18e093ad02aacd50f714e
 Description: server-side, HTML-embedded scripting language (default)
  PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-all-dev
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php5.6-dev, php5.6-json, php5.6-mbstring, php5.6-xml, php7.0-dev, php7.0-json, php7.0-mbstring, php7.0-xml, php7.1-dev, php7.1-json, php7.1-mbstring, php7.1-xml, php7.2-dev, php7.2-json, php7.2-mbstring, php7.2-xml, php7.3-dev, php7.3-json, php7.3-mbstring, php7.3-xml, php7.4-dev, php7.4-json, php7.4-mbstring, php7.4-xml, php8.0-dev, php8.0-json, php8.0-mbstring, php8.0-xml, php8.1-dev, php8.1-json, php8.1-mbstring, php8.1-xml, php8.2-dev, php8.2-json, php8.2-mbstring, php8.2-xml, php8.3-dev, php8.3-json, php8.3-mbstring, php8.3-xml, php8.4-dev, php8.4-json, php8.4-mbstring, php8.4-xml, php8.5-dev, php8.5-json, php8.5-mbstring, php8.5-xml
+Installed-Size: 15
+Depends: php-common (>= 2:108+debsuryorg12.1+1~buster1), php5.6-dev, php5.6-json, php5.6-mbstring, php5.6-xml, php7.0-dev, php7.0-json, php7.0-mbstring, php7.0-xml, php7.1-dev, php7.1-json, php7.1-mbstring, php7.1-xml, php7.2-dev, php7.2-json, php7.2-mbstring, php7.2-xml, php7.3-dev, php7.3-json, php7.3-mbstring, php7.3-xml, php7.4-dev, php7.4-json, php7.4-mbstring, php7.4-xml, php8.0-dev, php8.0-json, php8.0-mbstring, php8.0-xml, php8.1-dev, php8.1-json, php8.1-mbstring, php8.1-xml, php8.2-dev, php8.2-json, php8.2-mbstring, php8.2-xml, php8.3-dev, php8.3-json, php8.3-mbstring, php8.3-xml, php8.4-dev, php8.4-json, php8.4-mbstring, php8.4-xml, php8.5-dev, php8.5-json, php8.5-mbstring, php8.5-xml, php8.6-dev, php8.6-json, php8.6-mbstring, php8.6-xml
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-all-dev_101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7884
-SHA256: d5dcd47a0d5b0e4ecbed7325e991950a691554b1249fb5e35b9898154815fc03
-SHA1: 3bb62f26913f0fb84386cdc6b17a498fe9dc42f6
-MD5sum: b1da0d0bae3fccc4c83221b607825eb9
+Filename: pool/main/p/php-defaults/php-all-dev_108+debsuryorg12.1+1~buster1_all.deb
+Size: 8340
+SHA256: e52d3d4b2ce6a39817bce7e10565749eca4bdda4921806545a68443740b8736d
+SHA1: 6c1602830e66badd0cac3cab481349ce378bb3c2
+MD5sum: 440b14fd1e16f4047f615ef14974e135
 Description: package depending on all supported PHP development packages
  This package is a dependency package used as a build dependency for other
  packages to avoid hardcoded dependencies on specific PHP development
  packages.
 
 Package: php-bcmath
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-bcmath
+Installed-Size: 15
+Depends: php-common, php8.6-bcmath
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-bcmath_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: fbb5fe2c176a05e52133ccb29ce5b0aa21d0941e67b1721494965704c04c1154
-SHA1: d33d577678e0d74f64ae71496700c3ad05173067
-MD5sum: c9f7bd2b3562568ec3ac30591e50ea5e
+Filename: pool/main/p/php-defaults/php-bcmath_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8364
+SHA256: 5114dfa3c5c6669b98a7f1ce16ef89857e0ea1334855be81b2df2b72bd65343f
+SHA1: 3ad7b08557a109d9f3ee9873083db6efaddf6368
+MD5sum: d7c3a09ef4c13ceef3c4897db72a928e
 Description: Bcmath module for PHP [default]
  This package provides a Bcmath module for PHP.
  .
@@ -919,23 +919,23 @@ Description: Bcmath module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-bz2
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-bz2
+Installed-Size: 15
+Depends: php-common, php8.6-bz2
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-bz2_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7908
-SHA256: 927673006c0b2df58567d6502529cc5ff742eb52a3f11ac83a0d6f935175dd1e
-SHA1: 7c792f62478f097aef54695070569e48b394b889
-MD5sum: 13cbec97a5ec76ae08ee3e5bbf6865ad
+Filename: pool/main/p/php-defaults/php-bz2_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8348
+SHA256: db6cef358a6a4de95bc7227870e7aa5f4ef16a235564253680233c2575e3fa73
+SHA1: 8d81c9fe6f60010ef75e48b065a61161d159e6c9
+MD5sum: d37cee0036955521c5b99d9d1609b7ae
 Description: bzip2 module for PHP [default]
  This package provides a bzip2 module for PHP.
  .
@@ -943,23 +943,23 @@ Description: bzip2 module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-cgi
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 24
-Depends: php8.4-cgi
+Installed-Size: 25
+Depends: php8.6-cgi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-cgi_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 8396
-SHA256: a59f0ced79c4a72ebfb6a11a3f37020d3a7f978c98499ce88cb3221c8d315825
-SHA1: 28740d9bd0aefada6c3dd504e99e0bb8f594dc44
-MD5sum: 92f895ee6d446efef6a7115241d333c2
+Filename: pool/main/p/php-defaults/php-cgi_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8828
+SHA256: 01e15bcb84a68fecbbbd186edf828bcae48fb9b15be6f8b210b6e0fcdac7194c
+SHA1: ce17db5159928a36f7aa18f9b510468b2e0c8e6a
+MD5sum: a5b3c8a977a5b5651bbf30116d67dc9a
 Description: server-side, HTML-embedded scripting language (CGI binary) (default)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -970,23 +970,23 @@ Description: server-side, HTML-embedded scripting language (CGI binary) (default
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-cli
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 25
-Depends: php8.4-cli
+Installed-Size: 26
+Depends: php8.6-cli
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-cli_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 8336
-SHA256: 6251074ab5d61f9c65b4b1d9856fdfd935faa20d25f0480ffdf3a1f80fd0aa5e
-SHA1: 88c73dfcfa2be2ad82a048eba46b8ec60b15bfcf
-MD5sum: 0821cc4793bac2c07aa21d360ef011a9
+Filename: pool/main/p/php-defaults/php-cli_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8772
+SHA256: 88e75746ff3b9cf617851e1c355b6294f585e8f6e7fe63ae5987427f48838700
+SHA1: 8805e2e8490c2bf39de7cd763fa7c76a567ddfcb
+MD5sum: c653f0fc07026f2d1c5da1263dd13476
 Description: command-line interpreter for the PHP scripting language (default)
  This package provides the /usr/bin/php command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -995,26 +995,26 @@ Description: command-line interpreter for the PHP scripting language (default)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-common
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 76
+Installed-Size: 77
 Depends: procps, psmisc (>= 22.15-1~)
 Recommends: cron | cron-daemon | anacron | systemd-sysv
 Breaks: php-amqp (<< 2.1.2-5~), php-apcu (<< 5.1.24-1~), php-ast (<< 1.1.2-3~), php-ds (<< 1.5.0-5~), php-excimer (<< 1.2.3-1~), php-gearman (<< 2.1.2-4~), php-gmagick (<< 2.0.6~rc1++-5~), php-gnupg (<< 1.5.1-6~), php-igbinary (<< 3.2.16-4~), php-imagick (<< 3.7.0-12~), php-imap (<< 3:1.0.3-1), php-libvirt-php (<< 0.5.8-7~), php-mailparse (<< 3.1.8-1~), php-maxminddb (<< 1.12.0-1~), php-mcrypt (<< 3:1.0.7-5~), php-memcache (<< 8.2-5~), php-memcached (<< 3.3.0-3~), php-mongodb (<< 1.20.1-1~), php-msgpack (<< 1:3.0.0-1~), php-oauth (<< 2.0.9-1~), php-pcov (<< 1.0.11-9~), php-pecl-http (<< 4.2.6-3~), php-pq (<< 2.2.3-5~), php-ps (<< 1.4.4++-4~), php-pspell (<< 3:1.0.1-3~), php-psr (<< 1.2.0-9~), php-raphf (<< 2.0.1++-4~), php-redis (<< 6.1.0-3~), php-rrd (<< 2.0.3++-5~), php-smbclient (<< 1.1.2-3~), php-solr (<< 2.7.0-4~), php-ssh2 (<< 1.4.1-4~), php-stomp (<< 2.0.3-5~), php-uopz (<< 7.1.1++-4~), php-uploadprogress (<< 2.0.2++-4~), php-uuid (<< 1.2.1-2~), php-xdebug (<< 3.4.0-2~), php-xmlrpc (<< 3:1.0.0~rc3-10~), php-yac (<< 2.3.1++-4~), php-yaml (<< 2.2.4-1~), php-zmq (<< 1.1.3-30~), php-zstd (<< 0.14.0-1~)
 Multi-Arch: foreign
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-common_101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 17492
-SHA256: 40da56d494200a3b4bb1c68245e1c13c4b896e099f3588b104e13ba9d9a8f170
-SHA1: b95851bda8acdb727bf77323ceaaff04eee91cb5
-MD5sum: 64b1afbc0c87f9bcb9d4b47d9a8a8049
+Filename: pool/main/p/php-defaults/php-common_108+debsuryorg12.1+1~buster1_all.deb
+Size: 18020
+SHA256: cf13ca0e8aef866ec7b5e55abcea93f6e2b4879a96fa6a75024135dcc9dab447
+SHA1: 7863e20c3667c3e831a63fd209d7267124cf723f
+MD5sum: d333c8a0bc72650605527692709d517b
 Description: Common files for PHP packages
  This package contains common utilities shared among all packaged PHP
  versions.
@@ -1024,19 +1024,19 @@ Description: Common files for PHP packages
  for web development and can be embedded into HTML.
 
 Package: php-curl
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-curl
+Installed-Size: 15
+Depends: php-common, php8.6-curl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-curl_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 2feafd9fe8dcae07670d51ad501bdbd404f577e49d2c78f7cf71bbfb66caf82c
-SHA1: ec765eeb2796022b04f674eb64f1651bed50bd13
-MD5sum: 6c63ff24e97e564d1435badd4934e67a
+Filename: pool/main/p/php-defaults/php-curl_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: 614c53e76029da422856caa3af1f66275fd71ff37744feb01d359bc2f8895e75
+SHA1: 2ffcd25b9bd5d8a65fe6596172668cd797b29e0f
+MD5sum: 28d62cb871b80934c95e9d5f450b9820
 Description: CURL module for PHP [default]
  This package provides a CURL module for PHP.
  .
@@ -1044,23 +1044,47 @@ Description: CURL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
-Package: php-dev
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Package: php-dba
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 23
-Depends: php8.4-dev
+Installed-Size: 15
+Depends: php-common, php8.6-dba
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-dev_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 8272
-SHA256: 90f403e480a2ad1f7444238318af999cc249bc2df031925d9fdd957593e0281d
-SHA1: c13547389fdd2c7fa862d9a2d7d99efc26297170
-MD5sum: d5e2d5cacf47055abaa96a096c09382e
+Filename: pool/main/p/php-defaults/php-dba_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: b0585cdac635482a10e26b44189f435d7b990f181b3fd15394fd9dd8fc95268f
+SHA1: 06cb3d060925ea88f31602c295bf897051126a29
+MD5sum: b0d90aad25c2cae792336639eb3ca09e
+Description: DBA module for PHP [default]
+ This package provides a DBA module for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
+
+Package: php-dev
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
+Architecture: all
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 24
+Depends: php8.6-dev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-defaults/php-dev_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8712
+SHA256: 370b84ef2ca7098b1fcc423ceb163456aead3656a7df2d4c9a9a36777eeb832d
+SHA1: 4a6e5f3db02a566e5ca57c6ce025b7393d7dcde7
+MD5sum: 380d4da209c91d57d47fc8464bd7b58f
 Description: Files for PHP module development (default)
  Headers and other PHP needed for compiling additional modules.
  .
@@ -1068,23 +1092,23 @@ Description: Files for PHP module development (default)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-enchant
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-enchant
+Installed-Size: 15
+Depends: php-common, php8.6-enchant
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-enchant_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: f928d9b72f53054a06f25acb9fab9e727512a63edb720e4cf5653a88721b176e
-SHA1: e1a0f84e912097945cc8ba522329cf9fd226509e
-MD5sum: 5f8ffefb9342148587bf85883f095eb1
+Filename: pool/main/p/php-defaults/php-enchant_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: ca98addacc8f8b57a61b77fa6e37b2b581b11f72d5d09a8749a0d4d2e2b3d518
+SHA1: 9a39d4cdd81a40a39724b716828979441b766f7c
+MD5sum: 2fad893e4bcbb176a2fe1d24b602c477
 Description: Enchant module for PHP [default]
  This package provides a Enchant module for PHP.
  .
@@ -1092,23 +1116,23 @@ Description: Enchant module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-fpm
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php8.4-fpm
+Installed-Size: 15
+Depends: php8.6-fpm
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-fpm_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7972
-SHA256: 12072f3fb6f785151e9690d2e6892808362b9e2a050c82931e54ae3f96ffbb3d
-SHA1: 665aff017fad35faedacbd12f60c8cfb430bbda1
-MD5sum: e20179746dc39444d174b2a5f2448bd8
+Filename: pool/main/p/php-defaults/php-fpm_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8412
+SHA256: 4c1158f415e6758b9077fd2f62803e4e2a6c8c665e12ccf2e48b961513f01578
+SHA1: 5cc3f59a71bd5f2566b41bb700d1d90d11856005
+MD5sum: b413c64903170dd6239af9bcc2f4df75
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary) (default)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.
@@ -1117,23 +1141,23 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary) (def
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-gd
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-gd
+Installed-Size: 15
+Depends: php-common, php8.6-gd
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-gd_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7908
-SHA256: 289fc52efc373eb79ea478fc06bb155de50235a131d576791520a2d26c77b247
-SHA1: 110bbd9465af9732304b41320d4718bdc257834d
-MD5sum: 6f72d4a9b6707bc9869998a6defd36d8
+Filename: pool/main/p/php-defaults/php-gd_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: a91ca207ae9deaadbe37e963e8c815ea033f09c6fa3a74d10473287a91cc7a04
+SHA1: a41e40118c214bccc2db4b6df0fd24d95f5d0e5d
+MD5sum: 1a57e7f8cce089422e45b5eb4a766958
 Description: GD module for PHP [default]
  This package provides a GD module for PHP.
  .
@@ -1141,23 +1165,23 @@ Description: GD module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-gmp
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-gmp
+Installed-Size: 15
+Depends: php-common, php8.6-gmp
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-gmp_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7904
-SHA256: 4d35d30c1cbb17daf8dae2e08d12d8258393859299cce6df579c7c38b30dc26b
-SHA1: 3a112abc7ada8c3eef634c15ae9d37f5c0070b63
-MD5sum: e1556883f13ab614b002ed3e92644ec2
+Filename: pool/main/p/php-defaults/php-gmp_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: 40a80c614ab1eeee7e8f81743be3521f235590f9af257e143a06d0873f9aa9b7
+SHA1: 0bd8eab6a096a9a8982135e7bb19d0bd40870178
+MD5sum: 70772e6a70933b4a3078101dc0ab4b21
 Description: GMP module for PHP [default]
  This package provides a GMP module for PHP.
  .
@@ -1165,23 +1189,23 @@ Description: GMP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-interbase
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-interbase
+Installed-Size: 15
+Depends: php-common, php8.6-interbase
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-interbase_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: 6ae84db16cfba268d7f3180942242d8a00e84f8d34f933b62beaa1854ff9930e
-SHA1: d56a820d69d84903a3e7c2ab5bc1890ef7f45a6c
-MD5sum: d1b0eef614717db958928d4ad019ce67
+Filename: pool/main/p/php-defaults/php-interbase_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8360
+SHA256: e4928d1fcf4d3ef23f6d843b96a238c91a38e3bb364e993065616d3973b5fb4b
+SHA1: 9ff5b1514002697115f8648cd895aa63a7df97ad
+MD5sum: 64e998a33e64a1c165a103b486190dc7
 Description: Interbase module for PHP [default]
  This package provides a Interbase module for PHP.
  .
@@ -1189,23 +1213,23 @@ Description: Interbase module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-intl
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-intl
+Installed-Size: 15
+Depends: php-common, php8.6-intl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-intl_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: 25242d062ae80a7c392d5d8f62332f7b5aceeef86d60353ead5849791896d3fb
-SHA1: 1228f816368e9a60f55716adbf37d720191ae931
-MD5sum: cfebb7d1d247b98f54a5af9e83839758
+Filename: pool/main/p/php-defaults/php-intl_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: 67ba7d65ec0fd2367fbe1c0d4942882cf7c438b61a577aabca7c0b15e51de303
+SHA1: da38dec354d1277bfc8f59e096eb4e5ac31d0686
+MD5sum: edd990a961715aad4a49f4f9d89e3926
 Description: Internationalisation module for PHP [default]
  This package provides a Internationalisation module for PHP.
  .
@@ -1213,23 +1237,23 @@ Description: Internationalisation module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-json
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-json
+Installed-Size: 15
+Depends: php-common, php8.6-json
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-json_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: 7d611bf346dfa37a1412d122e22a4b1daf6c51d1bffa9de1e20712113b892abb
-SHA1: ef115cd2819037dd9e15233d3b621e4badf50076
-MD5sum: b44e9763330f62b5a120bcbc87b8932d
+Filename: pool/main/p/php-defaults/php-json_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: 5a76a38e2be457baab5943b3e1d1c74fcbef25579b08f901a1254c05da17e860
+SHA1: 7c8727fe36f9789e3f17eeff973834e7827bd4c5
+MD5sum: 188073b358d51175a629864b9f978bed
 Description: JSON module for PHP [default]
  This package provides a JSON module for PHP.
  .
@@ -1237,23 +1261,23 @@ Description: JSON module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-ldap
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-ldap
+Installed-Size: 15
+Depends: php-common, php8.6-ldap
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-ldap_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: fa8b23243137f1d5a7183e904a20fbb65df012dbdb50b64743fb16221955f20b
-SHA1: 95b14f181163e7a0b11bb790386e0a6be1201290
-MD5sum: 76122783664882989aee285b80c68de7
+Filename: pool/main/p/php-defaults/php-ldap_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: 57a6e234af73551bdb8d96fd1206b3d38c6adcd822aadb01fe414c481f6d4612
+SHA1: f842a37ed4947bc090d338bdc884a70b4b73f211
+MD5sum: 3b41baec667bb4382a1a75eba8f40f14
 Description: LDAP module for PHP [default]
  This package provides a LDAP module for PHP.
  .
@@ -1261,23 +1285,23 @@ Description: LDAP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-litespeed
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php8.4-litespeed
+Installed-Size: 15
+Depends: php8.6-litespeed
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-litespeed_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7984
-SHA256: 54d89e3054b30f05561ca1d1e0176544c67c6e5bb9e7279c015b905a4edfe03f
-SHA1: 957eb3aaa14a3fa1db743322feee9e029fe6406b
-MD5sum: 8ddd5cccd43295e4ad21507ebe532eb3
+Filename: pool/main/p/php-defaults/php-litespeed_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8428
+SHA256: d42f5f90ca0222af289c5cb739c873bb9e86a7d12e2659f6004b3a0db709a448
+SHA1: 263acafbc0d2f844e57ef6ab8930abc528ed0c67
+MD5sum: 85690e6614b21b236e02d40e5c2bb072
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary) (default)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -1286,23 +1310,23 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary) (d
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-mbstring
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-mbstring
+Installed-Size: 15
+Depends: php-common, php8.6-mbstring
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-mbstring_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: 5fbc38d4763b26a3dec5d6606395e5528e3db514b2a8649af72fd5ef34eb1f52
-SHA1: 2ecaeb110067547af4e56042994f1d5a369d05ed
-MD5sum: 05eed5ec6f61a23d3f66209bd2e8e8a1
+Filename: pool/main/p/php-defaults/php-mbstring_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8360
+SHA256: 0f84b974a723cc7988c8678e1aab42311a3ac5a18554b2f1ae9ecdbcd0c9bd16
+SHA1: c5f44eb8176e4b0bcf03f0c559e657cd2777e6be
+MD5sum: 948fa0344965c8ce607d8740cc4af091
 Description: MBSTRING module for PHP [default]
  This package provides a MBSTRING module for PHP.
  .
@@ -1310,23 +1334,23 @@ Description: MBSTRING module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-mysql
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-mysql
+Installed-Size: 15
+Depends: php-common, php8.6-mysql
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-mysql_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 34d0bd498f6356817c368946997e7f54ec0c0e68350efb79b6d799fe3b0b3842
-SHA1: a3e35cb1dd956d9360d3d82083348e963655fb1e
-MD5sum: 04ba7b08c1eb70b60f80b1daa258433c
+Filename: pool/main/p/php-defaults/php-mysql_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: caf2587e38e0829b7b49b5b66410cb37f1ef9a4eab543b58009edf3bb326221b
+SHA1: b1f70142e8481fd98abdd53657da26326f0dbe9f
+MD5sum: 6b43fbe107eff2c0ce504df6214d9e83
 Description: MySQL module for PHP [default]
  This package provides a MySQL module for PHP.
  .
@@ -1334,23 +1358,23 @@ Description: MySQL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-odbc
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-odbc
+Installed-Size: 15
+Depends: php-common, php8.6-odbc
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-odbc_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 91602f1f56e70109c135975360e5031cf45896a12551f3aba103c8d04f3553eb
-SHA1: c8057b71c558bc12e593eb4a4a809c49b55c7da2
-MD5sum: 65e50bc12408fd89a219713c1c786ba5
+Filename: pool/main/p/php-defaults/php-odbc_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8348
+SHA256: 825f98aba833486aa338aa8278730b18d83c7fe185ba73f800338a889e9053d5
+SHA1: 3bce561c40e4fcf0461404dcbc45e9e079fc8b0a
+MD5sum: 79c0de6846981b587708a02c35c15455
 Description: ODBC module for PHP [default]
  This package provides a ODBC module for PHP.
  .
@@ -1358,23 +1382,23 @@ Description: ODBC module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-pgsql
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-pgsql
+Installed-Size: 15
+Depends: php-common, php8.6-pgsql
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-pgsql_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 257b7fc512088cc185afdfa55e9f5c93f25a9dc27db3a41ae69e49d181d9ce70
-SHA1: 74cff75b20b58e8f12accfc3da1547e6fba7e288
-MD5sum: e9ad476993b9bb4641babba25d2e2c6b
+Filename: pool/main/p/php-defaults/php-pgsql_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: 83922fc8e8022a4c112d9a3cb3669cd8bdd5212064a7b077378598d521efd98d
+SHA1: 387e6faa0fba0dcc739f1b486d9eefe0586a9c26
+MD5sum: 9cd979513aeac5cee2746665eb274d34
 Description: PostgreSQL module for PHP [default]
  This package provides a PostgreSQL module for PHP.
  .
@@ -1382,23 +1406,23 @@ Description: PostgreSQL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-phpdbg
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 21
-Depends: php8.4-phpdbg
+Installed-Size: 22
+Depends: php8.6-phpdbg
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-phpdbg_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 8260
-SHA256: 012f69756eb41f18f5a6c0a8eb2fc8cf06ec58a98b08127bda9e6599159a720f
-SHA1: a6e1b122c79daa90fbcf2360c9424b20c2baee25
-MD5sum: 8343c38a8e8662540bf6bd31370f4bf6
+Filename: pool/main/p/php-defaults/php-phpdbg_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8684
+SHA256: 4c15743c5bf36b090401645d6cc47ccb6849fa3f15e34fb2cf5c4ec57fe25146
+SHA1: 4a57ee43495f3dfa79ae543738c9f14f7a68cd2f
+MD5sum: 99804ea4cd31cbcf5cb75d5129e285a2
 Description: server-side, HTML-embedded scripting language (PHPDBG binary) (default)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -1407,23 +1431,23 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary) (defa
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-readline
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-readline
+Installed-Size: 15
+Depends: php-common, php8.6-readline
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-readline_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 0a7e696fc0ef9a2aa651e5c493baa2185aff1defce9e0330ed583b04f4caa823
-SHA1: 2f5878ae57a810327ecc889e86dbb467262ded34
-MD5sum: 6f2fa49517062d04bf9ddc412856258e
+Filename: pool/main/p/php-defaults/php-readline_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: 2a29de426aa9cce38db74a2d1e75381aaff3d228b8f94c159da145d17b43308d
+SHA1: 2f2bb3ffb79eeb558cacad070f0657bda97a38b0
+MD5sum: f541346425e3864553fade74147f26fa
 Description: readline module for PHP [default]
  This package provides a readline module for PHP.
  .
@@ -1431,23 +1455,23 @@ Description: readline module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-snmp
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-snmp
+Installed-Size: 15
+Depends: php-common, php8.6-snmp
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-snmp_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: cc4bf9b71d2347c01d566f6912aa007455eab77052ba9c3f941d946dc0c2a5b8
-SHA1: 10f252816382b046661c41a8a3387e58c8d219c9
-MD5sum: b4c80d984f451b331633c6f098ab0934
+Filename: pool/main/p/php-defaults/php-snmp_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: c379b39f12666e7b9166ec32b92f0209d94c5cb4e47f902570ed153e61ed27f0
+SHA1: f76ce1408811cb5327289fccfc494175965d73aa
+MD5sum: 95a9f9de48f335019a779799cae0d837
 Description: SNMP module for PHP [default]
  This package provides a SNMP module for PHP.
  .
@@ -1455,23 +1479,23 @@ Description: SNMP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-soap
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-soap
+Installed-Size: 15
+Depends: php-common, php8.6-soap
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-soap_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: c3827a22058eda32e3f67e05bf49cecc4ca71f3f153de0990dd3465db0ddb3e8
-SHA1: 5d7a91ab9c887a81abd895551bb16e20c30cf6e9
-MD5sum: f4bfdacfa41eb9d13dc154e3a761565d
+Filename: pool/main/p/php-defaults/php-soap_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8348
+SHA256: 00ad46904755e49f2e6d75cac90be9d9b55e400833ad0c254639e66562b6f284
+SHA1: eb40e9749d1795598b597ea9cd7c26d187e191c9
+MD5sum: 97b0a8d00e241128728700eead747e5a
 Description: SOAP module for PHP [default]
  This package provides a SOAP module for PHP.
  .
@@ -1479,23 +1503,23 @@ Description: SOAP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-sqlite3
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-sqlite3
+Installed-Size: 15
+Depends: php-common, php8.6-sqlite3
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-sqlite3_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7916
-SHA256: 508832da70b34fd69cc7a60624a0164ab8d53ba639ed23f1025994a3b390b47f
-SHA1: bf93ae7579f3f1598b70be00ca4d98f511e22b21
-MD5sum: fec798726671246ef01159570ea4ee88
+Filename: pool/main/p/php-defaults/php-sqlite3_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8364
+SHA256: e77e89c941530bd7e6ce57e01e143730ba37f9c2528c106f3ecf3602bae9a253
+SHA1: 1d9fcdd346a13a9847a3e559335baf50a1c62df7
+MD5sum: e6db2a5afe4ec1248f1e819e42ca82cd
 Description: SQLite3 module for PHP [default]
  This package provides a SQLite3 module for PHP.
  .
@@ -1503,23 +1527,23 @@ Description: SQLite3 module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-sybase
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-sybase
+Installed-Size: 15
+Depends: php-common, php8.6-sybase
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-sybase_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 546ab5395f1c384b2bb79afb644371f8b549791b980aff0486624335857ab3b6
-SHA1: 7f31dd689b2482a2d2474e983fba92f5e905b511
-MD5sum: 1f9cd6b84c9b893a18d046a571f87c5a
+Filename: pool/main/p/php-defaults/php-sybase_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8356
+SHA256: 8de24ce57065ebd0134eb79a16e53d32ffef6dabfb1750ff462f7f32f3926af8
+SHA1: d379df075a79b6faa585d55576e37e54c145037b
+MD5sum: 998cf54680077d706f0e5a951e112253
 Description: Sybase module for PHP [default]
  This package provides a Sybase module for PHP.
  .
@@ -1527,23 +1551,23 @@ Description: Sybase module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-tidy
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-tidy
+Installed-Size: 15
+Depends: php-common, php8.6-tidy
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-tidy_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7912
-SHA256: 3d71f991a605ea410862f1e58b36e3fe0c506705db9c0ef3d6103b26a895e9a5
-SHA1: f134380872100b4f078c4861f45199bbe84d870c
-MD5sum: 99ce4838567fab56142ad6c16729ac53
+Filename: pool/main/p/php-defaults/php-tidy_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: b262e5d13b5fbc3d16071ba42003e6910409e034805b546f599d6472ac38a03b
+SHA1: 3bb92be754b7512818a2f52d0296327cf351f7d4
+MD5sum: 135d2878c4ddd3bdb67f8e182464a767
 Description: tidy module for PHP [default]
  This package provides a tidy module for PHP.
  .
@@ -1551,23 +1575,23 @@ Description: tidy module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-xml
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-xml
+Installed-Size: 15
+Depends: php-common, php8.6-xml
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-xml_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7928
-SHA256: 67b75c8ca3f159143d8a4596ec4f96881cf70a54f78051038b3149e3b4448674
-SHA1: b059462248df3d0444b25727f8ef839c73581a60
-MD5sum: 1be8960414eb9573d7edf554a057a9fd
+Filename: pool/main/p/php-defaults/php-xml_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8372
+SHA256: d6c60c0c0c3b48ecf5252fdb4acf32a6e8c776ca0b4fe33f2f503c92647917cb
+SHA1: 2abf8324b8b62c06a8843a5a08adb8cdf198ff21
+MD5sum: f0c0c39b423d9f8faeffb8d0607d77ff
 Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP [default]
  This package provides a DOM, SimpleXML, WDDX, XML, and XSL module for PHP.
  .
@@ -1575,23 +1599,23 @@ Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-zip
-Source: php-defaults (101+debsuryorg12.1+php+1~buster1)
-Version: 2:8.4+101+debsuryorg12.1+php+1~buster1
+Source: php-defaults (108+debsuryorg12.1+1~buster1)
+Version: 2:8.6+108+debsuryorg12.1+1~buster1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php-common, php8.4-zip
+Installed-Size: 15
+Depends: php-common, php8.6-zip
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-zip_8.4+101+debsuryorg12.1+php+1~buster1_all.deb
-Size: 7904
-SHA256: a6b67b339c4bf803beafb819ba055a12c95cc18ac2f506425a2ec145e3811e3a
-SHA1: 37aade43c3a512e612bc67eaf18a2bb00b4bc4b7
-MD5sum: 6def0e4f0940df0e4b85f07305b449dc
+Filename: pool/main/p/php-defaults/php-zip_8.6+108+debsuryorg12.1+1~buster1_all.deb
+Size: 8352
+SHA256: aa26cdc9668eaa86644ab275509db1b6a72ceb98f95ca89edcd84d1ac39a62bc
+SHA1: 2c373d4203e288ab368f663a99c3d532082652f2
+MD5sum: 81b10f6ca5d5497b401c8f2a989d6a14
 Description: Zip module for PHP [default]
  This package provides a Zip module for PHP.
  .
@@ -1599,8 +1623,8 @@ Description: Zip module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.4).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php5.6
 Version: 5.6.40-110001~buster71
@@ -6086,20 +6110,20 @@ Description: Zip module for PHP
  for web development and can be embedded into HTML.
 
 Package: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 93
 Depends: libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common
 Provides: php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4_7.4.33-38001~buster72_all.deb
-Size: 59356
-SHA256: 4f2997bac041949a700e00d502e7bd361f84b5dcfda12a4b11962235cfc56bb9
-SHA1: 021a7319392494b666e5d470e979f15b7de50c07
-MD5sum: 069a8db9660bab0570221df397736267
+Filename: pool/main/p/php7.4/php7.4_7.4.33-42001~buster50091546833_all.deb
+Size: 60372
+SHA256: 69c899e3124a670116b15484537c19e8edfbcaf1baee0f2d34b08071457df8cf
+SHA1: a3c00d6d1d9547926b7c012a00ac4fd467da0bae
+MD5sum: c1ed54d1a22056536e7b49d7ff66b8a7
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you
  have at least one of the four server-side versions of the PHP interpreter
@@ -6112,20 +6136,20 @@ Description: server-side, HTML-embedded scripting language (metapackage)
 
 Package: php7.4-bcmath
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14)
 Provides: php-bcmath
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-bcmath_7.4.33-38001~buster72_amd64.deb
-Size: 14928
-SHA256: a863ffb806526a9c3868106f9f96cb230c4a4df5c4f65087ad879b92f468d04d
-SHA1: 30db88dd081704ba25b1cd2e7676196eed1279c9
-MD5sum: c75f41796ed08accf23ef244a4eab0ec
+Filename: pool/main/p/php7.4/php7.4-bcmath_7.4.33-42001~buster50091546833_amd64.deb
+Size: 14936
+SHA256: 82a6d92db8b2b1d0b3a0c70ee2a2dd36c144dd6e42d045037e7c030b88754e53
+SHA1: 4bde9869559e0793f5f5b69b70231457cf2d09cd
+MD5sum: d1e6d3a833df8864ab9aced5a7906e79
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
  .
@@ -6135,20 +6159,20 @@ Description: Bcmath module for PHP
 
 Package: php7.4-bz2
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libbz2-1.0, libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libbz2-1.0, libc6 (>= 2.14)
 Provides: php-bz2
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-bz2_7.4.33-38001~buster72_amd64.deb
-Size: 10188
-SHA256: 5529327edc43a3042faadc51564e441ca7ff1a73d2317a6a2efcbe63f375f7fd
-SHA1: c4a963a5cc0c60daf47250a65d7d370cfc904c0a
-MD5sum: 12ae9b40d9eaab6aa010ab539e5fdbab
+Filename: pool/main/p/php7.4/php7.4-bz2_7.4.33-42001~buster50091546833_amd64.deb
+Size: 10196
+SHA256: da9dfa74d877bce95ee6800c8d0024754bf62af0e9598a40eff8a461205ff7c2
+SHA1: d57f7005ca8af340e812d3b22def63fb794b4ff4
+MD5sum: e61b7eb1b72aea0fe32feb825aeb8bd1
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
  .
@@ -6158,21 +6182,21 @@ Description: bzip2 module for PHP
 
 Package: php7.4-cgi
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 9107
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-38001~buster72), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 9112
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~buster50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-cgi, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-cgi_7.4.33-38001~buster72_amd64.deb
-Size: 1393364
-SHA256: e81fc0ace0966a80a955cce00df7867353a5702531f371614c0479bfe164bc33
-SHA1: 3419cccba7aeb920bb96460f821591c899eb6ff9
-MD5sum: b265e1bef7527e0afafa4cfc5a189ea3
+Filename: pool/main/p/php7.4/php7.4-cgi_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1394324
+SHA256: 515e42bf142f151ee8b29d60bf4ee9730282da6393f2471b4e32f8172cb24f61
+SHA1: de441f269af957661c8875724ac04c5c39956606
+MD5sum: 684c2ce72d34b6d8123df645eb16a336
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -6188,21 +6212,21 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php7.4-cli
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4697
-Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-38001~buster72), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4694
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-42001~buster50091546833), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-cli, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-cli_7.4.33-38001~buster72_amd64.deb
-Size: 1433220
-SHA256: e7b42c60603c5a916412d021cce8b67056f39a76b4d153af4a25760ac2354d66
-SHA1: ac4e04bb136c2c92465c7971ebe0aebc6ec4ea76
-MD5sum: d773cd46516aca787d6083e414a51b2c
+Filename: pool/main/p/php7.4/php7.4-cli_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1434064
+SHA256: 069fa5af43d21d2818992285da293675a815415847f0080ce966e9542da9e8bf
+SHA1: f9a91976b18fc30656d86c29fb9cd9b223524166
+MD5sum: 8e963f59e47532174d0e1658ec5426cd
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php7.4 command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -6216,21 +6240,21 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php7.4-common
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 7025
-Depends: php-common (>= 1:81~), ucf, libc6 (>= 2.27), libffi6 (>= 3.0.10~rc8), libssl1.1 (>= 1.1.0)
+Depends: php-common (>= 2:103~), ucf, libc6 (>= 2.27), libffi6 (>= 3.0.10~rc8), libssl1.1 (>= 1.1.0)
 Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
 Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.4-calendar, php7.4-ctype, php7.4-exif, php7.4-ffi, php7.4-fileinfo, php7.4-ftp, php7.4-gettext, php7.4-iconv, php7.4-pdo, php7.4-phar, php7.4-posix, php7.4-shmop, php7.4-sockets, php7.4-sysvmsg, php7.4-sysvsem, php7.4-sysvshm, php7.4-tokenizer
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-common_7.4.33-38001~buster72_amd64.deb
-Size: 654244
-SHA256: da197d0789fd32f50e9ea06b658376ba465a95110f64d6bb03f34c6c2fc8bde9
-SHA1: 3a565ae13f51a9e5e04bcf7e5e48c869560ca4c3
-MD5sum: 5754f8c308adf0c5883f8abc614278d5
+Filename: pool/main/p/php7.4/php7.4-common_7.4.33-42001~buster50091546833_amd64.deb
+Size: 655264
+SHA256: ab345d0d60714f83f61b27565d37862e19e9f6facf4a2d61b6d8a2b7c3a7e39e
+SHA1: 4b023706a2911b5e71ae2ddd96b38e274b88f3f8
+MD5sum: a4a39a123178413e5d1cad0c0977a19a
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
  .
@@ -6240,21 +6264,21 @@ Description: documentation, examples and common module for PHP
 
 Package: php7.4-curl
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 135
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
 Breaks: php7.0-curl (<< 7.0.33-1~)
 Provides: php-curl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-curl_7.4.33-38001~buster72_amd64.deb
-Size: 32100
-SHA256: 09bb81301c917da68372232633331f450e70f8d301ac39054fef834030f64e23
-SHA1: 9beb23cc79fb084402f4af45706f3455915f193f
-MD5sum: 6e62da972bd3139cc76308a385f9b00d
+Filename: pool/main/p/php7.4/php7.4-curl_7.4.33-42001~buster50091546833_amd64.deb
+Size: 32076
+SHA256: a0685a2f14febb6daa16c1c1a4479d6981249ae5486e78c39263cc490ca7043a
+SHA1: 224e41272204a2f29615c75f0a737ef43964c2bb
+MD5sum: 02abce56bc74be06417affabffe71238
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
  .
@@ -6264,20 +6288,20 @@ Description: CURL module for PHP
 
 Package: php7.4-dba
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
 Provides: php-dba
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-dba_7.4.33-38001~buster72_amd64.deb
-Size: 23636
-SHA256: 4116f7d48a4b0185e729f87ac834ad4c95a0493041edbf164e94919194aa4501
-SHA1: e5ff082ae7b54757e86c42b1a94d1df05cae148e
-MD5sum: 5997955eb64c32ece5f452818fc9a480
+Filename: pool/main/p/php7.4/php7.4-dba_7.4.33-42001~buster50091546833_amd64.deb
+Size: 23652
+SHA256: 84539c6f608b4521136ed000c9a74817e395e46a9890443c7a659dc40a032930
+SHA1: a462953ba430dafbabc5994979052f59bf765e0b
+MD5sum: b7e8d9a09d220da725650317a0180a8b
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
  .
@@ -6287,21 +6311,21 @@ Description: DBA module for PHP
 
 Package: php7.4-dev
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4742
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-38001~buster72), php7.4-common (= 1:7.4.33-38001~buster72), pkg-config, shtool, libtool (>= 2.4.6-0.1~)
+Installed-Size: 4750
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-42001~buster50091546833), php7.4-common (= 1:7.4.33-42001~buster50091546833), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-dev_7.4.33-38001~buster72_amd64.deb
-Size: 432776
-SHA256: 9f57a905e8c8559b80dc371d2523bbbd5da1329f5d205d8d4ad79ff2ac468e85
-SHA1: bb17f5332a5b565afcc797f8f72fc4dfc9f1cffb
-MD5sum: 3cbf383e78897adb277788addaced6fd
+Filename: pool/main/p/php7.4/php7.4-dev_7.4.33-42001~buster50091546833_amd64.deb
+Size: 434048
+SHA256: 7428e9823efdb54b6700f6a8eaf6e251f6efaff3042154736c41c9a5a8a41cbc
+SHA1: a5cf3aaa044c889b74032459d15a719eb1d78606
+MD5sum: 49b36f1b8e2247a1a6ceb0e5ecf5ba05
 Description: Files for PHP7.4 module development
  This package provides the files from the PHP7.4 source needed for compiling
  additional modules.
@@ -6312,20 +6336,20 @@ Description: Files for PHP7.4 module development
 
 Package: php7.4-enchant
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
 Provides: php-enchant
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-enchant_7.4.33-38001~buster72_amd64.deb
-Size: 9128
-SHA256: 7191d7d6185221268401da5bab66ca81250ae1a77ff22c0ae03c9d8ac5610326
-SHA1: 2920675158bfe0225811cd0efbca7c273f329fb8
-MD5sum: caace7e9000281da70d538bed5a47fa4
+Filename: pool/main/p/php7.4/php7.4-enchant_7.4.33-42001~buster50091546833_amd64.deb
+Size: 9148
+SHA256: 840c1758450fc6158a2f375b26498ac88b0170302b6eeeab5bdc9764bf0a2275
+SHA1: a3689b9014880c17c13d2f934700fc92c2a336fb
+MD5sum: 654694f15537b4e1c7507c21ba814d52
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
  .
@@ -6335,21 +6359,21 @@ Description: Enchant module for PHP
 
 Package: php7.4-fpm
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4739
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-38001~buster72), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4736
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~buster50091546833), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-fpm, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-fpm_7.4.33-38001~buster72_amd64.deb
-Size: 1446720
-SHA256: b74c588d804386ce666cd03f399c4bc7c1310c37b352eb56200f8c8bdc469aab
-SHA1: 9e7cb32be20f306eed99f815d4e0147f93fae41d
-MD5sum: 70d385be2be884fddc609bd0e1b68ec2
+Filename: pool/main/p/php7.4/php7.4-fpm_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1447024
+SHA256: 9e34972cee0af9356b6d478434279d655be6f2eeefef8b5f97001e5f4519282d
+SHA1: c38d89a1391f70ab9c0ffadf33e829cf6c68ba28
+MD5sum: 0b7ca2e2e02ea006eac26aaa6c5c8b25
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
@@ -6364,20 +6388,20 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php7.4-gd
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 139
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.4), libgd3 (>= 2.1.1)
 Provides: php-gd
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-gd_7.4.33-38001~buster72_amd64.deb
-Size: 27784
-SHA256: 6f88b8bc01dbfa18542607dda3112f36bf009b6c364231f11147cf283dd70d9e
-SHA1: 722e79b891a7de2ebc4f05b13f6182629621638c
-MD5sum: e10996a4bf62557bb06ebf6cc91a889c
+Filename: pool/main/p/php7.4/php7.4-gd_7.4.33-42001~buster50091546833_amd64.deb
+Size: 27788
+SHA256: a0869a24b09fd69c4b401c6ce187771f706720fec01ab347d5736a8d087ce73d
+SHA1: 2e5a927a2d0f090c4518496e53da567c1b76069c
+MD5sum: 026ae8047cf4f82190ed262de310dbaa
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
  .
@@ -6387,20 +6411,20 @@ Description: GD module for PHP
 
 Package: php7.4-gmp
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 103
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.4), libgmp10
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.4), libgmp10
 Provides: php-gmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-gmp_7.4.33-38001~buster72_amd64.deb
-Size: 20616
-SHA256: 1be68155da23c1c0d0d66928e59f2d092faea1c1c7bf724a0ac8557ed6e0d6a9
-SHA1: 5d27e8677ec5ee0f2aa763fb6a33bdb492812dda
-MD5sum: fdba39482205ca6ebfb2ddbfd0fd67ee
+Filename: pool/main/p/php7.4/php7.4-gmp_7.4.33-42001~buster50091546833_amd64.deb
+Size: 20608
+SHA256: 34d78857537ee2f2a9e5ad13c0c01c96166a22d99455f0eb347ce4616a6f6762
+SHA1: 51bcb2d9eb91b26c2b1b11d655903afcc817560a
+MD5sum: 7639b8f5e7925a4166b8647a1d18fbad
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
  .
@@ -6410,20 +6434,20 @@ Description: GMP module for PHP
 
 Package: php7.4-imap
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 127
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc-client2007e, libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc-client2007e, libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
 Provides: php-imap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-imap_7.4.33-38001~buster72_amd64.deb
-Size: 30968
-SHA256: 12f743ad49018eaf9c96dabb26823581b7419b37454f1f834e47890f8845be33
-SHA1: 2a78519375344d9bbbfb2a87b7fd8a9ee8f31132
-MD5sum: d97cd26f2a00843bbcbadc5c932be369
+Filename: pool/main/p/php7.4/php7.4-imap_7.4.33-42001~buster50091546833_amd64.deb
+Size: 30948
+SHA256: aa6d062d302e11f92bef64e3431b6e5fab3bb1f4fc94ade45d74a161a8cd2306
+SHA1: 6404598116ab5d821e43bcfc285ae69618862d8b
+MD5sum: 2c1ab92b68300a74e5f4591a5e98a16c
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
  .
@@ -6433,20 +6457,20 @@ Description: IMAP module for PHP
 
 Package: php7.4-interbase
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
 Provides: php-pdo-firebird, php7.4-pdo-firebird
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-interbase_7.4.33-38001~buster72_amd64.deb
-Size: 14300
-SHA256: acaad8791c1d22446e29ea67b3908acafaf4595bff794ff01dee50832b0ef013
-SHA1: 0f33ebe65622c83c2b82ede2ac913d26b8d480dd
-MD5sum: 790f438e2a3ac05a8b47901110d6daf3
+Filename: pool/main/p/php7.4/php7.4-interbase_7.4.33-42001~buster50091546833_amd64.deb
+Size: 14316
+SHA256: 7c8cf66abcbddf3c032920128f503d714c5d815698fdd8355567e93593386969
+SHA1: b4db5c4d84ca5647b915d0619266aab531026654
+MD5sum: de6edfef8f505294fb10ede0ccc1989a
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
  .
@@ -6456,20 +6480,20 @@ Description: Interbase module for PHP
 
 Package: php7.4-intl
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 507
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
 Provides: php-intl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-intl_7.4.33-38001~buster72_amd64.deb
-Size: 126576
-SHA256: 7502e73c87b19dd9c13096a8191dd1384b066f294d177478563d66edd6cb2f3f
-SHA1: 6e9762893c0328223df15030138baaf18abb968a
-MD5sum: 2fad0e95d576273c891b1d4fbb7e0484
+Filename: pool/main/p/php7.4/php7.4-intl_7.4.33-42001~buster50091546833_amd64.deb
+Size: 126160
+SHA256: cb6db578aefa7b35a603fd8608eb723812c23d312e92f9ff721c072af7bbcd18
+SHA1: 9f4e4bcec2be8fd624c142b97eafbe95dadb1579
+MD5sum: ef65dddbe7065baa070c2bc00f34f44d
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
  .
@@ -6479,20 +6503,20 @@ Description: Internationalisation module for PHP
 
 Package: php7.4-json
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 75
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14)
 Provides: php-json
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-json_7.4.33-38001~buster72_amd64.deb
+Filename: pool/main/p/php7.4/php7.4-json_7.4.33-42001~buster50091546833_amd64.deb
 Size: 18532
-SHA256: e7419b41ff5b86908a8a699e27cd9e318cd4fce28387ff23b255870a1d846e23
-SHA1: bd0fea5bd069816918cf1660ef8797a874d3388a
-MD5sum: 1818a28d3ac9885c2c0c67fa784729ba
+SHA256: 28d4034072f33f56b35d12616f483afcbea69a60b521cf60b94a3cd2265c3679
+SHA1: 4e6a92563bd359565fa4beb64a05add18e9a5385
+MD5sum: 8640db06ab6f90d0627f1d9c2a9707e1
 Description: JSON module for PHP
  This package provides the JSON module(s) for PHP.
  .
@@ -6502,20 +6526,20 @@ Description: JSON module for PHP
 
 Package: php7.4-ldap
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 127
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25), libsasl2-2 (>= 2.1.27+dfsg)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25), libsasl2-2 (>= 2.1.27+dfsg)
 Provides: php-ldap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-ldap_7.4.33-38001~buster72_amd64.deb
-Size: 29628
-SHA256: aeb0f0156d3de2cb21bc2c03119916501b8203be5d9a6f7267439548198adc29
-SHA1: b1dbe9189b08c51305ec88c9daff639a0cf11565
-MD5sum: e399941eff50814585acc574bd482a69
+Filename: pool/main/p/php7.4/php7.4-ldap_7.4.33-42001~buster50091546833_amd64.deb
+Size: 29680
+SHA256: 2e1120b0a6b4b338f4627e033ecea83a83b32aedd54b94ad40af89761a7fbc48
+SHA1: a1e2d787b96c8540961d88e365cce35e52c5c06d
+MD5sum: ece7eee081aaf55b577233f50372d7df
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
  .
@@ -6525,21 +6549,21 @@ Description: LDAP module for PHP
 
 Package: php7.4-litespeed
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4575
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-38001~buster72), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4572
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~buster50091546833), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-json, php-litespeed, php7.4-json, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-litespeed_7.4.33-38001~buster72_amd64.deb
-Size: 1397080
-SHA256: 2bcd8dfa20bfe128ce1d94b7d4c9baab9bf6302a370a57fde35efb5e8bbadd3b
-SHA1: f47ce449cf32971f761399780e41997ddddf2e8a
-MD5sum: 51909fb757d74c07e316876508e4161f
+Filename: pool/main/p/php7.4/php7.4-litespeed_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1396220
+SHA256: 6889b1278d423cf925be4a8d0d7045e710b64cfe76103bb245ee6268aa6fb9d2
+SHA1: f99ae5c6183af17021f79118a2ba33453b4c3b8c
+MD5sum: ea74fda6ab007a27d773f5420e52934c
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -6553,20 +6577,20 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php7.4-mbstring
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1069
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libonig5 (>= 6.8.1)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libonig5 (>= 6.8.1)
 Provides: php-mbstring
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-mbstring_7.4.33-38001~buster72_amd64.deb
-Size: 398016
-SHA256: 101e9e04a744f8199f76dfa33369fe2fc3ce3c5bd9913ff2d6b35fd74a9a2eb9
-SHA1: 58083f3e1944b9a7fde0d5150a122add0fb7eb6c
-MD5sum: db30b61b578fb6a200db9d27617c03f9
+Filename: pool/main/p/php7.4/php7.4-mbstring_7.4.33-42001~buster50091546833_amd64.deb
+Size: 399528
+SHA256: 2446a344345256263526878a9b72886fb320f8b5aac579510dd518b5f07a2844
+SHA1: 76b16e4d06be3f75191c576bec8ae64657037dd6
+MD5sum: c6986912dd9d58766fe3a45a5e65ecaf
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
  .
@@ -6576,20 +6600,20 @@ Description: MBSTRING module for PHP
 
 Package: php7.4-mysql
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 467
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.15)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.15)
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.4-mysqli, php7.4-mysqlnd, php7.4-pdo-mysql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-mysql_7.4.33-38001~buster72_amd64.deb
-Size: 121880
-SHA256: 690aa5dc122473f0d0c6514befdb8bc644849c60a2bb61652bc00eb9f1892063
-SHA1: 2fb113f24ee2af579473c02eee32806766997368
-MD5sum: 23f37b781b93571e04dec381edf11066
+Filename: pool/main/p/php7.4/php7.4-mysql_7.4.33-42001~buster50091546833_amd64.deb
+Size: 122160
+SHA256: 780f9d6cd010368cad52332f8b93a60257489daf4e0ba242f651efc00ecea1f8
+SHA1: cbd421957967407fa74d1ae92f3d61564d1f084c
+MD5sum: adaca0853083292995c0dd7239dc2af7
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
  .
@@ -6599,20 +6623,20 @@ Description: MySQL module for PHP
 
 Package: php7.4-odbc
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
 Provides: php-odbc, php-pdo-odbc, php7.4-pdo-odbc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-odbc_7.4.33-38001~buster72_amd64.deb
-Size: 31348
-SHA256: f34ed265686d19b9f201162315dcfce90e2447e76ce9bc558afe308ccdc26bc7
-SHA1: 926d58d145cccf0523a5fd93d8c1a994269e45cd
-MD5sum: 8391c4156f56f09a77beb77242f9879d
+Filename: pool/main/p/php7.4/php7.4-odbc_7.4.33-42001~buster50091546833_amd64.deb
+Size: 31372
+SHA256: a369adf1e4af1ec02b0b8bbcf59e2dacc6baac940c4e684c62c422fa63bc7896
+SHA1: 7e5a821487038dc5f13f3bfbb3c730528d78f513
+MD5sum: f7a0659f768396b8faf8b0ba63022ae8
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
  .
@@ -6622,20 +6646,20 @@ Description: ODBC module for PHP
 
 Package: php7.4-opcache
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 567
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.27)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.27)
 Provides: php-opcache
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-opcache_7.4.33-38001~buster72_amd64.deb
-Size: 199096
-SHA256: 35d3bfd686a6dfa533024101088d1230a720b42a9b00bb6d342f15c27a8f8320
-SHA1: df2d6db271783d5d5cfc6353220d35e6f52e7348
-MD5sum: a13ecacc8ac97973751b3601d517eaf1
+Filename: pool/main/p/php7.4/php7.4-opcache_7.4.33-42001~buster50091546833_amd64.deb
+Size: 199112
+SHA256: 3583c5410c485fabb34cc9447350e832fdc5451d8e75d2d346dda855ba04fa43
+SHA1: 4bf812ad37fe7c91f96bc7642e7104b6553d41ea
+MD5sum: 5c6c3e22bf03117a480aac12853cbc27
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
  .
@@ -6645,20 +6669,20 @@ Description: Zend OpCache module for PHP
 
 Package: php7.4-pgsql
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 223
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libpq5 (>= 9.3~)
 Provides: php-pdo-pgsql, php-pgsql, php7.4-pdo-pgsql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-pgsql_7.4.33-38001~buster72_amd64.deb
-Size: 58652
-SHA256: 91f5ccd48316e10723c2332be65b25956751b5da7c2a6835e1eb17fb394825a9
-SHA1: b3dd2b5e9f6ce848f4d040a027cc110921047d9e
-MD5sum: 0fa8e304cba777ba071944e8e3331163
+Filename: pool/main/p/php7.4/php7.4-pgsql_7.4.33-42001~buster50091546833_amd64.deb
+Size: 58596
+SHA256: 731caaf10834833353c68e2d61f301707f9eb32d2a80d360f730c9e1de740910
+SHA1: 6da06a6f982f6ee5760c1c5b2d5641e06243eef2
+MD5sum: 2e11efee6fb10d99a70f3b8fc91fc837
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
  .
@@ -6668,21 +6692,22 @@ Description: PostgreSQL module for PHP
 
 Package: php7.4-phpdbg
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4798
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-38001~buster72), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 4795
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~buster50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
+Suggests: tzdata-legacy
 Provides: php-phpdbg, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-phpdbg_7.4.33-38001~buster72_amd64.deb
-Size: 1474392
-SHA256: 5fdea66b04adbee68aa9fa0556f54510e461fbed2cb2444586592f6153ea42db
-SHA1: 6f829849930e4ac04ea1a4b05987fe8ceca45aa1
-MD5sum: 85ef0c2bb8db8c402697364bdcb8aaca
+Filename: pool/main/p/php7.4/php7.4-phpdbg_7.4.33-42001~buster50091546833_amd64.deb
+Size: 1474800
+SHA256: 876b92ee907997d3c0011667c17707a39c68e07550ec99577616c51bb5cb592f
+SHA1: e0c6f8f87dd0427c03c3a0e9a73adaf9473cf161
+MD5sum: 67850798c641fc8e345d4ed620e5bca3
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -6696,20 +6721,20 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php7.4-pspell
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libaspell15, libc6 (>= 2.4)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libaspell15, libc6 (>= 2.4)
 Provides: php-pspell
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-pspell_7.4.33-38001~buster72_amd64.deb
-Size: 8412
-SHA256: 0d8c8f3b96db3263cb62d2c84a610dd031999b4b87888dfa314590e42db9e41f
-SHA1: 9a73d61bd736cbd67123429bc1c61d2d4f5b7cad
-MD5sum: 0708fcb9cc451769bc0aeeb092db4d7c
+Filename: pool/main/p/php7.4/php7.4-pspell_7.4.33-42001~buster50091546833_amd64.deb
+Size: 8424
+SHA256: 6835792a075e3e3c266a0b062bc557b90ea1ce9d11d67040856317b240816d10
+SHA1: 9684627ca775fade0e5159653248a20f28344cb5
+MD5sum: a2bd7de2e9ff11f1ba94bd4fe4bb3323
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
  .
@@ -6719,20 +6744,20 @@ Description: pspell module for PHP
 
 Package: php7.4-readline
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0), libncurses6 (>= 6), libtinfo6 (>= 6)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0), libncurses6 (>= 6), libtinfo6 (>= 6)
 Provides: php-readline
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-readline_7.4.33-38001~buster72_amd64.deb
-Size: 12108
-SHA256: 0cfad00f178a5de47b0ac17a8e6810bfbd6e5854077c8c4ec50a7b3f8be951ee
-SHA1: afaf689d0667208875d4235080099e422f1d077d
-MD5sum: 2a440e838f7f31876cce98a201571b4b
+Filename: pool/main/p/php7.4/php7.4-readline_7.4.33-42001~buster50091546833_amd64.deb
+Size: 12152
+SHA256: 047513ec4035b93ee0ada68f5d173bd1c9975175fa15c767257f6c79366d8d62
+SHA1: f27971455ac99cd19813613932465c388a7fe5f4
+MD5sum: f103df82377d6f804b138f561dcc1732
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
  .
@@ -6742,21 +6767,21 @@ Description: readline module for PHP
 
 Package: php7.4-snmp
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 83
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg), libssl1.1 (>= 1.1.0)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg), libssl1.1 (>= 1.1.0)
 Recommends: snmp
 Provides: php-snmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-snmp_7.4.33-38001~buster72_amd64.deb
-Size: 18308
-SHA256: 32b8f5fc3af36dfec14d11cd1ca4012a9cfe41fd04ad92eff6871f62993d9f32
-SHA1: 0cc591b405db44430fe50ada913de55054010c04
-MD5sum: 7f0c8fef9fe566228b3e97c092183b01
+Filename: pool/main/p/php7.4/php7.4-snmp_7.4.33-42001~buster50091546833_amd64.deb
+Size: 18328
+SHA256: 5d7f19a640d27d173c7cc9272e45f7466baa9ab5b5c02d410fb45cb5f2c0532b
+SHA1: 667cf3c2780585814dd7bbc69c7003504105c231
+MD5sum: 0bec2fe081e9dfcd28448f13c0b3e697
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
  .
@@ -6766,20 +6791,20 @@ Description: SNMP module for PHP
 
 Package: php7.4-soap
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 335
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Installed-Size: 339
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libxml2 (>= 2.7.4)
 Provides: php-soap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-soap_7.4.33-38001~buster72_amd64.deb
-Size: 115016
-SHA256: c3b270301fa6eba380b419d2c1a2e1942a260fd19bee8fa7e3b1811c4dd814a1
-SHA1: bb466bb2ddeeb3d7223b14fc64161a9ac5d91990
-MD5sum: 0971458cd1449737ee30b09c5424e0a4
+Filename: pool/main/p/php7.4/php7.4-soap_7.4.33-42001~buster50091546833_amd64.deb
+Size: 115208
+SHA256: 212ef6713deeb9be8088f0c8b32d630e830b10fea226ae48b6d1b1883f083f4f
+SHA1: 63c508adf09ce62ee753fa66d853ecb25eea6a9e
+MD5sum: 81945d7cd5003af0a078388af3404eaf
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
  .
@@ -6789,20 +6814,20 @@ Description: SOAP module for PHP
 
 Package: php7.4-sqlite3
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 123
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
 Provides: php-pdo-sqlite, php-sqlite3, php7.4-pdo-sqlite
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-sqlite3_7.4.33-38001~buster72_amd64.deb
-Size: 26740
-SHA256: be46f18aa35471d90dcc2742d06c4e8f2538f2cf41ff937bf01af9e9307c8c78
-SHA1: 6039de02ea5a24e43f076466b01064f6c662fe0d
-MD5sum: 7c36f74474f6fb03a8a1038de1c60c52
+Filename: pool/main/p/php7.4/php7.4-sqlite3_7.4.33-42001~buster50091546833_amd64.deb
+Size: 26820
+SHA256: 7c0cc2a92b658d61617a83e1800c6b805ed13197854da2aa3a4926e449bcc0f6
+SHA1: 8fefdaee020c36c04865988e3047228a18c34495
+MD5sum: 1c71fdca693603609fa55cffe8017a0a
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
  .
@@ -6812,20 +6837,20 @@ Description: SQLite3 module for PHP
 
 Package: php7.4-sybase
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 59
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libsybdb5 (>= 0.63)
 Provides: php-pdo-dblib, php7.4-pdo-dblib
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-sybase_7.4.33-38001~buster72_amd64.deb
+Filename: pool/main/p/php7.4/php7.4-sybase_7.4.33-42001~buster50091546833_amd64.deb
 Size: 11972
-SHA256: a21d667895af6dbee7542f65c950ac142fde36225728cc443e518d0f20dc628e
-SHA1: efb6568841f3e9307418e834cf09dcd6e604c244
-MD5sum: d4e86ecac9ad197ec957069f37d31664
+SHA256: a2d766b9cfa311132654c06b34e5c136731c9efd0686ce9bfa6cc4dea04940bf
+SHA1: 1b8f041fd441faf4a72cbe95fe82282ad548b0e6
+MD5sum: 5b1e5990c53852f406819feaf7dbbf43
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
  .
@@ -6835,20 +6860,20 @@ Description: Sybase module for PHP
 
 Package: php7.4-tidy
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 87
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
 Provides: php-tidy
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-tidy_7.4.33-38001~buster72_amd64.deb
-Size: 17460
-SHA256: 3b25d5ef6749c652fb6d0454e54c30a0c12eb4e100f95e3ebddd5013aed954c1
-SHA1: 016cc7314d380565595c32fa665b060c30712734
-MD5sum: 5e5a4dd038ee196823ed8cda2b53bd2a
+Filename: pool/main/p/php7.4/php7.4-tidy_7.4.33-42001~buster50091546833_amd64.deb
+Size: 17492
+SHA256: 99dcddde59849b84eff8167ea9922cb05ddc4898254840e2b1c3be10dee2aabb
+SHA1: d7cca2aaf260d10eb3c22d4052dc47a83a49a4e8
+MD5sum: 5e650ed8391d44c63b2efd3bfef914d6
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
  .
@@ -6858,22 +6883,22 @@ Description: tidy module for PHP
 
 Package: php7.4-xml
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 433
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php7.4-xsl (<< 7.0.3-6~)
 Replaces: php7.4-xsl (<< 7.0.3-6~)
 Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.4-dom, php7.4-simplexml, php7.4-xmlreader, php7.4-xmlwriter, php7.4-xsl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-xml_7.4.33-38001~buster72_amd64.deb
-Size: 99632
-SHA256: 01e37dd5be7152dd3de90b3a4b84ce3e992f2937de1017f7b0d0140b2edc5d10
-SHA1: 70fbe43bb626b511de3dde4672d852c4b3ebcbc2
-MD5sum: 2dcde546be6c382261515e085c3e85b8
+Filename: pool/main/p/php7.4/php7.4-xml_7.4.33-42001~buster50091546833_amd64.deb
+Size: 99824
+SHA256: ff82dcabe188f64d559d8fb2a08225a72ea45a7a75f29c537380dc603e04bdab
+SHA1: f55d215b9e78758b90e8e0819905e36d37f9730b
+MD5sum: 0b90dbe34d33998086c5c4463452dc98
 Description: DOM, SimpleXML, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
  .
@@ -6883,20 +6908,20 @@ Description: DOM, SimpleXML, XML, and XSL module for PHP
 
 Package: php7.4-xmlrpc
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.14), libxml2 (>= 2.6.27), libxmlrpc-epi0
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.14), libxml2 (>= 2.6.27), libxmlrpc-epi0
 Provides: php-xmlrpc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-xmlrpc_7.4.33-38001~buster72_amd64.deb
-Size: 12692
-SHA256: d29e38bf64f519808a718cf40507ad17bf307e7ec649f1de4544eeff373864cc
-SHA1: a74a030a38684fc04e7e20eab5d4c98e25349489
-MD5sum: 06df2fc09329e2a8c401efb8162e0f13
+Filename: pool/main/p/php7.4/php7.4-xmlrpc_7.4.33-42001~buster50091546833_amd64.deb
+Size: 12704
+SHA256: c71cd7e08a1331fa4c7f5a7618858a3af4f18603b64898ab0a7f272e1deb5644
+SHA1: 1d5bf1ad00905208c8c4030805db140ef1a86bc4
+MD5sum: e6accbc575e7e1cebafad76979390695
 Description: XMLRPC-EPI module for PHP
  This package provides the XMLRPC-EPI module(s) for PHP.
  .
@@ -6906,39 +6931,39 @@ Description: XMLRPC-EPI module for PHP
 
 Package: php7.4-xsl
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 90
 Depends: php7.4-common, php7.4-xml
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-xsl_7.4.33-38001~buster72_all.deb
-Size: 58980
-SHA256: 97445ce026f3e20ff7992bf137242abd440b0e49157e2991f5e15af85a2b4c31
-SHA1: 6c21747a8dbc58d005b3c227f70cecaa4714db5d
-MD5sum: d1bae549bbfe88a6cbaf51355c2656d7
+Filename: pool/main/p/php7.4/php7.4-xsl_7.4.33-42001~buster50091546833_all.deb
+Size: 59992
+SHA256: 4829d840f42be34dda6c330a7d07183477caf1a51f47a021c39ca878fc4742af
+SHA1: f0931d6920d6116c6c1b18583bf15fb8a228eb56
+MD5sum: 26aab836579f694c0eb3d3c49eef5b45
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
  removed.
 
 Package: php7.4-zip
 Source: php7.4
-Version: 1:7.4.33-38001~buster72
+Version: 1:7.4.33-42001~buster50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-38001~buster72), libc6 (>= 2.27), libzip4 (>= 1.3.2)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~buster50091546833), libc6 (>= 2.27), libzip4 (>= 1.3.2)
 Provides: php-zip
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-zip_7.4.33-38001~buster72_amd64.deb
-Size: 21444
-SHA256: 67eadfdeaac81198390f1e1659cc91e6d9c02efc585008c0820b19edbe856764
-SHA1: 5773ec328f5c2e6876144b143cf0273dbf0e17f4
-MD5sum: 6ac41811bd9243f1eae7ca58fcef5313
+Filename: pool/main/p/php7.4/php7.4-zip_7.4.33-42001~buster50091546833_amd64.deb
+Size: 21464
+SHA256: 7dac8fe9c632b1ab3f5d6aa306e8d0f4296e185d69817d82b1392fe4f0187259
+SHA1: 4d5adc4bfeb3cf4acd4535797f9b181ad2909bca
+MD5sum: 4e02ee6975181452edeb282e8d6cc5e0
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
  .
