@@ -63,7 +63,11 @@ in the actions cache (`cache/apt/<dist>/`) across runs. For heavier reuse
 set the repo variable `APT_PROXY` (e.g. `http://192.168.1.5:3142` for an
 apt-cacher-ng instance on the LAN) - build.sh then routes plain-HTTP repos
 through it and rewrites HTTPS sources to the proxy's `HTTPS///` scheme so
-their payloads cache too.
+their payloads cache too. `SEC_GIT_MIRROR` (e.g.
+`git://192.168.1.5/php-src-security.git`) swaps the ~150MB
+php-src-security clone for a LAN `git daemon` mirror - build.sh only uses
+it when the mirror's branch tip matches upstream, so a stale mirror falls
+back to GitHub instead of silently building an old commit.
 
 Locally:
 
