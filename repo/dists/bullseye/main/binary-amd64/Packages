@@ -1,17 +1,17 @@
 Package: libapache2-mod-php
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 40
+Installed-Size: 43
 Depends: libapache2-mod-php8.6
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/libapache2-mod-php_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 8136
-SHA256: 8af02b95aac36de44e2fcaf8fd4e04b339b7354af1a5183aa204b1c5c3794b82
-SHA1: fb5ca564ee47069675ffa570aca8933e5d85c292
-MD5sum: c66a2774d1e6c9a7ca8ca770a87ab45c
+Filename: pool/main/p/php-defaults/libapache2-mod-php_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8568
+SHA256: 7729ffcd474daa7f391d129a9dc9bf2cd3d43c554f5b7719083f2af2c77c0084
+SHA1: 57a909043ccc120199fa65e7f8e8f1c50e16e1b7
+MD5sum: a9c14829bfe3501405a30bcdd1f40006
 Description: server-side, HTML-embedded scripting language (Apache 2 module) (default)
  This package provides the PHP module for the Apache 2 webserver.
  .
@@ -19,8 +19,8 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module) (de
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: libapache2-mod-php5.6
 Source: php5.6
@@ -174,22 +174,22 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libapache2-mod-php7.4
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4618
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-37001~bullseye46), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 4622
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
-Suggests: php-pear
+Suggests: php-pear, tzdata-legacy
 Provides: libapache2-mod-php, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: httpd
-Filename: pool/main/p/php7.4/libapache2-mod-php7.4_7.4.33-37001~bullseye46_amd64.deb
-Size: 1381432
-SHA256: 1b5c369172eb1334e6290c787d20554989b90d02fe824957f7d388698160f831
-SHA1: c81398aa87d1f9a522556a39c8c060da79e63617
-MD5sum: 341a74a938f923be214a0b5450ca95ec
+Filename: pool/main/p/php7.4/libapache2-mod-php7.4_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1383068
+SHA256: 78218caaab91f8b5b7830b21788dd82580eac539ba675ee06040300d5d3d349d
+SHA1: d016a685668ed482fc410325efc8c53477fc0816
+MD5sum: 5687a9b3ee070b5fce7e0105951c4535
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
  found in the apache2-mpm-prefork package).  Please note that this package
@@ -415,19 +415,19 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
  for web development and can be embedded into HTML.
 
 Package: libphp-embed
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: libphp8.6-embed
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/libphp-embed_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7984
-SHA256: 0b81b030c29f1b83367e19bc0efbb3274fa9b06ee7c0aa29dcf01989ac3fafc5
-SHA1: 78bdacc5fcbdd3a2a81bbd8d1c0fcce2e35814f0
-MD5sum: 0f0cdb904550c7ea5c54ca18e385252f
+Filename: pool/main/p/php-defaults/libphp-embed_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8412
+SHA256: 873d7a3c075124ee11267f8033a5d46ddfb250ad4bb866f24299017d8f2368cd
+SHA1: 6e3214c695ba25acbc0d882559fa43d15dd32ab0
+MD5sum: cfdb52026267d16f511f69fdabe69c5c
 Description: HTML-embedded scripting language (Embedded SAPI library) (default)
  This package provides the library /usr/lib/libphp.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -436,8 +436,8 @@ Description: HTML-embedded scripting language (Embedded SAPI library) (default)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: libphp5.6-embed
 Source: php5.6
@@ -601,21 +601,21 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: libphp7.4-embed
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4599
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-37001~bullseye46), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4603
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: libphp-embed, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/libphp7.4-embed_7.4.33-37001~bullseye46_amd64.deb
-Size: 1376756
-SHA256: 6be7ea56782282b0b7f5bb4f66d3e9d1f56c425f0f05fc25d4f2fdbc34e9c243
-SHA1: b9fb5b528a531e89b4532633523493e22204e38b
-MD5sum: 300a0e3e9cc3e912b8091d3b051981bb
+Filename: pool/main/p/php7.4/libphp7.4-embed_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1376364
+SHA256: f57b6c87ff2c34644ef5b18fbc161451692e9a0e8b425a694449c9889bf87e97
+SHA1: a777299509cfa1c8e2d8c58f2636d60cbc82c189
+MD5sum: fe25a3db7812ee7ebf6494ab165327f9
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp7.4.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -858,60 +858,60 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
  have been warned.
 
 Package: php
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php8.6
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7904
-SHA256: 43ccb3035e9d44814e1c210f01a7ea5874582ca7df008bb9273325a363612c96
-SHA1: f1ad378bd7290c0bd6d75f8df614c046f600b270
-MD5sum: f9c8a5677d2d8149c7d25e0c701e0436
+Filename: pool/main/p/php-defaults/php_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8332
+SHA256: 9cae8c78f2b8eea5cc1dbf1aca9ddc3ac8d68dc1610e36ba00387b70a7219f52
+SHA1: 3dd5942b27eb202a5772cace1629150656fbc12b
+MD5sum: e1bb14e9a3a67f0f7903d43a0877a185
 Description: server-side, HTML-embedded scripting language (default)
  PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-all-dev
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
-Depends: php5.6-dev, php5.6-json, php5.6-mbstring, php5.6-xml, php7.0-dev, php7.0-json, php7.0-mbstring, php7.0-xml, php7.1-dev, php7.1-json, php7.1-mbstring, php7.1-xml, php7.2-dev, php7.2-json, php7.2-mbstring, php7.2-xml, php7.3-dev, php7.3-json, php7.3-mbstring, php7.3-xml, php7.4-dev, php7.4-json, php7.4-mbstring, php7.4-xml, php8.0-dev, php8.0-json, php8.0-mbstring, php8.0-xml, php8.1-dev, php8.1-json, php8.1-mbstring, php8.1-xml, php8.2-dev, php8.2-json, php8.2-mbstring, php8.2-xml, php8.3-dev, php8.3-json, php8.3-mbstring, php8.3-xml, php8.4-dev, php8.4-json, php8.4-mbstring, php8.4-xml, php8.5-dev, php8.5-json, php8.5-mbstring, php8.5-xml
+Installed-Size: 15
+Depends: php-common (>= 2:108+debsuryorg12.1+1~bullseye1), php5.6-dev, php5.6-json, php5.6-mbstring, php5.6-xml, php7.0-dev, php7.0-json, php7.0-mbstring, php7.0-xml, php7.1-dev, php7.1-json, php7.1-mbstring, php7.1-xml, php7.2-dev, php7.2-json, php7.2-mbstring, php7.2-xml, php7.3-dev, php7.3-json, php7.3-mbstring, php7.3-xml, php7.4-dev, php7.4-json, php7.4-mbstring, php7.4-xml, php8.0-dev, php8.0-json, php8.0-mbstring, php8.0-xml, php8.1-dev, php8.1-json, php8.1-mbstring, php8.1-xml, php8.2-dev, php8.2-json, php8.2-mbstring, php8.2-xml, php8.3-dev, php8.3-json, php8.3-mbstring, php8.3-xml, php8.4-dev, php8.4-json, php8.4-mbstring, php8.4-xml, php8.5-dev, php8.5-json, php8.5-mbstring, php8.5-xml, php8.6-dev, php8.6-json, php8.6-mbstring, php8.6-xml
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-all-dev_102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7896
-SHA256: ba920862a43ab5ec9e50c9f25a3a63b35d17300fcc7b502c7079c5351216b6e4
-SHA1: a5cbf2fc25b3876c6a2b0e0a826bc8d178262439
-MD5sum: b355373a1a2c53296a793063d43814ea
+Filename: pool/main/p/php-defaults/php-all-dev_108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8340
+SHA256: 8ce17bcfd586e194f806040857b4a35bb04b5da3ff119680d6ba252de410ff52
+SHA1: d2eb52684567484033a159a63a807a34d4a8ebef
+MD5sum: 2623538ffbd964da97a7a0448e66d89c
 Description: package depending on all supported PHP development packages
  This package is a dependency package used as a build dependency for other
  packages to avoid hardcoded dependencies on specific PHP development
  packages.
 
 Package: php-bcmath
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-bcmath
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-bcmath_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: d951b927b7c25502db599bcff16bb7336c98089d6a978d1760210e09f96033ae
-SHA1: 234d52f2780ed8e69c97d64e6ab91bd4ab9e5414
-MD5sum: b483e133e9fe35fa1e01bd545519808d
+Filename: pool/main/p/php-defaults/php-bcmath_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: f0828aa36e1b14e1fcca2a0d694a1bff6e9f027baa53f9344f9e86fd19a1ba7f
+SHA1: 11d61cef5aa3a6aa90cc146e623435e1495f6bca
+MD5sum: e31b5573e69e62494f3c1ec324cf1446
 Description: Bcmath module for PHP [default]
  This package provides a Bcmath module for PHP.
  .
@@ -919,23 +919,23 @@ Description: Bcmath module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-bz2
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-bz2
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-bz2_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: 6efea6c61d00adb16ecec864a1370648080c4a9593492f42371cfc850d5551a9
-SHA1: ce622297dbec78ab0cef8b0af9a2d967d5a43d4a
-MD5sum: 9993985f17128f22fd32e43d94c54b54
+Filename: pool/main/p/php-defaults/php-bz2_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8352
+SHA256: 5762b38dcaaa416ac4fbe1c424928179d882039c358561d6c2c5b0ff59b5f8ca
+SHA1: 1699517d8ff395b2c552f812ab8a194b23588a52
+MD5sum: c9120f93a9c591109127573d3666fa43
 Description: bzip2 module for PHP [default]
  This package provides a bzip2 module for PHP.
  .
@@ -943,23 +943,23 @@ Description: bzip2 module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-cgi
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 24
+Installed-Size: 25
 Depends: php8.6-cgi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-cgi_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 8408
-SHA256: 29716aa3efc87fded55d3a40da3471ebfc3709d62afd9228bd25b2f580b55c2a
-SHA1: e7fb049792ed255df1503b6c9b4d134f03ca623b
-MD5sum: 1c99fe8e389a609d3a773dd27d3b7b9a
+Filename: pool/main/p/php-defaults/php-cgi_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8824
+SHA256: 16a3b599d607491d54a98eb91a2d7a713cc674360138f53afd8c508ff19773ec
+SHA1: 1c1910531a6a01e38be9626a6e78bbae286387a3
+MD5sum: 5a4cce20677f26388fd61f797306cfe5
 Description: server-side, HTML-embedded scripting language (CGI binary) (default)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -970,23 +970,23 @@ Description: server-side, HTML-embedded scripting language (CGI binary) (default
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-cli
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 25
+Installed-Size: 26
 Depends: php8.6-cli
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-cli_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 8356
-SHA256: 4b6a45f9f81b1f96135c21b038e95fb73a94d63ff4e795076181ba1d68a4c248
-SHA1: 1abb2d6a801ca02a83b011552bed851c988c224c
-MD5sum: 4013205578527f134553d3c4ec488dc9
+Filename: pool/main/p/php-defaults/php-cli_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8776
+SHA256: b61646a3201b8da89604023a5f99409f2c173501328ab630322b763160a7e1c3
+SHA1: 43458e08dbafb5df2434c2b09cc6d742899bb915
+MD5sum: 9cd73be966db60f9f0800e3e4644c650
 Description: command-line interpreter for the PHP scripting language (default)
  This package provides the /usr/bin/php command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -995,26 +995,26 @@ Description: command-line interpreter for the PHP scripting language (default)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-common
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 76
+Installed-Size: 77
 Depends: procps, psmisc (>= 22.15-1~)
 Recommends: cron | cron-daemon | anacron | systemd-sysv
 Breaks: php-amqp (<< 2.1.2-5~), php-apcu (<< 5.1.24-1~), php-ast (<< 1.1.2-3~), php-ds (<< 1.5.0-5~), php-excimer (<< 1.2.3-1~), php-gearman (<< 2.1.2-4~), php-gmagick (<< 2.0.6~rc1++-5~), php-gnupg (<< 1.5.1-6~), php-igbinary (<< 3.2.16-4~), php-imagick (<< 3.7.0-12~), php-imap (<< 3:1.0.3-1), php-libvirt-php (<< 0.5.8-7~), php-mailparse (<< 3.1.8-1~), php-maxminddb (<< 1.12.0-1~), php-mcrypt (<< 3:1.0.7-5~), php-memcache (<< 8.2-5~), php-memcached (<< 3.3.0-3~), php-mongodb (<< 1.20.1-1~), php-msgpack (<< 1:3.0.0-1~), php-oauth (<< 2.0.9-1~), php-pcov (<< 1.0.11-9~), php-pecl-http (<< 4.2.6-3~), php-pq (<< 2.2.3-5~), php-ps (<< 1.4.4++-4~), php-pspell (<< 3:1.0.1-3~), php-psr (<< 1.2.0-9~), php-raphf (<< 2.0.1++-4~), php-redis (<< 6.1.0-3~), php-rrd (<< 2.0.3++-5~), php-smbclient (<< 1.1.2-3~), php-solr (<< 2.7.0-4~), php-ssh2 (<< 1.4.1-4~), php-stomp (<< 2.0.3-5~), php-uopz (<< 7.1.1++-4~), php-uploadprogress (<< 2.0.2++-4~), php-uuid (<< 1.2.1-2~), php-xdebug (<< 3.4.0-2~), php-xmlrpc (<< 3:1.0.0~rc3-10~), php-yac (<< 2.3.1++-4~), php-yaml (<< 2.2.4-1~), php-zmq (<< 1.1.3-30~), php-zstd (<< 0.14.0-1~)
 Multi-Arch: foreign
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-common_102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 17520
-SHA256: 13399db00a06bcdf2721ce1b602973db92f9d1bd2b6561d6b91472ee20c98945
-SHA1: f2753cf828c9219795fb90540e68a84e7bb65071
-MD5sum: 2b11e6093ed1398acc1614f42e43f683
+Filename: pool/main/p/php-defaults/php-common_108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 18020
+SHA256: 813472c1f675867f112f989ee53160ecc2e6f75e9d4c1b6d73c7b647a02f4e0a
+SHA1: ee55fee0f616fefbc13686ef6c4cf46915328aea
+MD5sum: 11d7552a2ac1785733f95a235ccaf335
 Description: Common files for PHP packages
  This package contains common utilities shared among all packaged PHP
  versions.
@@ -1024,19 +1024,19 @@ Description: Common files for PHP packages
  for web development and can be embedded into HTML.
 
 Package: php-curl
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-curl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-curl_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: dcc9ffca9a96b75b991be488159787c759b393832298779297e5411d1c16ca0c
-SHA1: ab16bbb69a7e65bb6a53508241442714cab26705
-MD5sum: f61ccc01c817baebdd4b80e2f8d5fe79
+Filename: pool/main/p/php-defaults/php-curl_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 3c7dda85e78b0dc3a13e17953a85d73a13b0366c4c885c4f840bc0ea32161e0f
+SHA1: 81aba17e389267ea07d2c4806be8dbd7db1f05b8
+MD5sum: 8796933c7bf1d5c62ec379bb1baa5a17
 Description: CURL module for PHP [default]
  This package provides a CURL module for PHP.
  .
@@ -1044,23 +1044,47 @@ Description: CURL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
-Package: php-dev
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Package: php-dba
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 23
+Installed-Size: 15
+Depends: php-common, php8.6-dba
+Priority: optional
+Section: php
+Filename: pool/main/p/php-defaults/php-dba_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: f9d901bc9000f2a8e96cc405a18d8af6cc764ab5aac5553ed30787e51b503677
+SHA1: 29936af32386edb3e839d0dfe853f304c9138e93
+MD5sum: c8bc7fa03c40e3e6fd00e8b5c541a4e3
+Description: DBA module for PHP [default]
+ This package provides a DBA module for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
+
+Package: php-dev
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
+Architecture: all
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 24
 Depends: php8.6-dev
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-dev_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 8292
-SHA256: 8ac767b768490e4702c4385e359a952c322a557b5bd79e6352a53f676f9dc506
-SHA1: 2768e7110009c880b7e1dd917f63a8e215dc4448
-MD5sum: 6433bb6a905abe9260cec77d64b199e2
+Filename: pool/main/p/php-defaults/php-dev_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8716
+SHA256: 95f5612cfbaaf3038bf712c2855def2633f0977239d50e517a143277aedbe57c
+SHA1: 9d68e85a74d2ecc2d28ae1baa2be589452df4b20
+MD5sum: 4ef37afd3dddadf0b5f96dcf1406a6af
 Description: Files for PHP module development (default)
  Headers and other PHP needed for compiling additional modules.
  .
@@ -1068,23 +1092,23 @@ Description: Files for PHP module development (default)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-enchant
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-enchant
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-enchant_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: a172f612ecc9b1f938161de934d2d361907dc9740e6db330f8bdcfd0fb4ff4ef
-SHA1: 26ecc1c800eb59f0546b8a9977fad7226bb7580a
-MD5sum: 2967db9f1192633158a6c61d60126bd5
+Filename: pool/main/p/php-defaults/php-enchant_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: ce336be137ec652ebd3db347e38763291c7e5058af9f2a09aec85f76ce6b82ae
+SHA1: 372ea47b7c651c1e341a658e62601022cc9a52e6
+MD5sum: c44e5d1947b66eeb64328abb2821169c
 Description: Enchant module for PHP [default]
  This package provides a Enchant module for PHP.
  .
@@ -1092,23 +1116,23 @@ Description: Enchant module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-fpm
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php8.6-fpm
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-fpm_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7992
-SHA256: 2bf5136df75109fd3d687c5706ae32aa3bec743881a5344e4381fd6193212be4
-SHA1: b358564e79b202e8dddba27a8f9834bf8680c35e
-MD5sum: 8ad6e230279afc28b7b10cd19234ec7b
+Filename: pool/main/p/php-defaults/php-fpm_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8416
+SHA256: 8c15a38f5daa3198a2bc456c5b65e28da56b0596315dfd959bb2643742480023
+SHA1: 6442a03f5df296a553e125a5eb2a36f354e6015b
+MD5sum: 5db7ecfd52ef2b30bab7317f6493357b
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary) (default)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.
@@ -1117,23 +1141,23 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary) (def
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-gd
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-gd
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-gd_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7928
-SHA256: 1682129b9988c62dd48e7e46f7f7c71e1abc4be68d0b62168aa9d7db595e5964
-SHA1: 644c91e058f50f41fdbab06e27ab207e120d59fa
-MD5sum: c84993d435393cf6d6ed8aca59c7b9c8
+Filename: pool/main/p/php-defaults/php-gd_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: ec2e02126b299c5905e90387580cce700014d03a1ffeb16b892ae4c34a105fc2
+SHA1: 76de8b3551494f7aa3531cde781d573011658ca3
+MD5sum: 2c167038417ff7d6d493a1a1512f2f37
 Description: GD module for PHP [default]
  This package provides a GD module for PHP.
  .
@@ -1141,23 +1165,23 @@ Description: GD module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-gmp
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-gmp
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-gmp_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: 003aae66b0659b29cc57640dcb1d9e97a8c44f91d04ccaee5e501ff7e26568f1
-SHA1: 74a819f36fe38a844a95c552495c26619b88bbcb
-MD5sum: f7f6e20f0c518bfb0c225e2e1cdfeed4
+Filename: pool/main/p/php-defaults/php-gmp_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 34c0fdfb4900da8abcfd002dc847ac99905a822209b5c684787ff59fed60a117
+SHA1: 6e5aa30fc5a24ae1ae5b3ba28e6c0b2bc5c08efa
+MD5sum: b0b97a5c8313500d2bbb6b39c01f22e9
 Description: GMP module for PHP [default]
  This package provides a GMP module for PHP.
  .
@@ -1165,23 +1189,23 @@ Description: GMP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-interbase
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-interbase
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-interbase_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: 519978c81ee4cb53dc0f606661dff3de549ae8c7d012e4027d7b34090b8f5771
-SHA1: 2290594d5e1fdc5150142cf95b031f82e8fdaff1
-MD5sum: 669842d5a1f2657d76707b4ab7636b78
+Filename: pool/main/p/php-defaults/php-interbase_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8364
+SHA256: eaecd0f15d87c6513a00ebd070be3c584dfa6409ff52e4cec47eae0f36917724
+SHA1: aa4fd96e7ba8bef0d22bba1bef236a5f20b989a3
+MD5sum: d7da25276fb2721061a1a227b4a06802
 Description: Interbase module for PHP [default]
  This package provides a Interbase module for PHP.
  .
@@ -1189,23 +1213,23 @@ Description: Interbase module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-intl
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-intl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-intl_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: d67bcf238d574e1f2a5e78fcb0bffe51273b9d72440f02e2d27520bd88ddec9e
-SHA1: fe24117c4feeac3238e5e02f307f8144e1939a35
-MD5sum: d720b7a1594c03b8b5449370218046f7
+Filename: pool/main/p/php-defaults/php-intl_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: e3ab75fcd3f031479d0a5c5b6569e2caa46e83c104a1ec365e3cacc4eb669d34
+SHA1: 5d43ba59d01828e15d3016a8a325ecd7624f2fd2
+MD5sum: 209eaa87cfe9da9ce94b83add69eca2e
 Description: Internationalisation module for PHP [default]
  This package provides a Internationalisation module for PHP.
  .
@@ -1213,23 +1237,23 @@ Description: Internationalisation module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-json
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-json
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-json_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7928
-SHA256: 3dbba9e0ea8855fab9071a0c08c3bf0a707c1ba37f286413f596acbbece57bea
-SHA1: 82fcdf637339d68ff1abf41c449f49bc5deb91e4
-MD5sum: c675c9c319f3ccfed181deebbb5991b4
+Filename: pool/main/p/php-defaults/php-json_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: 242e61de52fa37b529283417601df5d49ceaa8b78ae2c49af4889dd55e89d25f
+SHA1: 70be589931f69fb331eff2918bccc3fface7188e
+MD5sum: 735cc02d7840f52742ceb1b1db963f46
 Description: JSON module for PHP [default]
  This package provides a JSON module for PHP.
  .
@@ -1237,23 +1261,23 @@ Description: JSON module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-ldap
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-ldap
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-ldap_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: 786d40bf18694d907a55e86a07cb81fe4b38c64b3093d5d9547f912bd95e93ae
-SHA1: bc5d58518064fd8e9dcd576de74f3104a8f55e91
-MD5sum: 3024d731a920fb946637fd7288d42b63
+Filename: pool/main/p/php-defaults/php-ldap_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 0281e498e251f3fdbf3e80c15f27d93cba78a4f0891da62d6ce402713ddf71b0
+SHA1: 90309706577ff0ab924e987ca98742594985bb72
+MD5sum: d1d0a28c7c14a77dcfa5dd58967edea6
 Description: LDAP module for PHP [default]
  This package provides a LDAP module for PHP.
  .
@@ -1261,23 +1285,23 @@ Description: LDAP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-litespeed
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php8.6-litespeed
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-litespeed_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 8004
-SHA256: e6582ed9100cb63f719e218201cd5ad1c4b5f6d7d729751c4f2a63fac6c7fe96
-SHA1: 71cf1afcf29faf64cd2e5512581ad0b6103d22da
-MD5sum: 2fb78c6b5066b201d1aac955d5f9312b
+Filename: pool/main/p/php-defaults/php-litespeed_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8428
+SHA256: 742e284b0e9cbafe35ec08f302611e64c063cc9fbe3bdb9fa9ac3c267009f586
+SHA1: 51e2a0781f8c282ef1dbe0d809a6d69f54409c2a
+MD5sum: 323c786029413d638690322312e9362b
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary) (default)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -1286,23 +1310,23 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary) (d
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-mbstring
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-mbstring
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-mbstring_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7936
-SHA256: d319f639e96c511203d751d0633f8c5b97512cb302815b0c544ad2d55fa36a38
-SHA1: 3a6ad43f236c4e2d7d4496ed497e6b58569cbad1
-MD5sum: 47deec53236c1dbeb5e8bf82847d609c
+Filename: pool/main/p/php-defaults/php-mbstring_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8368
+SHA256: 00b079f04b08274ce4e530e040a68b3d8c0a9f39712fcdb4a96874da8a86d076
+SHA1: 515c3da3368fc861d96b74b9ac8cc387bf9764ff
+MD5sum: 413efbf00fffca557ef65a59582b2eb2
 Description: MBSTRING module for PHP [default]
  This package provides a MBSTRING module for PHP.
  .
@@ -1310,23 +1334,23 @@ Description: MBSTRING module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-mysql
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-mysql
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-mysql_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7928
-SHA256: 9ddca7dca2d9659875990500f975895c4b55c718683a0f2ea295d5edf98cd8b3
-SHA1: 7ac8747ca62151d4e0084acfeab5a86489efee64
-MD5sum: 8d9bc198c3922599f21c3a8fd55b5992
+Filename: pool/main/p/php-defaults/php-mysql_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: 176de061db8a647c4fe8876f5e03ddf52bf63d2e452bf34991ab3239354d6b7d
+SHA1: 1bc6bcc824bf23272c3f47d208d83a0c71db3fda
+MD5sum: b8aec2aba8cbb9cebfca0742aee0c76d
 Description: MySQL module for PHP [default]
  This package provides a MySQL module for PHP.
  .
@@ -1334,23 +1358,23 @@ Description: MySQL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-odbc
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-odbc
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-odbc_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: 746abb717ae21054425df57dd5debcecb2c4d2c9de719a0654fa6027bed69c51
-SHA1: d0a9c9015a06cad805c8afc5b3f83cac705deb2a
-MD5sum: b1d267e702e17b512ae8feb9b9e692b7
+Filename: pool/main/p/php-defaults/php-odbc_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8352
+SHA256: c58c69e6ffce81a179a80f6e0c4c3530f612e54038a08d40849eab82f2ce0cce
+SHA1: aa731ab87bed1e3b6b659d53634bd081da5a5155
+MD5sum: 7df7b9901b5cacd1a981c72a09b3bd95
 Description: ODBC module for PHP [default]
  This package provides a ODBC module for PHP.
  .
@@ -1358,23 +1382,23 @@ Description: ODBC module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-pgsql
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-pgsql
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-pgsql_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7936
-SHA256: 468aaeae4511a4c463524ac38212bcb1b8ca2f869f8a2a6bb4faa393d3c6ff50
-SHA1: 9ac93e9d745a946373ec9db2ebd55b4a1b16b3f7
-MD5sum: 134327e0f818f025917287ce06995479
+Filename: pool/main/p/php-defaults/php-pgsql_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: 49538f5fb632fd9c2ea1a07bfdd8627455d55d093ecbfb3a4c153936c69b5e5b
+SHA1: 8e5ca746ffeab0b713fee2d4cd936826efc4bafb
+MD5sum: 9274255413c0d7f3859dcd9abafb43e4
 Description: PostgreSQL module for PHP [default]
  This package provides a PostgreSQL module for PHP.
  .
@@ -1382,23 +1406,23 @@ Description: PostgreSQL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-phpdbg
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 21
+Installed-Size: 22
 Depends: php8.6-phpdbg
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-phpdbg_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 8272
-SHA256: ba168f2663deb0806951a41caa5c5e72e3e9f225338ea8ced874ad1a5420bf53
-SHA1: bce67b4d498339c08c7ae460f104504244b6c626
-MD5sum: 2145f1104355aa6fd2415265432693ef
+Filename: pool/main/p/php-defaults/php-phpdbg_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8680
+SHA256: 40c3fc21936c223bd3acc6fd840c48895a39dd77f5512b5836fa53c302df6fc0
+SHA1: 0acaea834839d0566ecf0f9a8f51af5caa3f931c
+MD5sum: d06aa1e3d0346e1c62febf0c7f1e6a32
 Description: server-side, HTML-embedded scripting language (PHPDBG binary) (default)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -1407,23 +1431,23 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary) (defa
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on latest stable
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-readline
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-readline
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-readline_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: 72737865c8a2fe65df9f5caefa49932dc07438c747b6ca0e3f6108bd4e0f99b5
-SHA1: 65a2e3c3ef1a7bf20c323c5ecbb8e316852fd404
-MD5sum: bc65b99a785f5a0f3234b3f71dd4b2ee
+Filename: pool/main/p/php-defaults/php-readline_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8360
+SHA256: 2486630942e798a9acd1875c4f28550951eeb5d7b82506a946a313373a27a7d1
+SHA1: 4fdd884cea2aa6078a5b377600526c94963cc092
+MD5sum: b670c9a73718cc6ea91eb21a3fab8a60
 Description: readline module for PHP [default]
  This package provides a readline module for PHP.
  .
@@ -1431,23 +1455,23 @@ Description: readline module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-snmp
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-snmp
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-snmp_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: c5db21299be1dbd522dc164d43fda3cc19dc38d29af1897f60055a572bb1b406
-SHA1: ab69598e2cdd83828ed7e34d9324fe7318bfa14b
-MD5sum: 41a9621738aa971aedccd2251247a42f
+Filename: pool/main/p/php-defaults/php-snmp_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 156994c54979e48a8402725a2d31267945c60edd5380f64fceb7566c5c3784bf
+SHA1: 6d5de52a41e01355ed4d04201aa7f681268850cb
+MD5sum: cd60c318d049bb1f0bbf362e0d51914f
 Description: SNMP module for PHP [default]
  This package provides a SNMP module for PHP.
  .
@@ -1455,23 +1479,23 @@ Description: SNMP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-soap
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-soap
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-soap_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7928
-SHA256: 74615908e0f40ba93a0ce615020c11948b998470a788a6bc6d7dc1a8349f4365
-SHA1: 4032457904e33292bc5a8b1add57a60a65680f82
-MD5sum: c6120a61cd1d37d49013f256b86f1043
+Filename: pool/main/p/php-defaults/php-soap_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 9a3d4077e49b3d84ab2278e95e0d9f50a654cd7fa05969311e1377005aed314f
+SHA1: dc061656b47276f42282309a45dc721bbf75e7a4
+MD5sum: 63650d0e74c4643ee4db164d51f3a10f
 Description: SOAP module for PHP [default]
  This package provides a SOAP module for PHP.
  .
@@ -1479,23 +1503,23 @@ Description: SOAP module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-sqlite3
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-sqlite3
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-sqlite3_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: e11e05988ac46aa1f656fa762d948598b2968eb2fea0b4fa624c42d4b705a1b2
-SHA1: 99cbfb47ab1220008a20cac544c95b89a9a8397d
-MD5sum: 86d723fffb06e54651cb3ddff5910c28
+Filename: pool/main/p/php-defaults/php-sqlite3_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8364
+SHA256: 43f68eb50ecd64ab4098996ed9a125ba54db8ba4b427100b93392b86f2e1e6be
+SHA1: 3a4568905864d5ed5fe929a68665faf13dccd6e0
+MD5sum: ccea463094ed0e9ca06f8de99607317b
 Description: SQLite3 module for PHP [default]
  This package provides a SQLite3 module for PHP.
  .
@@ -1503,23 +1527,23 @@ Description: SQLite3 module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-sybase
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-sybase
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-sybase_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7932
-SHA256: ced9e87d8175960711a26e0a3b0e216db5fa295d8f9f5e7fd483e9e1915b3d96
-SHA1: 047e5bef2b391a6edc3e8b8dfac5d6db20723547
-MD5sum: 2047577261f6be7961a26db38fbd9042
+Filename: pool/main/p/php-defaults/php-sybase_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: d1c3c399813cd608331227b692324d7779dd54a9631db70d1fc3f933442b0237
+SHA1: 59218917c6ba853e69066034a796f1c804fbb535
+MD5sum: abb3a5a21a7ff04a613b227e5ff5aba2
 Description: Sybase module for PHP [default]
  This package provides a Sybase module for PHP.
  .
@@ -1527,23 +1551,23 @@ Description: Sybase module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-tidy
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-tidy
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-tidy_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: 9741c10908f2ab09421993f3b9f0728f62fedfa16bfcfb7421ea2f57e7adb465
-SHA1: 7cb181bd918ad89e91b3a9e6531dbdb5e7098d11
-MD5sum: 3f1fa3d5114bf2f18557dc155ffdc35b
+Filename: pool/main/p/php-defaults/php-tidy_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 2a841bfa3c01c40dc9dd717d2ecaab7f6eea2c6558d2d9ccb90d9316026093d2
+SHA1: e33fdda5d63583e8e21af2da7bd7d0b882ff7d2b
+MD5sum: 31236f680b9b333f9b3587f9156ac398
 Description: tidy module for PHP [default]
  This package provides a tidy module for PHP.
  .
@@ -1551,23 +1575,23 @@ Description: tidy module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-xml
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-xml
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-xml_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7944
-SHA256: 96b5b12f2e32dbd3cc3e9950e41c18a3c7c6b6feef42ade582c4a2c9899c97ad
-SHA1: 20cc9451cc2c56a83276cc4c70896041a6efed06
-MD5sum: b95398d7b9350cbceb5e1f5488c70f4f
+Filename: pool/main/p/php-defaults/php-xml_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8376
+SHA256: fab7078f47097ba1f661237e043d9a08b2c419efd37aad8e8d579ccf9a3a9178
+SHA1: 971eaf8efa10694aff5d28d55e812f2895383f7d
+MD5sum: 5c91c8cb1516088685c2b520bec2fe03
 Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP [default]
  This package provides a DOM, SimpleXML, WDDX, XML, and XSL module for PHP.
  .
@@ -1575,23 +1599,23 @@ Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php-zip
-Source: php-defaults (102+debsuryorg12.1+1~bullseye1)
-Version: 2:8.6+102+debsuryorg12.1+1~bullseye1
+Source: php-defaults (108+debsuryorg12.1+1~bullseye1)
+Version: 2:8.6+108+debsuryorg12.1+1~bullseye1
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 14
+Installed-Size: 15
 Depends: php-common, php8.6-zip
 Priority: optional
 Section: php
-Filename: pool/main/p/php-defaults/php-zip_8.6+102+debsuryorg12.1+1~bullseye1_all.deb
-Size: 7924
-SHA256: 15494a7269dad4b6979c42051d383a7eab0a37c4f30c770b71b20003a7eba714
-SHA1: 3d21bf4e402f33b6c80ee52db9bf51118ecdc487
-MD5sum: 6c3205cb68a4a3401b170b8b81f08e96
+Filename: pool/main/p/php-defaults/php-zip_8.6+108+debsuryorg12.1+1~bullseye1_all.deb
+Size: 8356
+SHA256: 68c25c51d5a8ad27b6d754e99bada11e36f93a4043bfb3e87bb6ef1d43ed2d12
+SHA1: 3eedaa2c2667cdbb46d83cec5aeea14c934ed428
+MD5sum: c26eff1cd2e2ca3fb028bf6593691855
 Description: Zip module for PHP [default]
  This package provides a Zip module for PHP.
  .
@@ -1599,8 +1623,8 @@ Description: Zip module for PHP [default]
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
  .
- This package is a dependency package, which depends on Debian's default
- PHP version (currently 8.6).
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).
 
 Package: php5.6
 Version: 5.6.40-110001~bullseye63
@@ -6086,20 +6110,20 @@ Description: Zip module for PHP
  for web development and can be embedded into HTML.
 
 Package: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 93
 Depends: libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common
 Provides: php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4_7.4.33-37001~bullseye46_all.deb
-Size: 59516
-SHA256: be74bd1bf08933f784a5f37a0d9bc3b220ac4be03f958228e5dcf6ba67a5bc91
-SHA1: 6d9c27ff66c4cd037e3ceacbe3f6e822f48a78dc
-MD5sum: 32fa062ced7c7bebf1ed7a2123dc2ee5
+Filename: pool/main/p/php7.4/php7.4_7.4.33-42001~bullseye50091546833_all.deb
+Size: 60372
+SHA256: 65a848af4d2229f1648a79bb528c607949f0fdc047fbbecc631e2f91b6de7ce6
+SHA1: 03ea908b0e290c7ea8e1046d4901b01bba2dd678
+MD5sum: 6a346c5c107aaf6732504b6d371edf90
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you
  have at least one of the four server-side versions of the PHP interpreter
@@ -6112,20 +6136,20 @@ Description: server-side, HTML-embedded scripting language (metapackage)
 
 Package: php7.4-bcmath
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 68
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14)
+Installed-Size: 67
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14)
 Provides: php-bcmath
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-bcmath_7.4.33-37001~bullseye46_amd64.deb
-Size: 14900
-SHA256: 6841162715390238e5a8cce7c759a07b416a03ffa1a3b490d4e7397f385793fd
-SHA1: 9d0588a0308179d74993399a05776586060220f7
-MD5sum: e5a2ca96de05ccca30a8229172524d09
+Filename: pool/main/p/php7.4/php7.4-bcmath_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 14736
+SHA256: 278dec1edcc773d27a9dad6b08a76c19b6dd4e951ab9c61b8ce41e4d60a1c0e0
+SHA1: 5989de93ad67be88015e3fb710985441ef7aaf25
+MD5sum: bbd82161526aa15d88358a4326c95ffe
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
  .
@@ -6135,20 +6159,20 @@ Description: Bcmath module for PHP
 
 Package: php7.4-bz2
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 56
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libbz2-1.0, libc6 (>= 2.14)
+Installed-Size: 55
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libbz2-1.0, libc6 (>= 2.14)
 Provides: php-bz2
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-bz2_7.4.33-37001~bullseye46_amd64.deb
-Size: 10420
-SHA256: 334602fff66babb076750be5f01ea3158aa8392ff95648a6428a4740559e37e0
-SHA1: 0cdbdef8fef2e5cb263c3bd77f236e769ff4b683
-MD5sum: 298ba9dafe3e3b0db08ff434333fd1fc
+Filename: pool/main/p/php7.4/php7.4-bz2_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 10236
+SHA256: 1a0e6e394cd4d7940229a3164824f724d5dfe04e70efaa7250cd7a5a94eb6487
+SHA1: 39a70bbcca14a68b6065e14076135e231aeaacb4
+MD5sum: 5097bdbaca0fddeb49cb8f5ddcf03801
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
  .
@@ -6158,21 +6182,21 @@ Description: bzip2 module for PHP
 
 Package: php7.4-cgi
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 9145
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-37001~bullseye46), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 9150
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-cgi, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-cgi_7.4.33-37001~bullseye46_amd64.deb
-Size: 1390668
-SHA256: 79e72909ae3aa6afb947a3ad033228b68a55d74719137b3d7725404e4f76157e
-SHA1: c81a0a58f580a0bc1b0e96d104ee8c9d4446a00d
-MD5sum: 3b311a369a0a98537cb5be65400fe9c3
+Filename: pool/main/p/php7.4/php7.4-cgi_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1393460
+SHA256: 9469c7eb36487f87e1ae5ee253b4aeb80aa4e7488c030ae54fa749c95ec0555e
+SHA1: feebaa66b38876ede894526f199c8ebc86302e12
+MD5sum: 21b8cad86e60cf52ffbeaa38db8db825
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -6188,21 +6212,21 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php7.4-cli
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4712
-Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-37001~bullseye46), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4713
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-cli, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-cli_7.4.33-37001~bullseye46_amd64.deb
-Size: 1430648
-SHA256: 3c7003eb6dbba1b0a8be06551412cbd4d940a2734160c6a4deb21d65587f7dad
-SHA1: 1dd7cc9b9d83ed8b7573328e87e51c5d66667660
-MD5sum: fa055894cec4fa0ea3a595ad3f5b9d63
+Filename: pool/main/p/php7.4/php7.4-cli_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1431876
+SHA256: 93989f9cba048973bb335d8f92593c3cadf155a1c50c07a44aada796b6c7e626
+SHA1: d45efd0b98201b059352b36db304739bc7b0afa7
+MD5sum: c061dd843b9ab1fef34b82796eccdd77
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php7.4 command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -6216,21 +6240,21 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php7.4-common
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 7034
-Depends: php-common (>= 1:81~), ucf, libc6 (>= 2.27), libffi7 (>= 3.3~20180313), libssl1.1 (>= 1.1.0)
+Installed-Size: 7033
+Depends: php-common (>= 2:103~), ucf, libc6 (>= 2.27), libffi7 (>= 3.3~20180313), libssl1.1 (>= 1.1.0)
 Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
 Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.4-calendar, php7.4-ctype, php7.4-exif, php7.4-ffi, php7.4-fileinfo, php7.4-ftp, php7.4-gettext, php7.4-iconv, php7.4-pdo, php7.4-phar, php7.4-posix, php7.4-shmop, php7.4-sockets, php7.4-sysvmsg, php7.4-sysvsem, php7.4-sysvshm, php7.4-tokenizer
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-common_7.4.33-37001~bullseye46_amd64.deb
-Size: 656912
-SHA256: 7c420d70b221bbabaeaa7f88f303f01dc30ed28bb8610fc4d98f4cc3f37e2b46
-SHA1: 91169900341103ff309c4d8949fa0abdd2edb119
-MD5sum: adf654b3e428f3a9b6094942664c0659
+Filename: pool/main/p/php7.4/php7.4-common_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 657500
+SHA256: a33ac93463de8fdd3fa637da3fb6da43a01d59494fa435d585ac18277289235c
+SHA1: 64dba30d6f371e9f84f6c46a29445084e84cef2e
+MD5sum: 291970ec8843ef31aceeeb659209384b
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
  .
@@ -6240,21 +6264,21 @@ Description: documentation, examples and common module for PHP
 
 Package: php7.4-curl
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 132
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
+Installed-Size: 131
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
 Breaks: php7.0-curl (<< 7.0.33-1~)
 Provides: php-curl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-curl_7.4.33-37001~bullseye46_amd64.deb
-Size: 31072
-SHA256: c95240ce7d1a09382e60338ead815b6fc3bbb0dec7fcbb23531d6bbc68da6f0f
-SHA1: 3ffd7d8c7fd26caf943e34e63b6a82de3461140d
-MD5sum: f2e8ea992bd9d8d8b8bce4267dfc77d9
+Filename: pool/main/p/php7.4/php7.4-curl_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 30912
+SHA256: d4470c60b0a0bb1f40cd8698f2d8c7ff39e18552cceba5365e617dd21e8afa12
+SHA1: 694628c4fc15988a8311a97c51d5de0aa3dae9b4
+MD5sum: 642ec2b7fe0f525f2ed7dec07ba6784d
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
  .
@@ -6264,20 +6288,20 @@ Description: CURL module for PHP
 
 Package: php7.4-dba
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 96
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Installed-Size: 95
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
 Provides: php-dba
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-dba_7.4.33-37001~bullseye46_amd64.deb
-Size: 23572
-SHA256: ab36bda42d3eefcc301f0dbe8ca8bedbd3b04a59fa85f311c79b1a0e63713204
-SHA1: d1d92de2eaa5bf19b5cc7569e15aa0358fa9d51f
-MD5sum: df81fe873293ad1edb86e55538a04c6f
+Filename: pool/main/p/php7.4/php7.4-dba_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 23408
+SHA256: 896bf49fadaadf5f86b5793b456b927bb91a9c8052d443becb40eb99f3e9daa7
+SHA1: 157c1764468c75a19ef4d021e64e1d71f5bc5b56
+MD5sum: de1a3fcafdcbb64264de1de8fec63f76
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
  .
@@ -6287,21 +6311,21 @@ Description: DBA module for PHP
 
 Package: php7.4-dev
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4743
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-37001~bullseye46), php7.4-common (= 1:7.4.33-37001~bullseye46), pkg-config, shtool, libtool (>= 2.4.6-0.1~)
+Installed-Size: 4751
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-42001~bullseye50091546833), php7.4-common (= 1:7.4.33-42001~bullseye50091546833), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-dev_7.4.33-37001~bullseye46_amd64.deb
-Size: 432932
-SHA256: 83708bbbcbb0a90dac6a39da247f03c854f644804690785ad9f5627068e3bfc8
-SHA1: 776f6e424de1863ca07892ad905c3f22e31df8d4
-MD5sum: 6681b46f3619128d39a4a31898fafda4
+Filename: pool/main/p/php7.4/php7.4-dev_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 434132
+SHA256: 4375ec37f2ee1e84c9aad5c67817b9125d9938849e0b978c079fa107752cb813
+SHA1: 696dee926cabc3a32add6adf047848873176bf33
+MD5sum: 6c6e46346724bc013c04387d631e7aa5
 Description: Files for PHP7.4 module development
  This package provides the files from the PHP7.4 source needed for compiling
  additional modules.
@@ -6312,20 +6336,20 @@ Description: Files for PHP7.4 module development
 
 Package: php7.4-enchant
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 56
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
+Installed-Size: 55
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
 Provides: php-enchant
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-enchant_7.4.33-37001~bullseye46_amd64.deb
-Size: 8964
-SHA256: d6340c8fb7c550b837a8a34f88631807dd28ed81d0a97b5927ae6296abfe70fc
-SHA1: 7e7d57fe2ea68ac144ebe759afc4ffd223f63079
-MD5sum: c86d1274080d0641de67c7ad2521b88a
+Filename: pool/main/p/php7.4/php7.4-enchant_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 8796
+SHA256: a918036a4c5d88a6fb46649cf09b6e0deedb202e22f498f69ce9fb770641c8cf
+SHA1: a709cffc07bbe3a21a1821f7be355c2a025e2103
+MD5sum: 535850b8dd83a2018f7a7ce64c587c02
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
  .
@@ -6335,21 +6359,21 @@ Description: Enchant module for PHP
 
 Package: php7.4-fpm
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4758
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-37001~bullseye46), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4755
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-fpm, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-fpm_7.4.33-37001~bullseye46_amd64.deb
-Size: 1446620
-SHA256: 7acb1791fa4373ee46c21a2de3e2b3f591dbe8b9cb50423420ac5714e8b806da
-SHA1: 3211ff781f8986a645b3b4c1269062ce528c6185
-MD5sum: 8bea261436e2c6c096a29dec3ef70e10
+Filename: pool/main/p/php7.4/php7.4-fpm_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1446980
+SHA256: a8464a53d1928bfa44501cc70883c5e56183cee2413bbfbfb41d5849fefe7edc
+SHA1: 6b362daaba51709a1a11cc18879baab0d30b90f7
+MD5sum: 3323da7951b7914d8488056588c21157
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
@@ -6364,20 +6388,20 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php7.4-gd
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 140
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Installed-Size: 139
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.4), libgd3 (>= 2.1.1)
 Provides: php-gd
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-gd_7.4.33-37001~bullseye46_amd64.deb
-Size: 28016
-SHA256: cf4ddfbda90bd612db196d71021c156275ee7522589868c47f6a97a53156e47d
-SHA1: 7eccefa3d56a880d2e7b0b2208eabadfdf57892a
-MD5sum: dfc593d69cfbdcb08ceec3576202d008
+Filename: pool/main/p/php7.4/php7.4-gd_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 27700
+SHA256: 7decfac639d3a391366d8568c11513cfdc211570a4a21c3c283e44be604bea69
+SHA1: 6736dc63337e0997d6746c37ac147e214be781b2
+MD5sum: e715fec6621144f2c1d831d818e466ee
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
  .
@@ -6387,20 +6411,20 @@ Description: GD module for PHP
 
 Package: php7.4-gmp
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 92
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.4), libgmp10
+Installed-Size: 91
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.4), libgmp10
 Provides: php-gmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-gmp_7.4.33-37001~bullseye46_amd64.deb
-Size: 18484
-SHA256: a9cc7ed037280ab3a6ebefd33aaa5b6be6955c35330d926a0bab142e76c83789
-SHA1: 0237bd340932feab3c3da2b3798715cae9ad41cd
-MD5sum: fa12895d545a12031a087b40b1c9b43c
+Filename: pool/main/p/php7.4/php7.4-gmp_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 18348
+SHA256: 6d6487f6a0ad6687b9bb111481315b2463b089cb2c5710215c1a2bffbc0c2881
+SHA1: 2320ac1a0f85d96df93e58d29528e331f88c2ecd
+MD5sum: 84610cbcfd4d47e81b4bd82cd20a43ff
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
  .
@@ -6410,20 +6434,20 @@ Description: GMP module for PHP
 
 Package: php7.4-imap
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 132
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc-client2007e, libc6 (>= 2.14)
+Installed-Size: 131
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc-client2007e, libc6 (>= 2.14)
 Provides: php-imap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-imap_7.4.33-37001~bullseye46_amd64.deb
-Size: 30996
-SHA256: e5d4b83585b33316c47bf841175bc344bae5b0559e5a68355d0148465c7810f8
-SHA1: 1a9bed4d4e10fac954664c372586ba0fdd2c3401
-MD5sum: 18b737e738f8e6339e6d9e4bf5a98004
+Filename: pool/main/p/php7.4/php7.4-imap_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 30796
+SHA256: e32d57a4b1fbd4afb9997d10e7a9e59b14c35d156486641b77d059e9edf08ad8
+SHA1: 09f0e07eca82a04f3c577fd842135052be3c1fa6
+MD5sum: 9f0df1200b13bb91976a7b32e21d4b59
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
  .
@@ -6433,20 +6457,20 @@ Description: IMAP module for PHP
 
 Package: php7.4-interbase
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 64
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
 Provides: php-pdo-firebird, php7.4-pdo-firebird
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-interbase_7.4.33-37001~bullseye46_amd64.deb
-Size: 14436
-SHA256: 3a791e0d22f0a420cd55fac1886e23d00f79d4e535c8c53d8186251c1addd9fd
-SHA1: c6fdfa84b234bddff10c9f49213179efd48764dd
-MD5sum: 73da5f2086a68243aad6172fbd13d934
+Filename: pool/main/p/php7.4/php7.4-interbase_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 14268
+SHA256: b0aac0dc61ad2887869f2b86133490550c9b768c646860ab705e20fb9567c2ed
+SHA1: f16f42b029c497463b9f2bbda518be09121df3fa
+MD5sum: 9151f18d1a620ecac304e6fc5e0c550e
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
  .
@@ -6456,20 +6480,20 @@ Description: Interbase module for PHP
 
 Package: php7.4-intl
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 484
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu67 (>= 67.1-1~), libstdc++6 (>= 4.9)
+Installed-Size: 483
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu67 (>= 67.1-1~), libstdc++6 (>= 4.9)
 Provides: php-intl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-intl_7.4.33-37001~bullseye46_amd64.deb
-Size: 123072
-SHA256: f96ab00f598775eecdf1986549e94aad66ef7c221bb628979331d165234c4070
-SHA1: 403c672a3f8b5c6c09a503b89f19b314618344bc
-MD5sum: 7036863d2b10f7c954c266d39a39ebf4
+Filename: pool/main/p/php7.4/php7.4-intl_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 122776
+SHA256: b7ba7830a80aa5233f8cf6c712da3626d840232bd087c1e945122c7c99156e3f
+SHA1: 7135b63978683cf62513cb6511ea13cfaff05106
+MD5sum: 84fd9041176e44730b14351995397ee6
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
  .
@@ -6479,20 +6503,20 @@ Description: Internationalisation module for PHP
 
 Package: php7.4-json
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 76
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14)
+Installed-Size: 75
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14)
 Provides: php-json
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-json_7.4.33-37001~bullseye46_amd64.deb
-Size: 19124
-SHA256: 9c3af3c540cd2be8139cc16b5643ebcf396e7e1deee14e917df3b5a483976cf8
-SHA1: be169816feb2651d997793bca89cf4e1991c0a57
-MD5sum: 4e47e8e713661cfc2b49f8a530734404
+Filename: pool/main/p/php7.4/php7.4-json_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 18952
+SHA256: 836f72e30cd9ceff202f539dce44edc0889dee4882dd856713a4bd564ea78bd6
+SHA1: d1201c61f9c77681b87dcd7021ce25db73d6c652
+MD5sum: 2dbe596bd5eca696726a049ebb59a0ed
 Description: JSON module for PHP
  This package provides the JSON module(s) for PHP.
  .
@@ -6502,20 +6526,20 @@ Description: JSON module for PHP
 
 Package: php7.4-ldap
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 128
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
+Installed-Size: 127
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
 Provides: php-ldap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-ldap_7.4.33-37001~bullseye46_amd64.deb
-Size: 29780
-SHA256: d140d230fabacbd35eeaf718cf2eae09f2d26506e0d4acb7e67db7d45632def0
-SHA1: 15775b68fb61d7bc0a20eb06f749c1727188783f
-MD5sum: ac086fc1498ab25faabe09ca68921464
+Filename: pool/main/p/php7.4/php7.4-ldap_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 29520
+SHA256: e8532a1cc46a481a04cbdd73396feba5c51dcc2655f22363706a49671d8f41d4
+SHA1: e2f59f4cd49b02bf2fba8b8e9680928f4786150a
+MD5sum: 492672de7a83e1e875abc84f9fb80d66
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
  .
@@ -6525,21 +6549,21 @@ Description: LDAP module for PHP
 
 Package: php7.4-litespeed
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4595
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-37001~bullseye46), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4592
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-json, php-litespeed, php7.4-json, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-litespeed_7.4.33-37001~bullseye46_amd64.deb
-Size: 1395684
-SHA256: 79aafb96632446c4ab2fa786c2b2cca743327f00f3c7bdf2f370937c404305b3
-SHA1: 591cd2ea338633f834a8a3d815ba86aa63ced605
-MD5sum: c19b0cc56a34542bfa2cbd070f8dc660
+Filename: pool/main/p/php7.4/php7.4-litespeed_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1396068
+SHA256: 95896813746af395444aa61824d56fb754db26a251ca480baf2e9bb1d8aec71c
+SHA1: d90231659ac563f4df84bf438de2adad9bea0a2f
+MD5sum: 60366dd360d62cc157d0cd706f3302fb
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -6553,20 +6577,20 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php7.4-mbstring
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 1054
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libonig5 (>= 6.8.1)
+Installed-Size: 1053
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libonig5 (>= 6.8.1)
 Provides: php-mbstring
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-mbstring_7.4.33-37001~bullseye46_amd64.deb
-Size: 397432
-SHA256: 5eab356ae288946ccd2fddb0995f146a915034964118707ffa127b853d1c50ca
-SHA1: 170ac9630b6c881058f6fe00d1acdd4590e0dc67
-MD5sum: 0ffa5c69897c0836936fb91c01dc9522
+Filename: pool/main/p/php7.4/php7.4-mbstring_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 396252
+SHA256: fbb5aa298eec865970828941062a21ff94b39a6103fdf1af5bd7eaedb3d78f79
+SHA1: c733788d353bc451c2387178d1d14e4e6ac67fd8
+MD5sum: 2220e3369b91b98d98768c6a623e620a
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
  .
@@ -6576,20 +6600,20 @@ Description: MBSTRING module for PHP
 
 Package: php7.4-mysql
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 467
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.15)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.15)
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.4-mysqli, php7.4-mysqlnd, php7.4-pdo-mysql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-mysql_7.4.33-37001~bullseye46_amd64.deb
-Size: 121960
-SHA256: f25c0ff581762273bdc6f4667d8fe76302651ff8249b10284f81b2568292a2a8
-SHA1: f5d72318a15f4efe2a7603a84817d0de3047fced
-MD5sum: 395cae609ee360bd8a5d0361d7a91bfa
+Filename: pool/main/p/php7.4/php7.4-mysql_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 121632
+SHA256: c09551a82c15152e84027ecbb03c532e0800fb2f697d9cd74b89b285c7deb381
+SHA1: 1e36d6a4c86ea6c905c9e38c972a802d9c92631c
+MD5sum: 13bd1ef04938644f14a604532d4c12a2
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
  .
@@ -6599,20 +6623,20 @@ Description: MySQL module for PHP
 
 Package: php7.4-odbc
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 132
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Installed-Size: 131
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
 Provides: php-odbc, php-pdo-odbc, php7.4-pdo-odbc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-odbc_7.4.33-37001~bullseye46_amd64.deb
-Size: 31276
-SHA256: 23a09d65d81f72a4d6fd9923eb0235dc365318b27c6aeec21c7340c04a97c5f3
-SHA1: f31d2082d4f30e03dad0db05a1d9dadb0efcfcd6
-MD5sum: a906721be635d0cf8846fa9d7a7bdbfa
+Filename: pool/main/p/php7.4/php7.4-odbc_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 31136
+SHA256: de565fdc1febc3fcc17bd3bd9f5dfdeff8ffdf491666c6bf3dbad7646e23b53e
+SHA1: be6a3b732160a511b7d4658d8565c74d44f5d4c2
+MD5sum: ef5d04abd5ea968b5921824919af8af6
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
  .
@@ -6622,20 +6646,20 @@ Description: ODBC module for PHP
 
 Package: php7.4-opcache
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 568
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.27)
+Installed-Size: 563
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.27)
 Provides: php-opcache
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-opcache_7.4.33-37001~bullseye46_amd64.deb
-Size: 197372
-SHA256: 034b3c62a45ead65f55a4765b1595f0106c4b1ed6ca685908f60927cea754dcc
-SHA1: 186feda2a6a01dc19ce0edb86a9b5cd4ebf9056d
-MD5sum: 123d126316fdac638a006a16493a7c1c
+Filename: pool/main/p/php7.4/php7.4-opcache_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 197516
+SHA256: 250a6cb5e6b5218c2dd41a374168002b5be358e8bb32ceffdcbef84964872cb8
+SHA1: fcad9657425f2f45fca836dc4d248dd504ac01a8
+MD5sum: b895b809c264c7bf068ed9be48fd2ae1
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
  .
@@ -6645,20 +6669,20 @@ Description: Zend OpCache module for PHP
 
 Package: php7.4-pgsql
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 216
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Installed-Size: 215
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libpq5 (>= 9.3~)
 Provides: php-pdo-pgsql, php-pgsql, php7.4-pdo-pgsql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-pgsql_7.4.33-37001~bullseye46_amd64.deb
-Size: 56056
-SHA256: 2be724b8f7ba1369c0f3e3762a2412ac305f44d076f93a8b48903c2b3a6bf95f
-SHA1: 8096a8f8077e2a2191e2c683a943d746f1bdc0a2
-MD5sum: 9b1d4399440c7e0618095c82aa4f1829
+Filename: pool/main/p/php7.4/php7.4-pgsql_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 55840
+SHA256: 54d1e65d06814aae899c955d2d251236d37e702adf650e4afd169054700a95c0
+SHA1: f350c205c419425a2b2e22821d19e1a4225152ad
+MD5sum: 02761d98eb0e2d0e7c8f8f40ea5bb8b0
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
  .
@@ -6668,21 +6692,22 @@ Description: PostgreSQL module for PHP
 
 Package: php7.4-phpdbg
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4817
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-37001~bullseye46), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 4818
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
+Suggests: tzdata-legacy
 Provides: php-phpdbg, phpapi-20190902
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-phpdbg_7.4.33-37001~bullseye46_amd64.deb
-Size: 1472444
-SHA256: e680add0252d699766007436ff0ee7a707baeabb92e7abbb3d480946c27fab1b
-SHA1: cffe98d3b56fa9074692d0def41da8482fa16ddf
-MD5sum: a2674b790c3ea51e1c5c1d96a31fb59c
+Filename: pool/main/p/php7.4/php7.4-phpdbg_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 1473684
+SHA256: 6309473cbee613aeba6f9d6696e1347079dd56f760b254edcc8d22c97b409294
+SHA1: 7364c7c99dbe54d5727606aea30e08a8d58b215b
+MD5sum: 0e5406ba8b77f4c04791918a88ac991b
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -6696,20 +6721,20 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php7.4-pspell
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 56
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
+Installed-Size: 55
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
 Provides: php-pspell
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-pspell_7.4.33-37001~bullseye46_amd64.deb
-Size: 8524
-SHA256: 3be59d543c363f535b46a7c7184ebf2a5122fbc6be4fe66b88a7e3f58a926d5a
-SHA1: 2782d170391e93524afe8c3bcb30e6623d9f69e7
-MD5sum: 284d23db74f82ae2fed8e7d07ef27be9
+Filename: pool/main/p/php7.4/php7.4-pspell_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 8356
+SHA256: 381b4822afa4dc93e0bb465492f35ce531bd6bf7ec52a40c51853f3656c91800
+SHA1: b599b11877d1d41d54543697d687f1ef4b1579d9
+MD5sum: e414467b3ee92e6b22388124a642254b
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
  .
@@ -6719,20 +6744,20 @@ Description: pspell module for PHP
 
 Package: php7.4-readline
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 64
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
 Provides: php-readline
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-readline_7.4.33-37001~bullseye46_amd64.deb
-Size: 12340
-SHA256: 699ca10c0c7ed4c2853fa38c6d88250bc97c0c38ebd54ce518ba81744752011c
-SHA1: 08accb4176f2199227a21e09b19d9d0dc135423e
-MD5sum: 9c9918cf72161267174132744a2994a4
+Filename: pool/main/p/php7.4/php7.4-readline_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 12168
+SHA256: 497f9cb2e648d0d6fcd1a065a84283086ba93648af897892b5e81e0733682528
+SHA1: cceb32c09118344ddab96e9f440f54055602e174
+MD5sum: 147e345da323a8b2092fd8066b2a2c23
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
  .
@@ -6742,21 +6767,21 @@ Description: readline module for PHP
 
 Package: php7.4-snmp
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 84
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg)
+Installed-Size: 83
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg)
 Recommends: snmp
 Provides: php-snmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-snmp_7.4.33-37001~bullseye46_amd64.deb
-Size: 18424
-SHA256: 5e84c0e7a9a443b6d40da46e128d9d57f936eae719c7d8272223063b095198e9
-SHA1: c6e227505bf4f0402eee6c983eb5bc15477e237c
-MD5sum: c5b97c400b789e5bf40008557a54c776
+Filename: pool/main/p/php7.4/php7.4-snmp_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 18260
+SHA256: 4b3bf9d69f9a0280256fbea2a23b7e61358d2d9ba69c84ea62add1cf439f378e
+SHA1: cf61b5786cac14ac44c65f74fad91c28511ffd4b
+MD5sum: 07c17f0f6df9e0e353bd5ac44ecfde6d
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
  .
@@ -6766,20 +6791,20 @@ Description: SNMP module for PHP
 
 Package: php7.4-soap
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 340
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Installed-Size: 343
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libxml2 (>= 2.7.4)
 Provides: php-soap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-soap_7.4.33-37001~bullseye46_amd64.deb
-Size: 116800
-SHA256: 021b5ac3ca341cb79eadba55acafe52f1b854cdf20d785a6609d29f99f08dcf4
-SHA1: bd1c62368027494a9e7e949c4aa055276cf6b268
-MD5sum: 5468896ad35bc469ac0817a5a7b7bc50
+Filename: pool/main/p/php7.4/php7.4-soap_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 117048
+SHA256: 5c1595bee026a006fdcf90c2d8d1d3c67296ab60605920166c892c78eec58c9d
+SHA1: 98abdfe60b788841607ef125cf0c446a26f19dec
+MD5sum: 8d90dad66dbdbdd5b41754b094246c7c
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
  .
@@ -6789,20 +6814,20 @@ Description: SOAP module for PHP
 
 Package: php7.4-sqlite3
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 124
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Installed-Size: 123
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
 Provides: php-pdo-sqlite, php-sqlite3, php7.4-pdo-sqlite
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-sqlite3_7.4.33-37001~bullseye46_amd64.deb
-Size: 26772
-SHA256: 356f9bdc453b3eda8a9a7a002b761704e4704d3bfe79a7794385f1939c800927
-SHA1: 9803471ac69d8b1b9b3914ad3be0ac5cf4e95e80
-MD5sum: d239ac6e4e91efd421cc89ee46f54896
+Filename: pool/main/p/php7.4/php7.4-sqlite3_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 26592
+SHA256: 357b24f2e5a0290bf0528400581ebdeb2cd59721bebb8644a065bd7364caeab5
+SHA1: c266ca6336b5934bd7dbf3c58a568f7a7b9df4ff
+MD5sum: a23ac4f14e8779901c4228bb3a097149
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
  .
@@ -6812,20 +6837,20 @@ Description: SQLite3 module for PHP
 
 Package: php7.4-sybase
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 60
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Installed-Size: 59
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libsybdb5 (>= 0.63)
 Provides: php-pdo-dblib, php7.4-pdo-dblib
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-sybase_7.4.33-37001~bullseye46_amd64.deb
-Size: 12124
-SHA256: 1d1825e9d51be3f23f339c61e2c350c2070654bc0d7c26a912cdc927dc57f449
-SHA1: e6b0b25b39bd0181df29ca9d4fffcca4dc2782e5
-MD5sum: cf6ab48160af19144cd7e42acc6d185f
+Filename: pool/main/p/php7.4/php7.4-sybase_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 11956
+SHA256: 1f5882c2bf3afa9bdf39a3c12844fda4265a10935a40143821dc6ae17c835b86
+SHA1: 278d9f325b80debca75e1fa2a216cbbe14d87a99
+MD5sum: 55868c5c6e24cc72052364a4f0124a44
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
  .
@@ -6835,20 +6860,20 @@ Description: Sybase module for PHP
 
 Package: php7.4-tidy
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 88
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Installed-Size: 87
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
 Provides: php-tidy
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-tidy_7.4.33-37001~bullseye46_amd64.deb
-Size: 17732
-SHA256: bfb0190b59a6d958780346105f2e7317f18248f9b54e945ac46a65c72efbf804
-SHA1: f4ff3bef685bd0ccd20a8e46975b2f0a81a51190
-MD5sum: d740b65194dfec66170a7abc2760de1e
+Filename: pool/main/p/php7.4/php7.4-tidy_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 17596
+SHA256: be3af9a4184f6e70e1344653a13e92c967500a77a2513d731a8e3f20d9f6efcf
+SHA1: e8d1366b301c2c7ac5b33982b02c3edf63006b4f
+MD5sum: b7e96d72f92314b81d1cfcab93b38cb4
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
  .
@@ -6858,22 +6883,22 @@ Description: tidy module for PHP
 
 Package: php7.4-xml
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 433
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php7.4-xsl (<< 7.0.3-6~)
 Replaces: php7.4-xsl (<< 7.0.3-6~)
 Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.4-dom, php7.4-simplexml, php7.4-xmlreader, php7.4-xmlwriter, php7.4-xsl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-xml_7.4.33-37001~bullseye46_amd64.deb
-Size: 99716
-SHA256: 0f8d45c5cabefc77f355f49c09c6fd4090febc4eeeb37a772b831827a79d7186
-SHA1: 3290a34bb60c72b2e720e33ce89618a165a64f23
-MD5sum: 0fb318ad517dad11e2bc9661a2fa596c
+Filename: pool/main/p/php7.4/php7.4-xml_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 99492
+SHA256: 5f1d67c8caa32c438bab7da0c04ff0dda26ca9302d6bfe674a479380c47ea8be
+SHA1: 735804c8a01613e7eb43e8026ea1540ebbeb23e8
+MD5sum: a27e439e24d7ca768fc886b89ec1b62e
 Description: DOM, SimpleXML, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
  .
@@ -6883,20 +6908,20 @@ Description: DOM, SimpleXML, XML, and XSL module for PHP
 
 Package: php7.4-xmlrpc
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 68
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.14), libxmlrpc-epi0
+Installed-Size: 67
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.14), libxmlrpc-epi0
 Provides: php-xmlrpc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-xmlrpc_7.4.33-37001~bullseye46_amd64.deb
-Size: 13076
-SHA256: 73618cf0559ef183602d6ef3ec6222038445d761f153838dae2faa8729dd19e6
-SHA1: d656858ecbcc238aae91bf45feea476975892c40
-MD5sum: 555d4a68efe97b2a5f4f7397792e21b8
+Filename: pool/main/p/php7.4/php7.4-xmlrpc_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 12920
+SHA256: e8ec0381d9fd9a81eb42bcaf24c370938236c133e01bcde82cea4e93dc97119a
+SHA1: e2502295b37f5e7247d86bcb884dcb15aa6fccce
+MD5sum: 23202b3b6377f53d555fd6ef3b19be7d
 Description: XMLRPC-EPI module for PHP
  This package provides the XMLRPC-EPI module(s) for PHP.
  .
@@ -6906,39 +6931,39 @@ Description: XMLRPC-EPI module for PHP
 
 Package: php7.4-xsl
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 90
 Depends: php7.4-common, php7.4-xml
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-xsl_7.4.33-37001~bullseye46_all.deb
-Size: 59140
-SHA256: 929d9d5df26b9b5ea0d6fa4ac7081d5d0a95333d733a1238e9202b1471abfe28
-SHA1: e436e612774979329e51220060e4a9b125fe82bd
-MD5sum: 34d76d5afe38677e9a9db7f0ebc19fd8
+Filename: pool/main/p/php7.4/php7.4-xsl_7.4.33-42001~bullseye50091546833_all.deb
+Size: 59992
+SHA256: f71c061ccf849776610e137c4c3831b830eede38ea1b10cc250696138618a74c
+SHA1: 58e5a9a404f0d90eb5b06be2369fc692a366cafb
+MD5sum: 918017725c6bf9498cbf23e723c752a3
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
  removed.
 
 Package: php7.4-zip
 Source: php7.4
-Version: 1:7.4.33-37001~bullseye46
+Version: 1:7.4.33-42001~bullseye50091546833
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 96
-Depends: php-common (>= 1:81~), ucf, php7.4-common (= 1:7.4.33-37001~bullseye46), libc6 (>= 2.27), libzip4 (>= 1.3.2)
+Installed-Size: 95
+Depends: php-common (>= 2:103~), ucf, php7.4-common (= 1:7.4.33-42001~bullseye50091546833), libc6 (>= 2.27), libzip4 (>= 1.3.2)
 Provides: php-zip
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.4/php7.4-zip_7.4.33-37001~bullseye46_amd64.deb
-Size: 21376
-SHA256: b985a60a02c6ea0aa1b45efce34531554b2cd34ce11d5c3bf53d6c3847dcd1dd
-SHA1: 3187396f301324b30cb7ab5d429a0b0acd871730
-MD5sum: 3a9fc3a7f35ec716108ab21a9b95145e
+Filename: pool/main/p/php7.4/php7.4-zip_7.4.33-42001~bullseye50091546833_amd64.deb
+Size: 21192
+SHA256: 011c4aba3f75017faa56ff8f4a0f44c929929756d7a39d594ed398047561e2b1
+SHA1: 47b1dc735cae46188507250e6b36c3cdd7ccac82
+MD5sum: 9dd94fe720dcbba18e99a673d81cbe55
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
  .
