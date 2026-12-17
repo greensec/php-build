@@ -72,12 +72,12 @@ case "$DIST" in
         ;;
 esac
 
-# keep downloaded debs + repo indices inside the actions-cached dir - the
-# runner's uplink is slow, so reuse them instead of re-downloading every run
+# keep repo indices inside the actions-cached dir - the runner's uplink
+# is slow, so reuse them instead of re-downloading every run (debs stay
+# out of the blob: the apt-cacher-ng proxy serves them at LAN speed)
 APT_CACHE="$ROOT/cache/apt/$DIST"
-mkdir -p "$APT_CACHE/archives/partial" "$APT_CACHE/lists/partial"
+mkdir -p "$APT_CACHE/lists/partial"
 cat >/etc/apt/apt.conf.d/99php-build-apt-cache.conf <<EOF
-Dir::Cache::Archives "$APT_CACHE/archives";
 Dir::State::Lists "$APT_CACHE/lists";
 EOF
 # the uplink also drops DNS/connections mid-install - let apt retry
