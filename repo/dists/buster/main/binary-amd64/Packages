@@ -114,22 +114,22 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libapache2-mod-php7.2
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4850
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-71001~buster68), php7.2-json, php7.2-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 4862
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-76001~buster50177532408), php7.2-json, php7.2-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
-Suggests: php-pear
+Suggests: php-pear, tzdata-legacy
 Provides: libapache2-mod-php, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: httpd
-Filename: pool/main/p/php7.2/libapache2-mod-php7.2_7.2.34-71001~buster68_amd64.deb
-Size: 1394736
-SHA256: cd7116580431cef1230223c12bbd564ce3c5558784d49766d58a78cc3efb795b
-SHA1: 5a474731ffa9ca07ce2b50dee8deb659b46772ac
-MD5sum: 69aa49df2e91b69c13ff1ed4389f2d11
+Filename: pool/main/p/php7.2/libapache2-mod-php7.2_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1396732
+SHA256: 3590bc701dec072c24a847e19d70b68cc747b8cf226ee01f54cdf44188e5f9bd
+SHA1: b5cbe22824487b104dc7ecd46b6418082ea6106a
+MD5sum: bb602f3a5413b0e09b100402698e7d8c
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
  found in the apache2-mpm-prefork package).  Please note that this package
@@ -537,21 +537,21 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: libphp7.2-embed
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4847
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-71001~buster68), php7.2-json, php7.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-76001~buster50177532408), php7.2-json, php7.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: libphp-embed, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/libphp7.2-embed_7.2.34-71001~buster68_amd64.deb
-Size: 1392852
-SHA256: 2b8662435859497206b1edc43d831fe27fea484b95815a175a152fcad19eb367
-SHA1: 661bc862903b1b9e17e41a7564a07c7d0d1e0061
-MD5sum: 300c7482bfb09ca3e8fe1b2fdbedaeaa
+Filename: pool/main/p/php7.2/libphp7.2-embed_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1393028
+SHA256: c4830310f497890af3e6f48a51d3a747c2c6ad8ae3a5853d70d689be85e889ae
+SHA1: 7a9c6b26f677745e4ec376c25bcbfd670087284d
+MD5sum: 630d97067565ddf03f48273762c6c338
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp7.2.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -4343,20 +4343,20 @@ Description: Zip module for PHP
  for web development and can be embedded into HTML.
 
 Package: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 98
+Installed-Size: 100
 Depends: libapache2-mod-php7.2 | php7.2-fpm | php7.2-cgi, php7.2-common
 Provides: php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2_7.2.34-71001~buster68_all.deb
-Size: 65628
-SHA256: 1bab45f61ebc0c0c509322fd336b536033b388a5c00358c77367f91bb4d71b9f
-SHA1: 76fd271e406ff767a242f16ba442d15bbd88702c
-MD5sum: fd76a755a5e3aa130d80b14b27a6936a
+Filename: pool/main/p/php7.2/php7.2_7.2.34-76001~buster50177532408_all.deb
+Size: 67192
+SHA256: 52deb8984a3a3b5b6af092f1498e1865544eaff8374ad960c5977af0619b8604
+SHA1: 18fa958ddd580d1e2c48e96cc20dbc6a72870c80
+MD5sum: 6c1510df47937096fe399335ab8f469a
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you
  have at least one of the four server-side versions of the PHP interpreter
@@ -4369,20 +4369,20 @@ Description: server-side, HTML-embedded scripting language (metapackage)
 
 Package: php7.2-bcmath
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14)
 Provides: php-bcmath
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-bcmath_7.2.34-71001~buster68_amd64.deb
-Size: 15060
-SHA256: 8b8bbf91f1a09e6cccbc6fa074e6eee1925d44baf66698faf76e35062c5bdb8f
-SHA1: 40d9b10bb68001796c8b9e994c69aa41e72be295
-MD5sum: d429dffaddfa318ca0c069ba0cf4635a
+Filename: pool/main/p/php7.2/php7.2-bcmath_7.2.34-76001~buster50177532408_amd64.deb
+Size: 15080
+SHA256: 7b7fdccdc650a7edc858ccd3cb6b9af6e2ff34b6c34cd3937567f34d4e17f32e
+SHA1: a0089012ab0a94088388959d3fcec573f068187c
+MD5sum: 525886b5d456b455cc9362856e868744
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
  .
@@ -4392,20 +4392,20 @@ Description: Bcmath module for PHP
 
 Package: php7.2-bz2
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libbz2-1.0, libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libbz2-1.0, libc6 (>= 2.14)
 Provides: php-bz2
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-bz2_7.2.34-71001~buster68_amd64.deb
-Size: 10092
-SHA256: f557e2904b88e9ba7d64aa2006f7d1eeed1a0fdc64a5b5857e4b3c5dc58a7732
-SHA1: e765453cbadb903c6599539aa119a67ec84dce7d
-MD5sum: 6bab9ac8cdefad4968f0420e6c0c24e4
+Filename: pool/main/p/php7.2/php7.2-bz2_7.2.34-76001~buster50177532408_amd64.deb
+Size: 10108
+SHA256: f9b936ccb5240c6fa9447a713c3f069d0ee94fff133751b1173a682d1ead3119
+SHA1: 1cd762d5d9a867b0e03fcb62db32c42c8a8e29b2
+MD5sum: 63bfd0af139bbde09ef022eb8ba8a15a
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
  .
@@ -4415,21 +4415,21 @@ Description: bzip2 module for PHP
 
 Package: php7.2-cgi
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 9643
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-71001~buster68), php7.2-json, php7.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 9648
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-76001~buster50177532408), php7.2-json, php7.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-cgi, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-cgi_7.2.34-71001~buster68_amd64.deb
-Size: 1409128
-SHA256: e69db1b627b519570213d2e7c39428bf2f5d6a37fb34fc377d87bf1233e412bb
-SHA1: cbbb90b8c0ac83a475ab9ab5bead8052dabbf86a
-MD5sum: f7c926ff8069068a4839b79a46356ef9
+Filename: pool/main/p/php7.2/php7.2-cgi_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1408660
+SHA256: 8a803131e9217cb1411d6c562ec8573af9dbb55f17fc2b69eb701360a559cb99
+SHA1: e7119f59672a28e644d02e698618b707ed7c60f6
+MD5sum: 761b35f1784a4ebaaf2ffbf563ee29f0
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -4445,21 +4445,21 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php7.2-cli
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4959
-Depends: libedit2 (>= 2.11-20080614-4), libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-common (= 7.2.34-71001~buster68), php7.2-json, php7.2-opcache, php7.2-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4960
+Depends: libedit2 (>= 2.11-20080614-4), libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-common (= 7.2.34-76001~buster50177532408), php7.2-json, php7.2-opcache, php7.2-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-cli, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-cli_7.2.34-71001~buster68_amd64.deb
-Size: 1448184
-SHA256: 4629b6e846e9ce0b79ead938a6f9bcd14b79bf274966d21ca662536052a333fb
-SHA1: 21f5bcd02f996e543244b7c63de525410c09516c
-MD5sum: bd57294dec41f6932e7f1b61ba2c55e3
+Filename: pool/main/p/php7.2/php7.2-cli_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1448000
+SHA256: 593f1c0586b41f4bbd7643cf9d77d67cd2c9d6c59d31fef4454fc86b06ac9038
+SHA1: ebbb378ff989b9fb4792bc92d8ae8f32b3d8fc1f
+MD5sum: ccaf39825fd7b55e771fa49cf3b00eef
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php7.2 command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -4473,21 +4473,21 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php7.2-common
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 6202
-Depends: php-common (>= 1:81~), ucf, libc6 (>= 2.15), libssl1.1 (>= 1.1.0)
+Installed-Size: 6204
+Depends: php-common (>= 2:103~), ucf, libc6 (>= 2.15), libssl1.1 (>= 1.1.0)
 Breaks: php7.2-sodium
 Provides: php-calendar, php-ctype, php-exif, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.2-calendar, php7.2-ctype, php7.2-exif, php7.2-fileinfo, php7.2-ftp, php7.2-gettext, php7.2-iconv, php7.2-pdo, php7.2-phar, php7.2-posix, php7.2-shmop, php7.2-sockets, php7.2-sysvmsg, php7.2-sysvsem, php7.2-sysvshm, php7.2-tokenizer
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-common_7.2.34-71001~buster68_amd64.deb
-Size: 577400
-SHA256: cda9d48d9d250ebc41ea179f8f19f688e4d207e1f76471bb5504b4e4cc0b5696
-SHA1: 3efaa08482190cc2700e8ca6591f22248c3bae91
-MD5sum: f63dd5c0d19abd1d57b5ed8ef8ce4329
+Filename: pool/main/p/php7.2/php7.2-common_7.2.34-76001~buster50177532408_amd64.deb
+Size: 579472
+SHA256: 5ab872b8fc96dd80ed8ac469f0048d171110da29edd2ea360f48075f0fdd6b19
+SHA1: 020933af32e991b9b232356c002b4a5874eca7a1
+MD5sum: 5c4b1d6a632372b5787cc3c02fefb984
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
  .
@@ -4497,20 +4497,20 @@ Description: documentation, examples and common module for PHP
 
 Package: php7.2-curl
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 123
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libcurl4 (>= 7.44.0)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libcurl4 (>= 7.44.0)
 Provides: php-curl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-curl_7.2.34-71001~buster68_amd64.deb
-Size: 29516
-SHA256: 7e8b1eaebc71ebb1405b6b3a8ef2fea3ad521c7450fa53afa12a60fd74001fe6
-SHA1: be05910a73902ad0fe8c4d0679854187ae5ecf2b
-MD5sum: 897d57aec4331ddbb1718fb3dc008858
+Filename: pool/main/p/php7.2/php7.2-curl_7.2.34-76001~buster50177532408_amd64.deb
+Size: 29484
+SHA256: a22fac5002a130de9fd90f65906b59db552f0d8aa5fca1ffbe220896d5c87d79
+SHA1: bb328f687563491e5f5b9751f80f2dee58c91c27
+MD5sum: cbfac0654c86546e490890d37ac2b1d7
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
  .
@@ -4520,20 +4520,20 @@ Description: CURL module for PHP
 
 Package: php7.2-dba
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
 Provides: php-dba
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-dba_7.2.34-71001~buster68_amd64.deb
-Size: 23472
-SHA256: aaccd774352da208b767e8aefabd2877673030623d6badb530e79d052e5273f8
-SHA1: 43abab936d61fb4149dcc40254d8b24be9a18b15
-MD5sum: 4ae7227e8fb514b6b459dd7da7b92a00
+Filename: pool/main/p/php7.2/php7.2-dba_7.2.34-76001~buster50177532408_amd64.deb
+Size: 23448
+SHA256: 50ad25583c7d2a36195e3ffe7c0a028e9066448507163c812040dfd41652f544
+SHA1: e589aefb7e04a22a55eaa7d26da34718e4751aec
+MD5sum: 0923828a0b052e07a7cef77daaab372f
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
  .
@@ -4543,21 +4543,21 @@ Description: DBA module for PHP
 
 Package: php7.2-dev
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4879
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre3-dev (>= 2:8.35), libssl-dev, php7.2-cli (>= 7.2.34-71001~buster68), php7.2-common (= 7.2.34-71001~buster68), pkg-config, shtool, libtool (>= 2.4.6-0.1~)
+Installed-Size: 4880
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre3-dev (>= 2:8.35), libssl-dev, php7.2-cli (>= 7.2.34-76001~buster50177532408), php7.2-common (= 7.2.34-76001~buster50177532408), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-dev_7.2.34-71001~buster68_amd64.deb
-Size: 424656
-SHA256: 5f633eb10b7026b2e8815ca6e8523076c6c6f4eacc027d2affa9009312e433f6
-SHA1: a98e27b770713e30859e6004c7b93b785e003c3b
-MD5sum: ec5716a99907775514649d0c06f31be4
+Filename: pool/main/p/php7.2/php7.2-dev_7.2.34-76001~buster50177532408_amd64.deb
+Size: 424720
+SHA256: 5d69e89f3cfeb629faf4bbbba8825e956b9848c2b56103f1930eb8daed388c10
+SHA1: 044b19df0bbdea48b56b7806dcc48a1fce311bbd
+MD5sum: ce1502c8ee1b25e98b227049498641ef
 Description: Files for PHP7.2 module development
  This package provides the files from the PHP7.2 source needed for compiling
  additional modules.
@@ -4568,20 +4568,20 @@ Description: Files for PHP7.2 module development
 
 Package: php7.2-enchant
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
 Provides: php-enchant
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-enchant_7.2.34-71001~buster68_amd64.deb
-Size: 9140
-SHA256: cc77d5ebdb8d1b9cf03bad76d0cfdc7e7eb38bf04690933fce269f4fb44b367e
-SHA1: 71b916e48f1cf922c2d8e449f40243744fc8d50f
-MD5sum: 48aa616dd6237defa12aa46195d5398f
+Filename: pool/main/p/php7.2/php7.2-enchant_7.2.34-76001~buster50177532408_amd64.deb
+Size: 9156
+SHA256: 41091f4f6d2bb262ab162f8ba2bf941088690e312a82760d9aa53cb072eb8b46
+SHA1: 7a2abfdbb8f899309001e95ff81720049bcd87ac
+MD5sum: eb39f0ea9b308ba087b1eeaff9e63a77
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
  .
@@ -4591,21 +4591,21 @@ Description: Enchant module for PHP
 
 Package: php7.2-fpm
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4985
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-71001~buster68), php7.2-json, php7.2-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4986
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-76001~buster50177532408), php7.2-json, php7.2-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-fpm, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-fpm_7.2.34-71001~buster68_amd64.deb
-Size: 1456248
-SHA256: 95464a93d7b020458afb94e2acf99ab795ec5ebf39849bd09347d7a4ba759f55
-SHA1: e3d207f40d8886f41967f8ea5e1c20a29c9af2c6
-MD5sum: 3733cc82625dc005ce106122da1cedf8
+Filename: pool/main/p/php7.2/php7.2-fpm_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1458280
+SHA256: 7fc50b2e62907d20e083de31f8a60143b16eecb3f8a340c7d03f8551866b25aa
+SHA1: 6a8599795dea276bb7f6372b2331a7b499427c9a
+MD5sum: 55b9ec85a115f0debf3d8300e08c904d
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
@@ -4620,20 +4620,20 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php7.2-gd
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 135
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.4), libfreetype6 (>= 2.2.1), libgd3 (>= 2.1.1), libjpeg62-turbo (>= 1.3.1), libpng16-16 (>= 1.6.2-1), libwebp6 (>= 0.5.1), libx11-6, libxpm4, zlib1g (>= 1:1.1.4)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.4), libfreetype6 (>= 2.2.1), libgd3 (>= 2.1.1), libjpeg62-turbo (>= 1.3.1), libpng16-16 (>= 1.6.2-1), libwebp6 (>= 0.5.1), libx11-6, libxpm4, zlib1g (>= 1:1.1.4)
 Provides: php-gd
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-gd_7.2.34-71001~buster68_amd64.deb
-Size: 27492
-SHA256: eefd1b413bd334829d7b1ff14078557ab335712be7ad8b159aaa440ad191c8c2
-SHA1: 08fdb6e2c1a3a10b36a07eeb3b6365ae6c616d98
-MD5sum: 3e75267a5757801a86da5dd55b207563
+Filename: pool/main/p/php7.2/php7.2-gd_7.2.34-76001~buster50177532408_amd64.deb
+Size: 27592
+SHA256: 59b4e9f1f2dac762f24a85d81f7a8fc6fe49ea2f66cb34ccd532a782c8548731
+SHA1: 4a953bd9a552d39995c53ffeee959a7d5f55aef1
+MD5sum: 2d10edc118d847adc6cf06b5f5fa765b
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
  .
@@ -4643,20 +4643,20 @@ Description: GD module for PHP
 
 Package: php7.2-gmp
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 103
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.4), libgmp10
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.4), libgmp10
 Provides: php-gmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-gmp_7.2.34-71001~buster68_amd64.deb
-Size: 20376
-SHA256: 4670559fc80fba79afb1c00a984dea3630a1c5e4ac2a3db4aaa6d17b3ae492a3
-SHA1: 0089d2ac15e77fa7ae986f23e67bf9a1660cd8d4
-MD5sum: 48897a510f13318062ed398a2ca9214b
+Filename: pool/main/p/php7.2/php7.2-gmp_7.2.34-76001~buster50177532408_amd64.deb
+Size: 20360
+SHA256: 8c2e5c4a29c9832f02d26b7825c2e5d292aee054428c749dea5e632a2261ff9a
+SHA1: 5064348b8dc4996d7e355fcc6fbea387abc1f3d6
+MD5sum: ef1a4363ddfa3a015d5466bb5807938c
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
  .
@@ -4666,20 +4666,20 @@ Description: GMP module for PHP
 
 Package: php7.2-imap
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 123
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc-client2007e, libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc-client2007e, libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
 Provides: php-imap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-imap_7.2.34-71001~buster68_amd64.deb
-Size: 30296
-SHA256: 7d577fadf3fcdbfc0f5a8dbc03cba22fd2e3c0719e29eadb37dbfc4d87ff23f4
-SHA1: 3db175da4896a0adf3310400f37ed4861e4837d0
-MD5sum: b83ab2f34409f19cc359c0e3e98d8615
+Filename: pool/main/p/php7.2/php7.2-imap_7.2.34-76001~buster50177532408_amd64.deb
+Size: 30104
+SHA256: eb945b2a5d8200949c41135810e7700ff43730ee171e28e6df25afbff910defa
+SHA1: b0ddab4668e2ab5e7f93c447dea8ea1e8e9c9e10
+MD5sum: bea8d89fa025c33bbc5733db5cbaaad3
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
  .
@@ -4689,20 +4689,20 @@ Description: IMAP module for PHP
 
 Package: php7.2-interbase
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 156
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
 Provides: php-interbase, php-pdo-firebird, php7.2-pdo-firebird
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-interbase_7.2.34-71001~buster68_amd64.deb
-Size: 40452
-SHA256: 36e8a479051942ff92f1b6ef852882aafa712c4a40a6e2a4eb9f7f39c4683de0
-SHA1: 01c0e88c4e7ead8937333a3323b3e0a14daca6a3
-MD5sum: 2eb6ac4a7ff19ec2aec65e5180be19a1
+Filename: pool/main/p/php7.2/php7.2-interbase_7.2.34-76001~buster50177532408_amd64.deb
+Size: 40444
+SHA256: 2b3a44d564b86d30fd2035bd3c3f1fd5a0f804aa66e797779e0eca7e4854ef51
+SHA1: 8edd37879651a1e50c42bbfd59cdeeae688fbb86
+MD5sum: 842fbd136a59e31529319988d42e198b
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
  .
@@ -4712,20 +4712,20 @@ Description: Interbase module for PHP
 
 Package: php7.2-intl
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 516
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
 Provides: php-intl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-intl_7.2.34-71001~buster68_amd64.deb
-Size: 126844
-SHA256: 6d9b2b09d32130c82bee416a8d20971a09bc804164b5b7c46d02d4d9bd593ae2
-SHA1: 6684f85dc297b0ba703b8862842f94a79017653e
-MD5sum: 1fd8d3e6862e426bc3eb47a3afd647b5
+Filename: pool/main/p/php7.2/php7.2-intl_7.2.34-76001~buster50177532408_amd64.deb
+Size: 127648
+SHA256: dc6f9e0637bce600d51a0c638ed67d028a55fde7fe422947b0267435deb996e5
+SHA1: 49f5b1226082551d921534387acf625a355c3d56
+MD5sum: ab5072a8834414d40316434aec33fc27
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
  .
@@ -4735,20 +4735,20 @@ Description: Internationalisation module for PHP
 
 Package: php7.2-json
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 75
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14)
 Provides: php-json
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-json_7.2.34-71001~buster68_amd64.deb
-Size: 18844
-SHA256: 245eba5afa4483a19e8300dd5d67142bcd80a119a3fa4f6769e550813e22bfa0
-SHA1: be6a33c7b0326676ba048f699f018fb99f31c612
-MD5sum: fae9a1cea0e3284a2805080bc2ce1854
+Filename: pool/main/p/php7.2/php7.2-json_7.2.34-76001~buster50177532408_amd64.deb
+Size: 18840
+SHA256: e450759ce48dd9ef375b735cae6a194398269f5fcdc9aabee9688df2a94ca957
+SHA1: 7f16940cfd3416ecf0de330441134f254152ba8f
+MD5sum: 214446d8eaad440ee527e7cbcfd2b7cc
 Description: JSON module for PHP
  This package provides the JSON module(s) for PHP.
  .
@@ -4758,20 +4758,20 @@ Description: JSON module for PHP
 
 Package: php7.2-ldap
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 107
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.7), libsasl2-2 (>= 2.1.27+dfsg)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.7), libsasl2-2 (>= 2.1.27+dfsg)
 Provides: php-ldap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-ldap_7.2.34-71001~buster68_amd64.deb
-Size: 23908
-SHA256: 3597267ef32be8ec81e59894e0e6eb01223082b7e54186552a595fb95197c0c6
-SHA1: c57e97a4f79c9bb67a7ccfae19e04ab9155b4d23
-MD5sum: c0efad30ba1b847116be3e1153edf54a
+Filename: pool/main/p/php7.2/php7.2-ldap_7.2.34-76001~buster50177532408_amd64.deb
+Size: 23932
+SHA256: 691675a802be2fb0c2f9bbd6e4b07c31d799ee0b4339e6c45c5d467b3e6397a6
+SHA1: 372b18159cb9cc2cfd62872bdd9507975b2124c1
+MD5sum: 650dab5e8e7dda107d04da0663d44e7b
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
  .
@@ -4781,21 +4781,21 @@ Description: LDAP module for PHP
 
 Package: php7.2-litespeed
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4839
-Depends: media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-71001~buster68), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre3, libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
-Suggests: php-pear
+Installed-Size: 4840
+Depends: media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-76001~buster50177532408), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre3, libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
 Provides: php-json, php-litespeed, php7.2-json, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-litespeed_7.2.34-71001~buster68_amd64.deb
-Size: 1411048
-SHA256: 9c297916a610a5727b13a97b620cc4d53e14377fba89ce6b3ae057fabfd26ad2
-SHA1: f7eb88c0a8a56c1cfb092251e66bdcddb0b255e1
-MD5sum: 7792b77ce82c2b628bd4a7fcd8a309a2
+Filename: pool/main/p/php7.2/php7.2-litespeed_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1412044
+SHA256: dfd956fdcb0e8dcdd8ce2c1705d0438adfe51796dc6b615093796fb3c126a444
+SHA1: e2f9f7eee089265f1777f61bfbe26ec1f164dbe1
+MD5sum: 9462ba5b53a84c61eec8bdbedd383628
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -4809,20 +4809,20 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php7.2-mbstring
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1687
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14)
 Provides: php-mbstring
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-mbstring_7.2.34-71001~buster68_amd64.deb
-Size: 487816
-SHA256: 7c917ad9514888d8de389b06d593bcd232d5ba42ad2bc3283feb76959972616d
-SHA1: 0f2c3573d4c5a01eef0c95b941a1b03a371dd960
-MD5sum: 81782b658aeb75db44967956462576b3
+Filename: pool/main/p/php7.2/php7.2-mbstring_7.2.34-76001~buster50177532408_amd64.deb
+Size: 486628
+SHA256: 968090a3fd04c0a959667f26d6478839345980c0078131863ef38e6c46d116c2
+SHA1: e74368185a336f70d67cc43697c03776527a994e
+MD5sum: 6c40fcebfd17e243be29126c94ae398b
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
  .
@@ -4832,20 +4832,20 @@ Description: MBSTRING module for PHP
 
 Package: php7.2-mysql
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 463
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.15)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.15)
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.2-mysqli, php7.2-mysqlnd, php7.2-pdo-mysql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-mysql_7.2.34-71001~buster68_amd64.deb
-Size: 120400
-SHA256: 4755bb7d1d0a0d310911ce6e1503b11e21e7e79e8a59913a57d90eb54d2809a7
-SHA1: ddda832a844ea24e1af3b5c066fd53674c59fa4f
-MD5sum: 6637b5e5a37f77a223b38c99ce3fd256
+Filename: pool/main/p/php7.2/php7.2-mysql_7.2.34-76001~buster50177532408_amd64.deb
+Size: 120408
+SHA256: 6c452dbe86a2edf44e9d4bf119d092e82af9472d6d7f14e69c509aeba59dd49d
+SHA1: 928b0b933035795e898adfce800009873400cc29
+MD5sum: 04bbca90a88d11ea7ff4729c20bb70d2
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
  .
@@ -4855,20 +4855,20 @@ Description: MySQL module for PHP
 
 Package: php7.2-odbc
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
 Provides: php-odbc, php-pdo-odbc, php7.2-pdo-odbc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-odbc_7.2.34-71001~buster68_amd64.deb
-Size: 30792
-SHA256: 2c8b9984a57272dd1902a10f35d36b6d43700b1af64fdea0b077b589b45e2ad8
-SHA1: 271d730c4e6eba433b6c8a712d8177ebcac6a378
-MD5sum: adf0aae4a6a3fc6cd88258ca99cedce6
+Filename: pool/main/p/php7.2/php7.2-odbc_7.2.34-76001~buster50177532408_amd64.deb
+Size: 30776
+SHA256: c6e835f0d9b09dbc388da40188a536895d195d77ce1dfbd63e5a65292df2aa27
+SHA1: c71eed266f5573924583760aabd11b9986a840b9
+MD5sum: 69a71accf60ed4cd8054c7d6b812d2eb
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
  .
@@ -4878,20 +4878,20 @@ Description: ODBC module for PHP
 
 Package: php7.2-opcache
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 467
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.27)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.27)
 Provides: php-opcache
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-opcache_7.2.34-71001~buster68_amd64.deb
-Size: 166240
-SHA256: a9f175352c808c39b145dfc5be17c8d4d15ba0a2da0742847e19218ce2281f2d
-SHA1: fc5785796fd3303e175b3b6c77439b102e7077e5
-MD5sum: 9a45c279dc7e68c344aa47fa615965ba
+Filename: pool/main/p/php7.2/php7.2-opcache_7.2.34-76001~buster50177532408_amd64.deb
+Size: 166468
+SHA256: 6cb754c642b5e16df8a2f712d0a2bcd6638d37a75587f6a0db07c77ec25e8b5c
+SHA1: ae52d9cba48bd98370d5f3b5cf01250bc00243e5
+MD5sum: a002b352aaf63a68c74cc2a72b86d319
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
  .
@@ -4901,20 +4901,20 @@ Description: Zend OpCache module for PHP
 
 Package: php7.2-pgsql
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 219
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libpq5 (>= 9.3~)
 Provides: php-pdo-pgsql, php-pgsql, php7.2-pdo-pgsql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-pgsql_7.2.34-71001~buster68_amd64.deb
-Size: 58256
-SHA256: e588c91c9c788f16d9b343bedd696f1c9bde48f47c24bc3ab090b1ea70bc4ace
-SHA1: 32dcad2741d014e381acecf534d0897a72a77a44
-MD5sum: cb848a0309e88ed169971a326a860054
+Filename: pool/main/p/php7.2/php7.2-pgsql_7.2.34-76001~buster50177532408_amd64.deb
+Size: 58136
+SHA256: ebf6a68614edc56642c84c13470104363b5ce6ee421fd403e62d007d61ec1c8e
+SHA1: 6196fd38c023170957c3633a906690b713214bd2
+MD5sum: 7021055b216e4aa44a702c9bcd1f62ae
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
  .
@@ -4924,21 +4924,22 @@ Description: PostgreSQL module for PHP
 
 Package: php7.2-phpdbg
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5065
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-71001~buster68), php7.2-json, php7.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5062
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.2-cli, php7.2-common (= 7.2.34-76001~buster50177532408), php7.2-json, php7.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
+Suggests: tzdata-legacy
 Provides: php-phpdbg, phpapi-20170718
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-phpdbg_7.2.34-71001~buster68_amd64.deb
-Size: 1490860
-SHA256: 33fcf451fd1abd81f65c1f7f237ef94d6fb358234aba55a04d4cece63f8b04fe
-SHA1: 3742c4f19b588889c428e3341d81abfcae71af8a
-MD5sum: d8120014097eca4909710980e3a8eed1
+Filename: pool/main/p/php7.2/php7.2-phpdbg_7.2.34-76001~buster50177532408_amd64.deb
+Size: 1490712
+SHA256: ea98b8420df45a3faafbc01106a4bd0b6c56277ce771ca846d60a8f0fe21b759
+SHA1: 751ce3245e091f2df79cf380af4af49f63702bb3
+MD5sum: 6b698108aaad4307af19e415ddb51484
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -4952,20 +4953,20 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php7.2-pspell
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libaspell15, libc6 (>= 2.4)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libaspell15, libc6 (>= 2.4)
 Provides: php-pspell
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-pspell_7.2.34-71001~buster68_amd64.deb
-Size: 8448
-SHA256: 68fc1dbbf4b14b6e6aecd6743a94167f2dced4347e53974a8ac119ef701c1785
-SHA1: 0277512dd4d0500f5b994abe2a10fc08992bcfaa
-MD5sum: bdd76087102ddac60b35094b1c4a9987
+Filename: pool/main/p/php7.2/php7.2-pspell_7.2.34-76001~buster50177532408_amd64.deb
+Size: 8440
+SHA256: 291c7b31a58223e7fc71de8cf604896098cdfe194138cbaec4a7a27a8b2cfcdd
+SHA1: cc7e0eec8bfaa7435c05c686d9dc9ff1a567795b
+MD5sum: 9a284e7bcbd8db1f44c99303116ff486
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
  .
@@ -4975,20 +4976,20 @@ Description: pspell module for PHP
 
 Package: php7.2-readline
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libedit2 (>= 3.1-20130611-0), libncurses6 (>= 6), libtinfo6 (>= 6)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libedit2 (>= 3.1-20130611-0), libncurses6 (>= 6), libtinfo6 (>= 6)
 Provides: php-readline
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-readline_7.2.34-71001~buster68_amd64.deb
-Size: 12084
-SHA256: a789f1a89cb3ded6343ed6be500a71269b96817edb87a7482eda00924a3ee31d
-SHA1: 72cf889a2122c48f99e10bdf525ecddf9992f36a
-MD5sum: 9a11cb95da06846951a0184464e93aa5
+Filename: pool/main/p/php7.2/php7.2-readline_7.2.34-76001~buster50177532408_amd64.deb
+Size: 12128
+SHA256: 803196a17e9f91a108c1cfce1faa78a9143efffefae117e81ead46e4234ff491
+SHA1: d2e5e132e309fe0fd44c7585dee570822f6566d8
+MD5sum: c8f32db63b694c7f717fb172f51487f2
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
  .
@@ -4998,20 +4999,20 @@ Description: readline module for PHP
 
 Package: php7.2-recode
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 43
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), librecode0 (>= 3.6)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), librecode0 (>= 3.6)
 Provides: php-recode
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-recode_7.2.34-71001~buster68_amd64.deb
-Size: 5488
-SHA256: b59934504a7bf9c0d8d8d7fe831b35917466209885cb91e31f9753a8342bba1b
-SHA1: f5efdc894affd92f08811657de8bfbdf9bafcd10
-MD5sum: 3fb1424948a6764d09ad0369f6789747
+Filename: pool/main/p/php7.2/php7.2-recode_7.2.34-76001~buster50177532408_amd64.deb
+Size: 5496
+SHA256: 487e02b5f989f89bd206b9d0b59dd63d053f3a95be81899d11a2cb2ceb37e7cc
+SHA1: da38903c3af580f3fbf8b65f93f95a25ea19c8ee
+MD5sum: 58f626e62672065bbb197ecd4cfbf57c
 Description: recode module for PHP
  This package provides the recode module(s) for PHP.
  .
@@ -5021,21 +5022,21 @@ Description: recode module for PHP
 
 Package: php7.2-snmp
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 87
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg), libssl1.1 (>= 1.1.0)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg), libssl1.1 (>= 1.1.0)
 Recommends: snmp
 Provides: php-snmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-snmp_7.2.34-71001~buster68_amd64.deb
-Size: 18752
-SHA256: 32e3b6792669f7f554e80992e3b7c0ac579ee44e71bb15317bf158fe0894b078
-SHA1: bdabc9a4df2b98b6b609c9435b1ea466d866aa58
-MD5sum: c4fe6b860d9d8c8d1d8671f967be20b5
+Filename: pool/main/p/php7.2/php7.2-snmp_7.2.34-76001~buster50177532408_amd64.deb
+Size: 18744
+SHA256: 0a77835a848297aaf43c5c7577bcc0bda42c84539cd79ad02df13a961472aef0
+SHA1: d75c1b20902b070d4f02624b9edf1acdc6c9d7ef
+MD5sum: 86c22374e89bce48704741ad29678683
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
  .
@@ -5045,20 +5046,20 @@ Description: SNMP module for PHP
 
 Package: php7.2-soap
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 343
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libxml2 (>= 2.7.4)
 Provides: php-soap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-soap_7.2.34-71001~buster68_amd64.deb
-Size: 116312
-SHA256: 8c9af0c00c7dfb3298daaaa6ca1ea93e467bbf6ed965cb75a43a511e361dec1f
-SHA1: f230cd05b4bdb70d8d02197c6aa30ff39ca9612b
-MD5sum: 08af780edfa8ebec1d4ff5081c386788
+Filename: pool/main/p/php7.2/php7.2-soap_7.2.34-76001~buster50177532408_amd64.deb
+Size: 116732
+SHA256: 522a49fd4f556f2401eebcd822baded48906a4e1c8397209043c9abf1d4b7c65
+SHA1: 4ca4b95e389df3dcd32062fa5dcaf1e3818c1b5b
+MD5sum: 64ba0e87dea5ff1505a2950f45d068b6
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
  .
@@ -5068,20 +5069,20 @@ Description: SOAP module for PHP
 
 Package: php7.2-sqlite3
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 120
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libsqlite3-0 (>= 3.7.15)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libsqlite3-0 (>= 3.7.15)
 Provides: php-pdo-sqlite, php-sqlite3, php7.2-pdo-sqlite
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-sqlite3_7.2.34-71001~buster68_amd64.deb
-Size: 26264
-SHA256: 5bad76f5044e5f265f1562fcd7e7eef38829fb24632729d6032bcc6246efc0da
-SHA1: 2efd1b4dc70f0f4682907dec3d5fe97d7af392f2
-MD5sum: 7b4de9f7cbcd891a71569fd8e8df97a3
+Filename: pool/main/p/php7.2/php7.2-sqlite3_7.2.34-76001~buster50177532408_amd64.deb
+Size: 26308
+SHA256: 871632828d2dabeb59b64493a4cde8d30c97dfc628287fefee3755bdf4830d80
+SHA1: 6221416ff0f408dc3f8d005dfb085690db95afe9
+MD5sum: 0b9b1c42a7f34a39ffb53f2f41fa6cbf
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
  .
@@ -5091,20 +5092,20 @@ Description: SQLite3 module for PHP
 
 Package: php7.2-sybase
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 59
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libsybdb5 (>= 0.63)
 Provides: php-pdo-dblib, php7.2-pdo-dblib
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-sybase_7.2.34-71001~buster68_amd64.deb
-Size: 11188
-SHA256: de8913c48d0faf268d8ff66ebcefba5b12978113a322329d311dfaf480f9f1d0
-SHA1: 6331ad061906089b9eb2bfd0529b6d4952b0c1d6
-MD5sum: 16ec30c5c41a252558b59addc5d6b520
+Filename: pool/main/p/php7.2/php7.2-sybase_7.2.34-76001~buster50177532408_amd64.deb
+Size: 11192
+SHA256: f23a862153aa9b29a2d7ceb1caaf7e8a1af337ed0012a1ad4865c805817671a6
+SHA1: 6935a537577a3994882b28af19b7645034c16aa4
+MD5sum: 70e997ee115557cc35473582a91e9fa6
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
  .
@@ -5114,20 +5115,20 @@ Description: Sybase module for PHP
 
 Package: php7.2-tidy
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 87
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
 Provides: php-tidy
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-tidy_7.2.34-71001~buster68_amd64.deb
-Size: 16956
-SHA256: 57c504a51243e03076d0cec5f1a2fe01718b1126b078f001b750e0118670cdc7
-SHA1: a15f4a915bd4243f28c253f46801cf26572daa8f
-MD5sum: c924b0faaa2549a36d610c2cc9c19daa
+Filename: pool/main/p/php7.2/php7.2-tidy_7.2.34-76001~buster50177532408_amd64.deb
+Size: 16968
+SHA256: 127a41cfe24a13a9d8401d98ff392a66c6771337592f20c994d1c89b61739f0f
+SHA1: 642a21e14e981d353e3934a19eef2edf12bc4e20
+MD5sum: 7a4955fd5d79059b7630ab0655168f9c
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
  .
@@ -5137,22 +5138,22 @@ Description: tidy module for PHP
 
 Package: php7.2-xml
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 493
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php7.2-xsl (<< 7.0.3-6~)
 Replaces: php7.2-xsl (<< 7.0.3-6~)
 Provides: php-dom, php-simplexml, php-wddx, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.2-dom, php7.2-simplexml, php7.2-wddx, php7.2-xmlreader, php7.2-xmlwriter, php7.2-xsl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-xml_7.2.34-71001~buster68_amd64.deb
-Size: 112308
-SHA256: 3d4cb54b7538b06c9868f69b1a4872b637567fe9379bf098150017b293876dd1
-SHA1: aba1b00d1b618a00899777bc61d464968bf6675f
-MD5sum: 8331262edd1f459fe6232d6def57d2ce
+Filename: pool/main/p/php7.2/php7.2-xml_7.2.34-76001~buster50177532408_amd64.deb
+Size: 112168
+SHA256: 4fc786ef9cf50debf926cd70f1346d5182d2505bb5741ed599f0d8348ebd8ede
+SHA1: e47a545223025075617c1e6f0f2e479645304618
+MD5sum: f09ad8468d30a08b6bacdd5737ae3166
 Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, WDDX, XML, and XSL module(s) for PHP.
  .
@@ -5162,20 +5163,20 @@ Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP
 
 Package: php7.2-xmlrpc
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.14), libxml2 (>= 2.6.27), libxmlrpc-epi0
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.14), libxml2 (>= 2.6.27), libxmlrpc-epi0
 Provides: php-xmlrpc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-xmlrpc_7.2.34-71001~buster68_amd64.deb
-Size: 12680
-SHA256: c4f0d283095288e97ef4744e910ada2bbb334e675dd19104d59bf0e5279db0a3
-SHA1: 8bd65b9203770af0e930a20c4c702921c6d6bbb4
-MD5sum: 97bce1c19b8c4758bea987487e7a9949
+Filename: pool/main/p/php7.2/php7.2-xmlrpc_7.2.34-76001~buster50177532408_amd64.deb
+Size: 12676
+SHA256: 51d3c307765e5ec30e40fdc09d44c2ea1f88043f415e25e6957f15cbcdc5976e
+SHA1: fbc2a5d061c3dadea95a55da6b62716c1bdee33e
+MD5sum: 688b3d9de79135c98e3f62f0c4399767
 Description: XMLRPC-EPI module for PHP
  This package provides the XMLRPC-EPI module(s) for PHP.
  .
@@ -5185,39 +5186,39 @@ Description: XMLRPC-EPI module for PHP
 
 Package: php7.2-xsl
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 95
+Installed-Size: 97
 Depends: php7.2-common, php7.2-xml
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-xsl_7.2.34-71001~buster68_all.deb
-Size: 65284
-SHA256: 8e6a079d556cf434ad0600f9bf18d677a01946c357c955fd0da33177336a2542
-SHA1: e041ae78ec935c7ac8e6d92aefc7db9b06c8516a
-MD5sum: 87fdac18c1c3ca7fa7be9dd8b3f829c2
+Filename: pool/main/p/php7.2/php7.2-xsl_7.2.34-76001~buster50177532408_all.deb
+Size: 66852
+SHA256: b33bc3ae9f1e3a9dccd93b71d1ca6f3b51d385b83790f3796a10f4f9daf670c7
+SHA1: 60b7a40ac2316910c6ea5ee3ea3f049ff99de440
+MD5sum: ea3def59edebbedccb8e8833411b52ff
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
  removed.
 
 Package: php7.2-zip
 Source: php7.2
-Version: 7.2.34-71001~buster68
+Version: 7.2.34-76001~buster50177532408
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
-Depends: php-common (>= 1:81~), ucf, php7.2-common (= 7.2.34-71001~buster68), libc6 (>= 2.27), libzip4 (>= 1.3.2), zlib1g (>= 1:1.1.4)
+Depends: php-common (>= 2:103~), ucf, php7.2-common (= 7.2.34-76001~buster50177532408), libc6 (>= 2.27), libzip4 (>= 1.3.2), zlib1g (>= 1:1.1.4)
 Provides: php-zip
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.2/php7.2-zip_7.2.34-71001~buster68_amd64.deb
-Size: 21456
-SHA256: f9f8a98d47bc490ec4c309b6771f9d8d41b67ca9b5345a37212878cd87929076
-SHA1: a6a7672a18eecf636d475de34dbdf917bfdb7c5d
-MD5sum: f170053baadfc7b03de2d89bdecb1a47
+Filename: pool/main/p/php7.2/php7.2-zip_7.2.34-76001~buster50177532408_amd64.deb
+Size: 21468
+SHA256: eddf86d3cd63e8cbfe11aabf08f49c643a468d3587aa3b6477cabf51a4297ff4
+SHA1: d401b745eb9a70c9b25490f1938be65dff9adb79
+MD5sum: 0d139fc79b1b224cf40fe81f9b44e6c9
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
  .
