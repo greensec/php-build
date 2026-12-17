@@ -219,7 +219,20 @@ else
     brname=$(git ls-remote --heads "$SEC_GIT" \
         | awk -v b="PHP-${PHP_BRANCH}-" 'tolower($2) ~ "refs/heads/" tolower(b) "security-backports" {sub("refs/heads/", "", $2); print $2; exit}')
     [ -n "${brname:-}" ] || { echo "ERROR: no security-backports branch for $PHP_BRANCH" >&2; exit 1; }
-    git clone --depth 50 --single-branch --branch "$brname" "$SEC_GIT" sec-src
+    # prefer a LAN mirror for the ~150MB clone - but only if its branch tip
+    # matches upstream, or a stale mirror would silently build an old commit
+    clone_url=$SEC_GIT
+    if [ -n "${SEC_GIT_MIRROR:-}" ]; then
+        utip=$(git ls-remote "$SEC_GIT" "refs/heads/$brname" | cut -f1)
+        mtip=$(git ls-remote "$SEC_GIT_MIRROR" "refs/heads/$brname" | cut -f1)
+        if [ -n "$mtip" ] && [ "$mtip" = "$utip" ]; then
+            echo ">>> cloning from LAN mirror $SEC_GIT_MIRROR (tip $mtip)"
+            clone_url=$SEC_GIT_MIRROR
+        else
+            echo ">>> mirror stale or missing (mirror=${mtip:-none} upstream=${utip:-none}) - cloning from $SEC_GIT"
+        fi
+    fi
+    git clone --depth 50 --single-branch --branch "$brname" "$clone_url" sec-src
 
     # packaging base: newest-first - SRC_DIST, then the Ubuntu PPA (keeps
     # EOL packaging forever), then the frozen $DIST suite
