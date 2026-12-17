@@ -71,7 +71,10 @@ while read -r br type; do
     case "$br" in ''|\#*) continue;; esac
     [ "$type" = phpnet ] || continue
 
-    latest=$(curl -fsSL --max-time 15 --retry 2 --retry-delay 2 "https://www.php.net/releases/index.php?json&version=${br}" \
+    # the php.net CDN serves this JSON endpoint from cache for ~a day; a
+    # throwaway query param forces a fresh response or fresh releases
+    # are invisible to the automation
+    latest=$(curl -fsSL --max-time 15 --retry 2 --retry-delay 2 "https://www.php.net/releases/index.php?json&version=${br}&_cb=$$" \
         | grep -o '"version":"[0-9.]*"' | head -1 | cut -d'"' -f4)
     src_ver=""
     if [ "$sury_index_ok" = 1 ]; then
