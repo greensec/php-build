@@ -65,10 +65,21 @@ Every built cell is then smoke-tested in a clean suite container:
 `scripts/test-debs.sh` installs all produced packages (resolving deps
 against the dist + Freexian ELTS like a real host) and checks the
 runtime - version/`~<dist>` marker, clean module startup, every
-`mods-available` extension loading, script execution, and each
-installed SAPI (`cli`, `cgi`, `fpm -t`, `phpdbg`). Only cells that pass
-re-upload their debs as `tested-*` artifacts, which is all the publish
-job sees - a failed build or test publishes nothing for that cell.
+`mods-available` extension loading, script execution, and real
+end-to-end requests through each installed SAPI (`cli` script run,
+`cgi-fcgi` request against a running `php-fpm` socket, CGI request with
+`REDIRECT_STATUS`, `curl` against Apache + `libapache2-mod-php`).
+
+On top of that the build ships `run-tests.php` plus a curated subset of
+upstream test dirs as `php<branch>-tests.tar.xz`, and the test job runs
+that `.phpt` suite against the installed packages - so what gets
+verified is exactly what hosts install. Environment-dependent failures
+(ftp:// streams, TTY tests, Debian config differences like
+`expose_php=Off`) are allowlisted per branch in
+`tests/expected-failures/php<branch>.txt`; anything beyond the list
+fails the cell. Only cells that pass re-upload their debs as
+`tested-*` artifacts, which is all the publish job sees - a failed
+build or test publishes nothing for that cell.
 Local equivalent:
 
 ```sh

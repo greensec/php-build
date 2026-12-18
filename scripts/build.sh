@@ -450,6 +450,19 @@ export DEB_CFLAGS_STRIP="-g -g3 -ggdb" DEB_CXXFLAGS_STRIP="-g -g3 -ggdb"
 DEB_BUILD_OPTIONS="noautodbgsym nocheck nodocs" \
     dpkg-buildpackage -j"$(nproc)" -d -us -uc -b
 
+# ship the upstream .phpt subset with the artifacts - the CI test job runs
+# it against the installed debs (see scripts/test-debs.sh). Whole test dirs
+# keep their *.inc helpers intact; missing dirs differ per branch, hence
+# the existence filter.
+tdirs=""
+for d in Zend/tests tests ext/openssl/tests ext/json/tests \
+        ext/pcre/tests ext/spl/tests ext/filter/tests ext/hash/tests \
+        ext/standard/tests ext/dl_test/tests sapi/cli/tests; do
+    [ -d "$d" ] && tdirs="$tdirs $d"
+done
+mkdir -p "$OUTDIR"
+tar -cJf "$OUTDIR/php${PHP_BRANCH}-tests.tar.xz" run-tests.php $tdirs
+
 # --- php-defaults metapackage -------------------------------------------------
 # the packaging Depends on php-common (>= 2:95~) which no target dist ships
 # (buster has 2:69, bullseye 2:76) - rebuild sury's php-defaults per DIST so

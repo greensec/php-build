@@ -1,0 +1,31 @@
+# php8.2 - tolerated .phpt failures (relative test paths, one per line)
+# verified against bullseye builds; entries are environment/config
+# differences vs upstream defaults, not package bugs.
+
+# expose_php=Off (Debian default) -> no X-Powered-By in headers_list()
+ext/standard/tests/network/setcookie_error.phpt
+ext/standard/tests/network/setrawcookie_error.phpt
+ext/standard/tests/network/setcookie_array_option_error.phpt
+
+# Debian-branded phpinfo() output + conf.d ini listing
+ext/standard/tests/general_functions/phpinfo.phpt
+
+# no TTY in the test container
+tests/output/stream_isatty_out.phpt
+tests/output/stream_isatty_err.phpt
+tests/output/stream_isatty_in-out.phpt
+tests/output/stream_isatty_in-err.phpt
+tests/output/stream_isatty_out-err.phpt
+
+# Debian memory_limit=128M > the 8M the test relies on to OOM
+tests/basic/oom_rfc1867_mb_encoding.phpt
+
+# ftp:// stream tests need a live external FTP server
+ext/standard/tests/streams/bug72771.phpt
+ext/standard/tests/streams/bug73457.phpt
+ext/standard/tests/streams/bug77680.phpt
+ext/standard/tests/streams/bug77765.phpt
+ext/standard/tests/streams/opendir-001.phpt
+ext/standard/tests/streams/opendir-002.phpt
+ext/standard/tests/streams/opendir-003.phpt
+ext/standard/tests/streams/opendir-004.phpt

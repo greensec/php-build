@@ -209,7 +209,9 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: "php${{ matrix.php_branch }}-${{ matrix.dist }}"
-          path: ./out/*.deb
+          path: |
+            ./out/*.deb
+            ./out/*-tests.tar.xz
 
   # Smoke-test every built cell in a clean suite container before the debs
   # get anywhere near the apt repo: install all produced packages, then
