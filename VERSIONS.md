@@ -17,7 +17,7 @@ base-system security fixes and our builds link against its libraries.
 | 8.4 | 8.4.29-1001~bullseye50113530842 | 2026-12-17 | same synchronized security batch |
 | 8.3 | 8.3.38-1001~bullseye50113530842 | 2026-12-17 | same synchronized security batch |
 | 8.2 | 8.2.37-1001~bullseye50186694120 | 2026-12-17 | same synchronized security batch |
-| 8.1 | 8.1.34-14001~bullseye37 | 2026-11-20 | sury bookworm source already carries Remi's 8.1.34 security backports |
+| 8.1 | 8.1.34-20001~bullseye50192937477 | 2026-12-18 | sury -20 packaging carries the Dec-16 batch incl. Remi's 8.1 backports + GHSA-2cjx |
 
 ### buster
 
@@ -28,7 +28,7 @@ base-system security fixes and our builds link against its libraries.
 | 8.4 | 8.4.29-1001~buster50113530842 | 2026-12-17 | same synchronized security batch |
 | 8.3 | 8.3.38-1001~buster50113530842 | 2026-12-17 | same synchronized security batch |
 | 8.2 | 8.2.37-1001~buster50186694120 | 2026-12-17 | same synchronized security batch |
-| 8.1 | 8.1.34-14001~buster39 | 2026-11-20 | sury bookworm source already carries Remi's 8.1.34 security backports |
+| 8.1 | 8.1.34-20001~buster50192937477 | 2026-12-18 | sury -20 packaging carries the Dec-16 batch incl. Remi's 8.1 backports + GHSA-2cjx |
 
 Both suites also publish `php-common` + the `php-*` metapackages from a
 per-dist rebuild of sury's `php-defaults` (needed for `php-common >= 2:95~`
@@ -55,7 +55,7 @@ bullseye:
 | 7.3 | 7.3.33-47001~bullseye50189796033 | 2026-12-18 | 7.3.33 + Remi backports incl. Dec-16 batch; carried pr43 patch dropped (merged upstream) |
 | 7.2 | 7.2.34-76001~bullseye50177532408 | 2026-12-17 | 7.2.34 + Remi backports incl. Dec-16 batch |
 | 7.1 | 7.1.33-91001~bullseye50183648717 | 2026-12-17 | 7.1.33 + Remi backports incl. Dec-16 batch |
-| 7.0 | 7.0.33-102001~bullseye50180653516 | 2026-12-17 | 7.0.33 + Remi backports incl. Dec-16 batch |
+| 7.0 | 7.0.33-102001~bullseye50196033599 | 2026-12-18 | 7.0.33 + Remi backports incl. Dec-16 batch; GH-25628 via sury quilt 0376 |
 | 5.6 | 5.6.40-110001~bullseye63 | 2026-11-20 | 5.6.40 + Remi backports; pre.d fuzz-patches for OpenSSL 1.1 compat + php2shell backport; rebuilt against distro libpcre3 8.39 |
 
 buster:
@@ -67,7 +67,7 @@ buster:
 | 7.3 | 7.3.33-47001~buster50189796033 | 2026-12-18 | 7.3.33 + Remi backports incl. Dec-16 batch |
 | 7.2 | 7.2.34-76001~buster50177532408 | 2026-12-17 | 7.2.34 + Remi backports incl. Dec-16 batch |
 | 7.1 | 7.1.33-91001~buster50183648717 | 2026-12-17 | 7.1.33 + Remi backports incl. Dec-16 batch |
-| 7.0 | 7.0.33-102001~buster50180653516 | 2026-12-17 | 7.0.33 + Remi backports incl. Dec-16 batch |
+| 7.0 | 7.0.33-102001~buster50196033599 | 2026-12-18 | 7.0.33 + Remi backports incl. Dec-16 batch; GH-25628 via sury quilt 0376 |
 | 5.6 | 5.6.40-110001~buster71 | 2026-11-20 | 5.6.40 + Remi backports; pre.d fuzz-patches for OpenSSL 1.1 compat + php2shell backport; installs on stock buster |
 
 ## Version scheme
