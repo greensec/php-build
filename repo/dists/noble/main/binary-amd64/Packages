@@ -112,6 +112,36 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
 
+Package: libapache2-mod-php8.4
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5829
+Depends: media-types | mime-support, php8.4-cli, php8.4-common (= 8.4.29-1001~noble50206833626), php8.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Recommends: apache2
+Suggests: php-pear
+Provides: libapache2-mod-php, php-json, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: httpd
+Filename: pool/main/p/php8.4/libapache2-mod-php8.4_8.4.29-1001~noble50206833626_amd64.deb
+Size: 1952906
+SHA256: 2ecc87571df0ad361c624dff9502fce8c1e9030860610f84674a022a8029e910
+SHA1: 09fecf9448ba9cadc3a7ccbc10f606683a363581
+MD5sum: 6e3e2f0f3108ab361fa85d0f1e56040a
+Description: server-side, HTML-embedded scripting language (Apache 2 module)
+ This package provides the PHP module for the Apache 2 webserver (as
+ found in the apache2-mpm-prefork package).  Please note that this package
+ ONLY works with Apache's prefork MPM, as it is not compiled thread-safe.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
 Package: libphp-embed
 Source: php-defaults (108+debsuryorg12.1+1~noble1)
 Version: 2:8.6+108+debsuryorg12.1+1~noble1
@@ -220,6 +250,38 @@ SHA1: 3f5eea84a74a895545cbfd4baedbc974b581adb6
 MD5sum: 036352d7ece897ea82df1b355e097871
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp8.3.so which can
+ be used by application developers to embed PHP scripting functionality.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcntl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ WARNING: The embed SAPI is experimental and there's no guarantee that
+ the API/ABI will be kept compatible even between minor releases.  You
+ have been warned.
+
+Package: libphp8.4-embed
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5834
+Depends: media-types | mime-support, php8.4-cli, php8.4-common (= 8.4.29-1001~noble50206833626), php8.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Suggests: php-pear
+Provides: libphp-embed, php-json, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/libphp8.4-embed_8.4.29-1001~noble50206833626_amd64.deb
+Size: 1964458
+SHA256: b1e43d29d31c298a40f0c17dd08d83f7b7897e6f2c6ab9089ecd017ad461cc4e
+SHA1: bae32d9b0ce753de02f9ee6b6c63274ab149844f
+MD5sum: 7fd2810881c436eff010e5b8dd828912
+Description: HTML-embedded scripting language (Embedded SAPI library)
+ This package provides the library /usr/lib/libphp8.4.so which can
  be used by application developers to embed PHP scripting functionality.
  .
  The following extensions are built in: Core date filter hash json libxml
@@ -3441,6 +3503,775 @@ Size: 29680
 SHA256: a191ce0a02460f68f6dde3d5deefacc6972cfaa1cedd6cdd3e287007335e0d58
 SHA1: 13b6d04727432a5d71a3949694ab3ce80d1a48f4
 MD5sum: 799e4570843bd6b3cda7825f9b5924d6
+Description: Zip module for PHP
+ This package provides the Zip module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: all
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 188
+Depends: libapache2-mod-php8.4 | php8.4-fpm | php8.4-cgi, php8.4-common
+Provides: php
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4_8.4.29-1001~noble50206833626_all.deb
+Size: 89880
+SHA256: 5dd30d2b2bcab31da8ff2757a8c642ea4faf7c011655ed458ba2ae9b9d29dfd6
+SHA1: e28c9dddf7a7dd491fb8fe58e5bebabefd7e7476
+MD5sum: d709c00ea06476228a00db91f47943ab
+Description: server-side, HTML-embedded scripting language (metapackage)
+ This package is a metapackage that, when installed, guarantees that you
+ have at least one of the four server-side versions of the PHP interpreter
+ installed. Removing this package won't remove PHP from your system, however
+ it may remove other packages that depend on this one.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-bcmath
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 99
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14)
+Provides: php-bcmath
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-bcmath_8.4.29-1001~noble50206833626_amd64.deb
+Size: 28212
+SHA256: 3628b3228f78e7f0dc370ab4663ccde4d496ce04faa6e050faeb61e04c28d8e2
+SHA1: d666060395920eb534f66224b29c91604bad2fbb
+MD5sum: 6ad7682ad64e5f4ebc184a33f1eeae24
+Description: Bcmath module for PHP
+ This package provides the Bcmath module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-bz2
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libbz2-1.0, libc6 (>= 2.14)
+Provides: php-bz2
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-bz2_8.4.29-1001~noble50206833626_amd64.deb
+Size: 11716
+SHA256: 705037f91fb21b0a3dc0ef36f26525a0544d38a28b6aa8eeeaa27b024819b90e
+SHA1: 1bbe1c317df718ee6f893bbdacb91b9b1936e510
+MD5sum: 235a2f989edf0b50eb822762801ce8f4
+Description: bzip2 module for PHP
+ This package provides the bzip2 module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-cgi
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 11710
+Depends: media-types | mime-support, php8.4-cli, php8.4-common (= 8.4.29-1001~noble50206833626), php8.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Suggests: php-pear
+Provides: php-cgi, php-json, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-cgi_8.4.29-1001~noble50206833626_amd64.deb
+Size: 1977000
+SHA256: 0e5d9e2d304345fccced8656bb4c7049a296333b9a3190ee1f688c0203275090
+SHA1: 553e3546165a09db5b769a41ff1af51279d7be83
+MD5sum: 0709b9f1dadeac5ba922347e5d02d126
+Description: server-side, HTML-embedded scripting language (CGI binary)
+ This package provides the /usr/lib/cgi-bin/php CGI interpreter built
+ for use in Apache 2 with mod_actions, or any other CGI httpd that
+ supports a similar mechanism.  Note that MOST users probably
+ want the php8.4-fpm package.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcntl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-cli
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6016
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php8.4-common (= 8.4.29-1001~noble50206833626), php8.4-opcache, php8.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Suggests: php-pear
+Provides: php-cli, php-json, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-cli_8.4.29-1001~noble50206833626_amd64.deb
+Size: 2020276
+SHA256: 590d07b401a94e68134d3236196fbb6d75d242ab0aecf2161bceef7183e4e7b6
+SHA1: 5b0b1c7b4a699e0c26e1158176c20b40e0330034
+MD5sum: 5cdcbb166968bcacc224007bad6d12bd
+Description: command-line interpreter for the PHP scripting language
+ This package provides the /usr/bin/php8.4 command interpreter, useful for
+ testing PHP scripts from a shell or performing general shell scripting tasks.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcntl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-common
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 10107
+Depends: php-common (>= 2:103~), ucf, libc6 (>= 2.38), libffi8 (>= 3.4), libssl3t64 (>= 3.0.0)
+Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
+Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php8.4-calendar, php8.4-ctype, php8.4-exif, php8.4-ffi, php8.4-fileinfo, php8.4-ftp, php8.4-gettext, php8.4-iconv, php8.4-pdo, php8.4-phar, php8.4-posix, php8.4-shmop, php8.4-sockets, php8.4-sysvmsg, php8.4-sysvsem, php8.4-sysvshm, php8.4-tokenizer
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-common_8.4.29-1001~noble50206833626_amd64.deb
+Size: 860020
+SHA256: 50cd0e5201b2c45c6388015ca6af7edae1a499c82d98885cf0939b4f93c4867b
+SHA1: 24fee314c4b827e3f7eb5f9d435c4e02f1e37e0d
+MD5sum: 4bb7a3d96a0c73a5942e14e927691af1
+Description: documentation, examples and common module for PHP
+ This package provides the documentation, examples and common module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-curl
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 163
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libcurl4t64 (>= 7.63.0)
+Breaks: php7.0-curl (<< 7.0.33-1~)
+Provides: php-curl
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-curl_8.4.29-1001~noble50206833626_amd64.deb
+Size: 43184
+SHA256: cd6e1e2da53712349242737c8a8cc8fa40bcfbe2840c19e54cecdf15c1486f88
+SHA1: 8cfd2bcde00700858e808b22c275c26ff991074d
+MD5sum: 6aa037e13952f359650eb39740ba3bd4
+Description: CURL module for PHP
+ This package provides the CURL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-dba
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 99
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libdb5.3t64, liblmdb0 (>= 0.9.7), libqdbm14t64 (>= 1.8.74)
+Provides: php-dba
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-dba_8.4.29-1001~noble50206833626_amd64.deb
+Size: 28378
+SHA256: d81a6ab101b91ee1cfe145a67d71c75a03938f5da2c2d251677e83fffd65ccc0
+SHA1: e29bd4b7d6b406c6fd5c189d8e784e910ccbe33a
+MD5sum: 03fbd307035fa2049dfe192c4be53cbc
+Description: DBA module for PHP
+ This package provides the DBA module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-dev
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6007
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php8.4-cli (>= 8.4.29-1001~noble50206833626), php8.4-common (= 8.4.29-1001~noble50206833626), shtool, libtool (>= 2.4.6-0.1~), pkgconf
+Recommends: pkg-php-tools
+Suggests: dh-php
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-dev_8.4.29-1001~noble50206833626_amd64.deb
+Size: 598622
+SHA256: 05c3b9044b3651d73bf7819b3f2c09fd3a203ad54812ae11350135a0af11974d
+SHA1: af4fee9318a853d301abbb3ff86e01754132ffbc
+MD5sum: efbc539ec91474aaa48eb4960d7ab776
+Description: Files for PHP8.4 module development
+ This package provides the files from the PHP8.4 source needed for compiling
+ additional modules.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-enchant
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
+Provides: php-enchant
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-enchant_8.4.29-1001~noble50206833626_amd64.deb
+Size: 10542
+SHA256: d7d769ee8a9c95ccd89583cc16ea6066e8e480a670e25ea1cb2972768818b37e
+SHA1: dad2fff0029091f2aaacf350b118b40e80125797
+MD5sum: 683a363e7dfaa2d093c3dca5deb4a1a4
+Description: Enchant module for PHP
+ This package provides the Enchant module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-fpm
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6039
+Depends: media-types | mime-support, php8.4-cli, php8.4-common (= 8.4.29-1001~noble50206833626), php8.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libsystemd0, libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Suggests: php-pear
+Provides: php-fpm, php-json, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-fpm_8.4.29-1001~noble50206833626_amd64.deb
+Size: 2027950
+SHA256: d0f6fbb0582bb0c5ea50c4775a63a6447c7857857545a5944d0ba0b2e9e4139b
+SHA1: 083369a348d5991081051b11fe7c1306b99c0b31
+MD5sum: 0a157eb77061ab7ad58fff79f1d68b0e
+Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
+ This package provides the Fast Process Manager interpreter that runs
+ as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
+ probably want the libapache2-mod-php8.4 package.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-gd
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 171
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Provides: php-gd
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-gd_8.4.29-1001~noble50206833626_amd64.deb
+Size: 38330
+SHA256: 0d86c1ef2f32a71ebd4f92fbcc3c175554f1a7e1f27027e16836f8fce390458e
+SHA1: de57ae6d3bdf73443e28c711950caac7cfb0b36a
+MD5sum: 2e9c8d7464566a7e631536184dc5baa8
+Description: GD module for PHP
+ This package provides the GD module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-gmp
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 103
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.4), libgmp10 (>= 2:6.3.0+dfsg)
+Provides: php-gmp
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-gmp_8.4.29-1001~noble50206833626_amd64.deb
+Size: 23638
+SHA256: 741eb448af0bca73fad35581a476ffc22b158113e4c0d4a53baceeedd6fc8ae8
+SHA1: 971335c82706e7dd4082a7f13ef40ee6b83d54c6
+MD5sum: 7902dc1e1d0dcac2b6f6c2d970a9b9ed
+Description: GMP module for PHP
+ This package provides the GMP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-interbase
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 75
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libfbclient2 (>= 3.0.0~svn20110219r52404.ds3)
+Provides: php-pdo-firebird, php8.4-pdo-firebird
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-interbase_8.4.29-1001~noble50206833626_amd64.deb
+Size: 19108
+SHA256: 13c966b49b5e6707113c8aedf1f532f94a3a0e2180aaee3941d632982f805cc5
+SHA1: 0641de9f1a37e12f14aa3e5224330de36b7b5fd2
+MD5sum: 89e54dcc5c4534ad9d6c9ec44c244e20
+Description: Interbase module for PHP
+ This package provides the Interbase module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-intl
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 671
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu74 (>= 74.1-1~), libstdc++6 (>= 4.3)
+Provides: php-intl
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-intl_8.4.29-1001~noble50206833626_amd64.deb
+Size: 173018
+SHA256: 9d1d28a34d5c087c3c91876ae621fab26dd5ca1aa8699028f38d95eccc1beff3
+SHA1: 7babc211e5d1d7b15ea8b3c29f20d9aed598485d
+MD5sum: 720fc0ba21abf9351d40c4c2f6ad5bb1
+Description: Internationalisation module for PHP
+ This package provides the Internationalisation module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-ldap
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 135
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libldap2 (>= 2.6.2)
+Provides: php-ldap
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-ldap_8.4.29-1001~noble50206833626_amd64.deb
+Size: 34654
+SHA256: 8bd80765fbdb7a4fe1801a1404097c86c6af8503ef7b97e61fd2e0330d361562
+SHA1: 0ec207ddff457764860cd70961e7d3593ab15cc2
+MD5sum: 667caafaad2284bfa34a2c51dfd7c360
+Description: LDAP module for PHP
+ This package provides the LDAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-litespeed
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5859
+Depends: media-types | mime-support, php8.4-cli, php8.4-common (= 8.4.29-1001~noble50206833626), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Suggests: php-pear
+Provides: php-json, php-litespeed, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-litespeed_8.4.29-1001~noble50206833626_amd64.deb
+Size: 1970800
+SHA256: 7b8f7263fb6f8ca2e7368f2fb0e190cd7604f9e85a23529833ca0470f3484c38
+SHA1: 8c7a32bcff019fd0102e07bf620782f76df5447d
+MD5sum: d207bfdab0c376c5eca49309cebd6f98
+Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
+ This package provides the LiteSpeed SAPI module that provides a dedicated
+ interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-mbstring
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1233
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libonig5 (>= 6.8.1)
+Provides: php-mbstring
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-mbstring_8.4.29-1001~noble50206833626_amd64.deb
+Size: 519864
+SHA256: 93faff24a1b28b884edeb16f1bec83e5acb86942033e97bd6740006d9814d181
+SHA1: 2e3ec5a3d557f23d7b3e0a9b7fd19694f6e92e99
+MD5sum: 4d4008c2bd20fa6ffd60dc142cb4abb2
+Description: MBSTRING module for PHP
+ This package provides the MBSTRING module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-mysql
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 451
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.1.4)
+Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php8.4-mysqli, php8.4-mysqlnd, php8.4-pdo-mysql
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-mysql_8.4.29-1001~noble50206833626_amd64.deb
+Size: 128924
+SHA256: 534159ac82aa3811eaf1689415ecdb19d1671e8fd709377bde8ff1d52bdbcc83
+SHA1: 06f1d0ac9b4df2b74f955a23b8ab6c2150db54f4
+MD5sum: 3bb0af5893d1722945a462dd321eca11
+Description: MySQL module for PHP
+ This package provides the MySQL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-odbc
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 155
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libodbc2 (>= 2.3.1)
+Provides: php-odbc, php-pdo-odbc, php8.4-pdo-odbc
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-odbc_8.4.29-1001~noble50206833626_amd64.deb
+Size: 40740
+SHA256: 42e98aa29b06c7cd872f12c341663f357e7a63ecbfbecdcbdbca584afb357e06
+SHA1: d729f4384989b80c0b3bd0b2f6cb6237f8dd29e1
+MD5sum: 99c4883e977a958786345cc4c5263a9b
+Description: ODBC module for PHP
+ This package provides the ODBC module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-opcache
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1241
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libgcc-s1 (>= 3.3)
+Provides: php-opcache
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-opcache_8.4.29-1001~noble50206833626_amd64.deb
+Size: 504122
+SHA256: e2a2eb72e66ee131ef32a3ab2b4d10733a13f0ee02e70c358db81c036ea57362
+SHA1: e23f8031915afa4f7d75546f3dffc55ad7a307a4
+MD5sum: 2f3701d0c4b3a95a7da73254529d5f17
+Description: Zend OpCache module for PHP
+ This package provides the Zend OpCache module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-pgsql
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 279
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libpq5 (>= 14~beta2)
+Provides: php-pdo-pgsql, php-pgsql, php8.4-pdo-pgsql
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-pgsql_8.4.29-1001~noble50206833626_amd64.deb
+Size: 77020
+SHA256: cbdc1aca10f753a9321991348c681cf78652c5b36cee438a391c45c3e6191130
+SHA1: eb2b65135ff897892d11237a238e4a0d0e7321db
+MD5sum: 7762b5561a6bfc679b33ee0a2f22263e
+Description: PostgreSQL module for PHP
+ This package provides the PostgreSQL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-phpdbg
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6045
+Depends: media-types | mime-support, php8.4-cli, php8.4-common (= 8.4.29-1001~noble50206833626), php8.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3t64 (>= 3.0.0), libxml2 (>= 2.9.4), zlib1g (>= 1:1.1.4)
+Recommends: php-readline
+Provides: php-json, php-phpdbg, php8.4-json, phpapi-20240924
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-phpdbg_8.4.29-1001~noble50206833626_amd64.deb
+Size: 2051276
+SHA256: b0f9b509d237d5433a3069cd9a44ffd5817716686f70501ac0b443d4f208bb06
+SHA1: 82a3250c78f9b7515993ae8a2f9f65a2ac28e470
+MD5sum: c48ae5cd93099ec93c738ef2af9eb32f
+Description: server-side, HTML-embedded scripting language (PHPDBG binary)
+ This package provides the /usr/bin/phpdbg command interpreter, useful for
+ stepthrough debugging of PHP code.
+ .
+ The following extensions are built in: Core date filter hash json libxml
+ openssl pcntl pcre random Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-readline
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 67
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.34), libedit2 (>= 3.1-20230828-1)
+Provides: php-readline
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-readline_8.4.29-1001~noble50206833626_amd64.deb
+Size: 13770
+SHA256: fddfc1708f5d59d1b6d211097ff3476945590611c31219a7d1fa1446ad006ba3
+SHA1: 816c0863c50046fb1de2fbf70c88496b0ca1cb56
+MD5sum: 146968934e67450078e5eb9f47bcec20
+Description: readline module for PHP
+ This package provides the readline module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-snmp
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 95
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libsnmp40t64 (>= 5.9.4+dfsg)
+Recommends: snmp
+Provides: php-snmp
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-snmp_8.4.29-1001~noble50206833626_amd64.deb
+Size: 23634
+SHA256: 502f854c0d196b754549444ee7822d11379b7bd7958d8a01e417d50d99c41614
+SHA1: 64873462951db1d91fe52dd07b9b5f257186881c
+MD5sum: 0100e422c532ca6a7dc640b54b426720
+Description: SNMP module for PHP
+ This package provides the SNMP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-soap
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 387
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.38), libxml2 (>= 2.9.4)
+Provides: php-soap
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-soap_8.4.29-1001~noble50206833626_amd64.deb
+Size: 141138
+SHA256: 3684d54e7c5f8ea9b10c0b58e0af603ba78a387d9d6525a237aef283fcd9ac54
+SHA1: 3cd9bdaffa74fa3eeb356d76a60daec2e70688bf
+MD5sum: a9b09b24e141c6abe6a9d627c8882a59
+Description: SOAP module for PHP
+ This package provides the SOAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-sqlite3
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 163
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Provides: php-pdo-sqlite, php-sqlite3, php8.4-pdo-sqlite
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-sqlite3_8.4.29-1001~noble50206833626_amd64.deb
+Size: 38854
+SHA256: 62372b0f5464aada5c4a18ad34a5cc21020cfc2b07137f99c1280072bffba686
+SHA1: 8508f89f7741ea12c0db791ef3e87509c1a5c83a
+MD5sum: da018e57272a970c94f40be149a9c95f
+Description: SQLite3 module for PHP
+ This package provides the SQLite3 module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-sybase
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Provides: php-pdo-dblib, php8.4-pdo-dblib
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-sybase_8.4.29-1001~noble50206833626_amd64.deb
+Size: 13680
+SHA256: 2313d4e2aa7430fc6c56b473015c0e4a49712bcd97ce6e30a2791d6851309c12
+SHA1: 3342737716dff9c524edddb2aa865330cf43f9a2
+MD5sum: 46d74bbbee068958bdb104a7f1c4719e
+Description: Sybase module for PHP
+ This package provides the Sybase module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-tidy
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 99
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Provides: php-tidy
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-tidy_8.4.29-1001~noble50206833626_amd64.deb
+Size: 21544
+SHA256: 5642426a6afe6275c95542c3e438cc5b7cc55733607c53a9aa4ec1176262dd1c
+SHA1: 5f8954a7792e858b42df16a92d5031779fd6f89d
+MD5sum: de0a593fe11ab05ba5b0b10a6220334d
+Description: tidy module for PHP
+ This package provides the tidy module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-xml
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 2560
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.33), libxml2 (>= 2.9.4), libxslt1.1 (>= 1.1.27)
+Breaks: php8.4-xsl (<< 7.0.3-6~)
+Replaces: php8.4-xsl (<< 7.0.3-6~)
+Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php8.4-dom, php8.4-simplexml, php8.4-xmlreader, php8.4-xmlwriter, php8.4-xsl
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-xml_8.4.29-1001~noble50206833626_amd64.deb
+Size: 681504
+SHA256: 04a5fc9a1732894292ff882c11d6a527dc8ec3388357ff88e9cd4e8505f48032
+SHA1: 5bc006a7e27f0f37d0ceebba8c5b7d63736cd932
+MD5sum: 361de50e000d916b9a6bc8343353e8d2
+Description: DOM, SimpleXML, XML, and XSL module for PHP
+ This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php8.4-xsl
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: all
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 185
+Depends: php8.4-common, php8.4-xml
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-xsl_8.4.29-1001~noble50206833626_all.deb
+Size: 89412
+SHA256: a3195df3a9db57800b810a4d700c7b1a5900f9c77fb3928c91c77673701d9cc6
+SHA1: de5b784159d62c23c6cc748027bc8bae64ef8d16
+MD5sum: a8242779894378d772776cbe399d5c5b
+Description: XSL module for PHP (dummy)
+ This package is a transitional dummy package and can be safely
+ removed.
+
+Package: php8.4-zip
+Source: php8.4
+Version: 8.4.29-1001~noble50206833626
+Architecture: amd64
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 135
+Depends: php-common (>= 2:103~), ucf, php8.4-common (= 8.4.29-1001~noble50206833626), libc6 (>= 2.33), libzip4t64 (>= 1.7.0)
+Provides: php-zip
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4/php8.4-zip_8.4.29-1001~noble50206833626_amd64.deb
+Size: 31596
+SHA256: 9a13409b4aae79b763e3b5873f282fa9550ebc9d5527df16c51d743ad0ad5097
+SHA1: 20c986333c34cb442edcfa5c2f33b66eb460f279
+MD5sum: fa26d72ea7d65474878b6f6135400bd5
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
  .
