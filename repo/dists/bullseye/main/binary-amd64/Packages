@@ -54,22 +54,22 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libapache2-mod-php7.0
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4367
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50180653516), php7.0-json, php7.0-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libc6 (>= 2.29), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50196033599), php7.0-json, php7.0-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libc6 (>= 2.29), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
 Suggests: php-pear, tzdata-legacy
 Provides: libapache2-mod-php, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: httpd
-Filename: pool/main/p/php7.0/libapache2-mod-php7.0_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1268420
-SHA256: 31bf283809256a51ed5695658771f7155f5d31d890f264aed525133166c95577
-SHA1: 0249eaaa68cfedd6a2488638a9d90d46f696c38f
-MD5sum: 8b2441c7cdea7997776524f436a2c4c2
+Filename: pool/main/p/php7.0/libapache2-mod-php7.0_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1272000
+SHA256: 28ec30a3edf0efb499ef13c8ed7371c7af557287d3cb1e580790be87a2e6a5fc
+SHA1: b355472455540c26b3c58e158a3aae90cf6d6fbf
+MD5sum: e2d8a9229d8918588dbad3bf7ec12c52
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
  found in the apache2-mpm-prefork package).  Please note that this package
@@ -473,21 +473,21 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: libphp7.0-embed
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4348
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50180653516), php7.0-json, php7.0-opcache, tzdata, ucf, libc6 (>= 2.29), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50196033599), php7.0-json, php7.0-opcache, tzdata, ucf, libc6 (>= 2.29), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
 Provides: libphp-embed, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/libphp7.0-embed_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1261016
-SHA256: 5054c5eec2945c6be29da96185b630c87347fb8737604fe2f1bd32c2ba299aec
-SHA1: 831a29b41bbba76d8d20de2b43431a9a07fef58d
-MD5sum: 6346d6166b373d673eb4d98cd7bb61f4
+Filename: pool/main/p/php7.0/libphp7.0-embed_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1260512
+SHA256: f63d6110c084a9ad7da70941084ffafcd7e844bf13fa74827f006237e82c00e7
+SHA1: 98a69761d95dce117a0d7dcc56e58ab94aa4ffd5
+MD5sum: 190888b5b47170130b034228c5d40aa5
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp7.0.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -2532,7 +2532,7 @@ Description: Zip module for PHP
  for web development and can be embedded into HTML.
 
 Package: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
@@ -2541,11 +2541,11 @@ Provides: php
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0_7.0.33-102001~bullseye50180653516_all.deb
-Size: 71212
-SHA256: 65361dfa00cc9b82639452943f7f8fcdb78275328cdf7b3f56e11099926ff9e2
-SHA1: e351a757175f5f934196c6751e79819b392d0cfe
-MD5sum: 8a29e63161b84ccf7c4627cc9e5dfe63
+Filename: pool/main/p/php7.0/php7.0_7.0.33-102001~bullseye50196033599_all.deb
+Size: 71224
+SHA256: 4a29c9e995ea9ecd77af36dddae38407e5ce4e20bb9d8843bf4e70ecdd247d46
+SHA1: 105f416597e2129db0d986e9181dcf4c0752f6ed
+MD5sum: 6386bc3fd6f0bf82239863c6328ea931
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you
  have at least one of the four server-side versions of the PHP interpreter
@@ -2558,20 +2558,20 @@ Description: server-side, HTML-embedded scripting language (metapackage)
 
 Package: php7.0-bcmath
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14)
 Provides: php-bcmath
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-bcmath_7.0.33-102001~bullseye50180653516_amd64.deb
+Filename: pool/main/p/php7.0/php7.0-bcmath_7.0.33-102001~bullseye50196033599_amd64.deb
 Size: 15832
-SHA256: 8d7324b2b59cbd2dc1b5a91ea9e0f52f52940d43d8cc9a7300c1909dc23a851e
-SHA1: 389f992c2c5f6d3234e5ec06faf79b284d087955
-MD5sum: 2b58474d567d9af2a5b0fcc3611daa5e
+SHA256: dbf6f079c15880853905e7846661786c16ac428ad9e53aa0fa5ae3b9170ec0d4
+SHA1: 54d0e71e2d8a01216d6be0c94fabbca63ac9eae1
+MD5sum: 646bb3a1672db5b432c6444cc7fd738a
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
  .
@@ -2581,20 +2581,20 @@ Description: Bcmath module for PHP
 
 Package: php7.0-bz2
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libbz2-1.0, libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libbz2-1.0, libc6 (>= 2.14)
 Provides: php-bz2
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-bz2_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 10504
-SHA256: 454bb94a55ef95b79934f8665839b9cfad3b60de42090d83661f7f1e9296cc81
-SHA1: 4806edd893559416c05fb15365c06540d7e5a624
-MD5sum: 31f0b94bab143d73c0a0c5d062dae587
+Filename: pool/main/p/php7.0/php7.0-bz2_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 10500
+SHA256: 350e601c86f4fe1b6d5994abcbb0cc2322cd3eade4a12c9edf3c008eb31f6a36
+SHA1: 3792f7fe0543640ef526730fd464d801f239debe
+MD5sum: c6fd7edda32c0a41785fccc101423120
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
  .
@@ -2604,21 +2604,21 @@ Description: bzip2 module for PHP
 
 Package: php7.0-cgi
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 8618
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50180653516), php7.0-json, php7.0-opcache, tzdata, ucf, libc6 (>= 2.29), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50196033599), php7.0-json, php7.0-opcache, tzdata, ucf, libc6 (>= 2.29), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
 Provides: php-cgi, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-cgi_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1281772
-SHA256: 90b06ca5fbc8f2ea882d3adaca9c53505819c426adbc9e941b7d5c8799888942
-SHA1: 88316884ef86eff5a9a61f4685b4588e709ef5ad
-MD5sum: 56b1f8088591df7045a57142206379db
+Filename: pool/main/p/php7.0/php7.0-cgi_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1281060
+SHA256: 6683099990012fb1b64334eea2f746cd83da66fc0d67e224d46bbe7684446954
+SHA1: b601a139885d62bfb71d25b5db1fcf2801a647f2
+MD5sum: 51d4eb4adc4748db9642ec3516068ec7
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -2634,21 +2634,21 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php7.0-cli
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4437
-Depends: libedit2 (>= 2.11-20080614-4), libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-common (= 7.0.33-102001~bullseye50180653516), php7.0-json, php7.0-opcache, php7.0-readline, tzdata, ucf, libc6 (>= 2.29), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libedit2 (>= 2.11-20080614-4), libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-common (= 7.0.33-102001~bullseye50196033599), php7.0-json, php7.0-opcache, php7.0-readline, tzdata, ucf, libc6 (>= 2.29), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
 Provides: php-cli, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-cli_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1319284
-SHA256: 75ec64dea0258aa37666bec956fe8c1cf819305e09a726ecfe1543c60572deda
-SHA1: abd80e309f1f5470dc72f0daa51e1dc8affa3733
-MD5sum: 72c37463df7ee12e7e5a5f601a316de0
+Filename: pool/main/p/php7.0/php7.0-cli_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1319068
+SHA256: b8038fcadf110fb4976daba4d34ceb5ae6edf69e5ad0ff26828617a0c1ce8181
+SHA1: 2e6d0d5da86aa6ca982bdfa55e700630b7c96280
+MD5sum: afebc3c40a6209c3a4eb8779a05ff5e9
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php7.0 command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -2662,7 +2662,7 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php7.0-common
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4383
@@ -2672,11 +2672,11 @@ Provides: php-calendar, php-ctype, php-exif, php-fileinfo, php-ftp, php-iconv, p
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-common_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 560380
-SHA256: 0b284bb930903b81c285b2a96a0a453c290064fc8158693618ba7eb135c10792
-SHA1: e603e27679d282e536a363d6a70254a2299d12ec
-MD5sum: 368369a39f92cc4b30619c70c82d29e0
+Filename: pool/main/p/php7.0/php7.0-common_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 560568
+SHA256: 65eae43df811f5b60ff6edfbce16876c588d7eca3395a4dd07277a50ef0486d0
+SHA1: 4f77fadd5703c161e8e85eef511979010c2e31ed
+MD5sum: 860c018ec68f63705bdb68bdc0f2ecf4
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
  .
@@ -2686,20 +2686,20 @@ Description: documentation, examples and common module for PHP
 
 Package: php7.0-curl
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 119
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libcurl4 (>= 7.18.0)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libcurl4 (>= 7.18.0)
 Provides: php-curl
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-curl_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 27336
-SHA256: b70cf508ab53fb7c321537cf88b4a6e6c62a795b9262f5769cf39c4f13524879
-SHA1: ea5fc116dc086be3d34671190ba3a3529a9e9e8e
-MD5sum: c5a2dc68fea57e56d45e00e24b3d26fe
+Filename: pool/main/p/php7.0/php7.0-curl_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 27308
+SHA256: 54e925653bf48dae5fd5788dcf668038c70d78994335bb43c242d785800e100c
+SHA1: a074bb97178e1f85492e6a12d973c5e9ff0b7730
+MD5sum: 3f6e7a36f0488e67ea252e1527c8caff
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
  .
@@ -2709,20 +2709,20 @@ Description: CURL module for PHP
 
 Package: php7.0-dba
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libdb5.3, libqdbm14 (>= 1.8.74)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libdb5.3, libqdbm14 (>= 1.8.74)
 Provides: php-dba
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-dba_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 24048
-SHA256: f1a44f42e17b385fff652781eb8f689dfa27b67ac67d40b46423bc0e12049a40
-SHA1: c15c3a06a3bba32841ecb5f3cf46ac24f37a4b6f
-MD5sum: 85edd2cf9ff578f5c767ad2be5da6167
+Filename: pool/main/p/php7.0/php7.0-dba_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 23948
+SHA256: 131dfd060dc338e648ac7dc37afc1d31ec1df84bd99d9e5d4314dd5ff3ad76d5
+SHA1: f600b0164c82ce40f0b0009ae4190f79e73b4d3b
+MD5sum: b9711ee62f61a9c615c25afb4e788c82
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
  .
@@ -2732,21 +2732,21 @@ Description: DBA module for PHP
 
 Package: php7.0-dev
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4064
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre3-dev (>= 2:8.35), libssl-dev, php7.0-cli (>= 7.0.33-102001~bullseye50180653516), php7.0-common (= 7.0.33-102001~bullseye50180653516), shtool, libtool (>= 2.4.6-0.1~), pkg-config
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre3-dev (>= 2:8.35), libssl-dev, php7.0-cli (>= 7.0.33-102001~bullseye50196033599), php7.0-common (= 7.0.33-102001~bullseye50196033599), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-dev_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 386144
-SHA256: 71a6c0bd65a6b3689a5bf96cf98e6ce8888c85c849ba9230c62fe4de2aaf33a9
-SHA1: d4312ee37793d99c0585c87f3c83f0393c1fd0c9
-MD5sum: bc379b50b74d6f8e9e66034c2c566d28
+Filename: pool/main/p/php7.0/php7.0-dev_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 386164
+SHA256: f46f7fa420f5aaee27198e298c40c84a862b9773005bb4952333713873534ff7
+SHA1: 1164c5119997d7ba513f1ef422a4163741e8db14
+MD5sum: b1547910765d47f4f4f58e2ead940502
 Description: Files for PHP7.0 module development
  This package provides the files from the PHP7.0 source needed for compiling
  additional modules.
@@ -2757,20 +2757,20 @@ Description: Files for PHP7.0 module development
 
 Package: php7.0-enchant
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
 Provides: php-enchant
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-enchant_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 9288
-SHA256: 40f4bc02b15e7cc55e42e12859167bc69a58ce8feab8d6fb03a6ff3aeada3ee9
-SHA1: 7d8a2d18b2c068863ca285ff6295c0d3ddfb7787
-MD5sum: ad8ca2329d26936192616ec48788873e
+Filename: pool/main/p/php7.0/php7.0-enchant_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 9296
+SHA256: f1ea24bbdedd68652979dc642d8a7a891eed11dc369ad9b832b8d9a4edba1ca3
+SHA1: 22cb628a30e0e540c5e055fe2db65e244ffd0e10
+MD5sum: fdc825cdd00bdc116a0d962ad62f782c
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
  .
@@ -2780,21 +2780,21 @@ Description: Enchant module for PHP
 
 Package: php7.0-fpm
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4474
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50180653516), php7.0-json, php7.0-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libc6 (>= 2.29), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50196033599), php7.0-json, php7.0-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libc6 (>= 2.29), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
 Provides: php-fpm, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-fpm_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1332020
-SHA256: bec4e3e096b91dbdab25d07eb3c8bd2a66bfa9302f761139c3e6ffcabda7c2e6
-SHA1: a7895b2d8778e2e17ff04adebaa4155a13bff0aa
-MD5sum: 95b9b2509d4216e9353ed5cb0e2ec7e2
+Filename: pool/main/p/php7.0/php7.0-fpm_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1332208
+SHA256: d1d2d7a61e09e60006f317f57246ae93229fc4c0507cc65a5f55116b0a0c8998
+SHA1: d587bdb99c54689a7dd30d03798b6d9f9752443a
+MD5sum: f554b45b08e40bac40d5e58664c428cf
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
@@ -2809,20 +2809,20 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php7.0-gd
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 135
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.4), libgd3 (>= 2.1.1), libxpm4
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.4), libgd3 (>= 2.1.1), libxpm4
 Provides: php-gd
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-gd_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 28112
-SHA256: d02f68735cfd492c566b9a20f05995ea7ae967be8116cf5ced3feea5df010f3b
-SHA1: 16e7c7077e53872c6646788c3f686151a214c0ad
-MD5sum: 724f89837005c484742a7adff486293f
+Filename: pool/main/p/php7.0/php7.0-gd_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 27976
+SHA256: ea78a266253c24217dca9c80c4d3fd4c5523ad69270810ac69c95dd8486dc3f3
+SHA1: d86dcdcf7392b153cc5b4767501ee696f0e77bd5
+MD5sum: 68e32abe7d69f8caab0291d2a31813c2
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
  .
@@ -2832,20 +2832,20 @@ Description: GD module for PHP
 
 Package: php7.0-gmp
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.4), libgmp10
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.4), libgmp10
 Provides: php-gmp
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-gmp_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 18856
-SHA256: 9d1bd90f2d6d0f0853930bb98a3f7e0c07b4ac2d32aa21ccba71c7c19b8f2470
-SHA1: fce9582f1da4c1ad44c9c35052a83fadbb86bd52
-MD5sum: bf5a913174f944441b6c265bc3b54eba
+Filename: pool/main/p/php7.0/php7.0-gmp_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 18896
+SHA256: 2565382e576300f10e554d8525c36c36ef215651d3f708b3fc9586df07d10120
+SHA1: 3c065fb984910cd7d08c2379b531c14018a9ba36
+MD5sum: ea78ec620e61d284e09b1c06e0bd0563
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
  .
@@ -2855,20 +2855,20 @@ Description: GMP module for PHP
 
 Package: php7.0-imap
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 135
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc-client2007e, libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc-client2007e, libc6 (>= 2.14)
 Provides: php-imap
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-imap_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 31484
-SHA256: 53662ccc16ccfd88de8ea92e4fb6c49e272a0beed68c9948257f88a9c66700ff
-SHA1: 919f27e3d277e30ca907f059318acc185be1c7bc
-MD5sum: bc13219a1f643f0ddc6ad990e761d3d5
+Filename: pool/main/p/php7.0/php7.0-imap_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 31400
+SHA256: ad739eb0178c84cdd3fd46c36af2ccd186658e841b5cfd5e3b1b0453938068fc
+SHA1: f87cae14e7bd1482320b68e606aa42eee7b9638a
+MD5sum: e39f921dcfecc9e8be6dd2588242df88
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
  .
@@ -2878,20 +2878,20 @@ Description: IMAP module for PHP
 
 Package: php7.0-interbase
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 164
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
 Provides: php-interbase, php-pdo-firebird, php7.0-pdo-firebird
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-interbase_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 41992
-SHA256: 05a61808aa1bf21bd10fd1838e73c4d9f84bad78492f43f135f31d417ffcd87c
-SHA1: c1bddd1c429c9b1297e98ca4469dbd36b4cefb1a
-MD5sum: 15a425538e443f19e9e61444723aa50a
+Filename: pool/main/p/php7.0/php7.0-interbase_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 42084
+SHA256: 9e9aaa225e344da90ad8e00ea5e7d122ff291fd44b08c96600f18029922f22af
+SHA1: 26bde0c2a2ff82fd2b95738988d3aaad9d6d9026
+MD5sum: ab206ecaaf2a8aefe5e91ce01061caf7
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
  .
@@ -2901,20 +2901,20 @@ Description: Interbase module for PHP
 
 Package: php7.0-intl
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 503
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu67 (>= 67.1-1~), libstdc++6 (>= 5)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu67 (>= 67.1-1~), libstdc++6 (>= 5)
 Provides: php-intl
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-intl_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 126324
-SHA256: b8d277c2d051a410de930f187ccc29e509c87a9c4162c40daaf9a4125aecabaa
-SHA1: 2cc0f25fd2b5743c18a6fa29ab4cf20ffd59dcec
-MD5sum: 4320cd9480ab61e8a8f8303a91450e36
+Filename: pool/main/p/php7.0/php7.0-intl_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 125996
+SHA256: 79eb8f19c72073649797d1536f803754ca3bb2ab0e71d2a553f59f726e3853db
+SHA1: 812957dbce97d15efea550af3b728cdbf8169cf7
+MD5sum: ea951163e9a0d37778a85de09a7c1eee
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
  .
@@ -2924,20 +2924,20 @@ Description: Internationalisation module for PHP
 
 Package: php7.0-json
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 71
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14)
 Provides: php-json
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-json_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 17540
-SHA256: 286cc961df949316e174818468d8b00d02882f29cf10e5bab870a7b928b21b80
-SHA1: 84b9a9e04f2551769cbbf160b2f1362310eb9816
-MD5sum: f74dc2ca33208463d295069d9194ed04
+Filename: pool/main/p/php7.0/php7.0-json_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 17532
+SHA256: c691780ba9e3cc94f8689f86195e8267bb30e35053916196b7c5cc8c8ab4e412
+SHA1: 4b2288dbe9571998b5c646a72622da8360e72fd5
+MD5sum: 14c38d353c3181cd11354f783e355995
 Description: JSON module for PHP
  This package provides the JSON module(s) for PHP.
  .
@@ -2947,20 +2947,20 @@ Description: JSON module for PHP
 
 Package: php7.0-ldap
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 99
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.7)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.7)
 Provides: php-ldap
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-ldap_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 21796
-SHA256: 3d304a4eb1796adbbc393ef50087a4ab58836e53e27edfd4c795e2a690ea83ea
-SHA1: ae48993fb54fb9eb4caa31a995efab69ec3b932f
-MD5sum: af30a52ab65be9344ced3d83ab8ecb61
+Filename: pool/main/p/php7.0/php7.0-ldap_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 21756
+SHA256: 105f90d84c28fe4c190ff32048db53560d6dae8d872496bd40b2f61c30e0bb96
+SHA1: cdd96227415d6a82124e059a45aa3f61944418bd
+MD5sum: 78124ec2dba3ef0bcff255b512fed9b7
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
  .
@@ -2970,21 +2970,21 @@ Description: LDAP module for PHP
 
 Package: php7.0-litespeed
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4307
-Depends: media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50180653516), procps, systemd | systemd-tmpfiles, tzdata, ucf, libc6 (>= 2.29), libpcre3, libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50196033599), procps, systemd | systemd-tmpfiles, tzdata, ucf, libc6 (>= 2.29), libpcre3, libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
 Provides: php-json, php-litespeed, php7.0-json, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-litespeed_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1279996
-SHA256: ca9839f451a4becaa2644491e582652f2cea380d06a20addd17b3332d6b21e33
-SHA1: 9af89e438bceb09a4161b68cb1498ce04ff42cd8
-MD5sum: 4d860ebf7b5bc4a99409e798f53c8ce5
+Filename: pool/main/p/php7.0/php7.0-litespeed_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1280220
+SHA256: 50543e66d73a9c71e1c298b4c706563f174e0e78da065c746f2d4fa65bf216cd
+SHA1: 89660a1de98293d7d7c83280e8676c2177402c0f
+MD5sum: 1cd4a30597342ca74f3aeb63ee0675cc
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -2998,20 +2998,20 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php7.0-mbstring
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1478
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14)
 Provides: php-mbstring
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-mbstring_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 468080
-SHA256: 01f546989c123cb4f437beae04e82100f533c3acf98ecba7a31f232568e38821
-SHA1: 0b5ed45c9aba7c73edfdf2938bd8a2839eefe25b
-MD5sum: dab0ff9f2b45eaad112b642c584a077d
+Filename: pool/main/p/php7.0/php7.0-mbstring_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 468072
+SHA256: 3cb4e59bb4a81f25ea107b8e9eee10795e4bbba6fc98de982677c49f8d852f77
+SHA1: f8da8efe2925fd92a264f11f553bf4b393cf4b53
+MD5sum: 569520aa0976d94dedb49a4fa29db4ba
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
  .
@@ -3021,20 +3021,20 @@ Description: MBSTRING module for PHP
 
 Package: php7.0-mcrypt
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 75
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libmcrypt4
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libmcrypt4
 Provides: php-mcrypt
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-mcrypt_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 14840
-SHA256: 1946b97f9eac3821c584fc5f77fdab0423b078ebe1d744e9b9d6b93182fef22d
-SHA1: 40848c6a5b14643b925fdc25402149c7d9e362ad
-MD5sum: 33f67ab8a643d8348c2fc187132926f1
+Filename: pool/main/p/php7.0/php7.0-mcrypt_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 14848
+SHA256: 2ab8045dc44d9c926654bd7f7e33aed3be31068f6094348d740ef1875c859c7e
+SHA1: b7aaeef93874b2bb2c07b77ae91b1beac83e1d9d
+MD5sum: b429d8c5199e1c53edd040fe618b0bb2
 Description: libmcrypt module for PHP
  This package provides the libmcrypt module(s) for PHP.
  .
@@ -3044,20 +3044,20 @@ Description: libmcrypt module for PHP
 
 Package: php7.0-mysql
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 495
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.15)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.15)
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.0-mysqli, php7.0-mysqlnd, php7.0-pdo-mysql
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-mysql_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 128100
-SHA256: 53b169fd2d816c8b4f884332961613453b818cb0f2ec357de5dc257808ad3464
-SHA1: c0e7541642856022514e268376733af7386f438b
-MD5sum: dcafbf81caa19b43d675b07bd9015f12
+Filename: pool/main/p/php7.0/php7.0-mysql_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 128096
+SHA256: 83a58376cebc27ab2fd85bfc40288e0878a0d86a9c3bf885b334b49530c8353f
+SHA1: 8a041e673efbe4312f527fad2bf897be8c4f51b2
+MD5sum: 021a0eb50a876401faa6b26c97308796
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
  .
@@ -3067,20 +3067,20 @@ Description: MySQL module for PHP
 
 Package: php7.0-odbc
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 135
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
 Provides: php-odbc, php-pdo-odbc, php7.0-pdo-odbc
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-odbc_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 31720
-SHA256: 3e6f4fa1d5f67e50d8671e8154cdcfdf5e6da909b411eabe138d2e9bd7b92d68
-SHA1: 8132ed5b424c44795c471ba6dd02ecc878ec7c78
-MD5sum: deb1618e0352cfcc264c2854a975adb4
+Filename: pool/main/p/php7.0/php7.0-odbc_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 31708
+SHA256: 14fe4af2073a89ac3febd1e6458b6b88fff3e8718a76f830864c4ce7314431fb
+SHA1: 21d4c40de738a9c9001dac43a2e8bb97ece9b69c
+MD5sum: b3b57adadb1b8e9f0a7910fcb29525ec
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
  .
@@ -3090,20 +3090,20 @@ Description: ODBC module for PHP
 
 Package: php7.0-opcache
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 231
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.27)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.27)
 Provides: php-opcache
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-opcache_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 79336
-SHA256: 7c74d57563e2574836e0b61beaddf624523c65b035c38676ba69bc6f174c0bb9
-SHA1: cbb66e75abaa9f3fa3aaef4592653c7426b43740
-MD5sum: 90f99b1c598a7ae55b52f4525959bb51
+Filename: pool/main/p/php7.0/php7.0-opcache_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 79384
+SHA256: a82a7ebb108577d47cd51162c70fa6abd3d34cf9cabd5584c137865efb4efd6a
+SHA1: 7f849413aa8908e35c094db0dba97b51879417ec
+MD5sum: 5c589c43092a23ada4b403e8cefd7bea
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
  .
@@ -3113,20 +3113,20 @@ Description: Zend OpCache module for PHP
 
 Package: php7.0-pgsql
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 223
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libpq5 (>= 9.3~)
 Provides: php-pdo-pgsql, php-pgsql, php7.0-pdo-pgsql
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-pgsql_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 56388
-SHA256: 0d1d2150ce27056a6f5376ec2159b25d28cc9c016656793262f65ea92fab6050
-SHA1: 25d7f91685e3f0b970f27d46afbb8b607eae6bbc
-MD5sum: 8983e2a1a1281068961734a8e6a8cfda
+Filename: pool/main/p/php7.0/php7.0-pgsql_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 56400
+SHA256: dff79f7a17959b36f4d155cac4e17fe66104ab465dbc97f372a763bb1a314532
+SHA1: a2cc1f2b71003f07123476d9443364d37f2ed8c2
+MD5sum: 3a0e50888984dc878bd919668c96f187
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
  .
@@ -3136,22 +3136,22 @@ Description: PostgreSQL module for PHP
 
 Package: php7.0-phpdbg
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4542
-Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50180653516), php7.0-json, php7.0-opcache, tzdata, ucf, libc6 (>= 2.29), libedit2 (>= 2.11-20080614-0), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libpcre3 (>= 2:8.35), media-types | mime-support, php7.0-cli, php7.0-common (= 7.0.33-102001~bullseye50196033599), php7.0-json, php7.0-opcache, tzdata, ucf, libc6 (>= 2.29), libedit2 (>= 2.11-20080614-0), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
 Suggests: tzdata-legacy
 Provides: php-phpdbg, phpapi-20151012
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-phpdbg_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 1362288
-SHA256: 7b00afcf64dc51992e8ec1f13b8ab76529a29337bafb3ae6de94da05404e0d83
-SHA1: 6941879ed54b35c1e0b3817d7637f91aaa6a10a8
-MD5sum: 631875b7ba4508b2306048b8b1f74de0
+Filename: pool/main/p/php7.0/php7.0-phpdbg_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 1360940
+SHA256: ef1405768874105900d9fcfdd06d99b77887b413f69bed65ab72964f46098077
+SHA1: 096273012725d1f65cd9506aaf45cc13ffa52123
+MD5sum: 90b40299dac69cebe11d78b221749f2f
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -3165,20 +3165,20 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php7.0-pspell
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
 Provides: php-pspell
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-pspell_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 8544
-SHA256: b6ac314493bbd8fca39e005896433924cc10144da20b9063a541b45c89de7bfa
-SHA1: 089415e82ea1f3f1b8ba8f6e9dd51e5c88c7040d
-MD5sum: caaf05c6cee11c0a4489297876a04ca4
+Filename: pool/main/p/php7.0/php7.0-pspell_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 8584
+SHA256: 8474d7eae3c8205f2406f926e4d389c6a59a1d397f2a0f648c30b5bef5493bc7
+SHA1: 23e7d0941734fc032da1ec4fc591a4309cd13fbf
+MD5sum: 45258414dcfd213d019d70c001d1a518
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
  .
@@ -3188,20 +3188,20 @@ Description: pspell module for PHP
 
 Package: php7.0-readline
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libedit2 (>= 3.1-20130611-0)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libedit2 (>= 3.1-20130611-0)
 Provides: php-readline
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-readline_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 12548
-SHA256: d1233274b4276a324578cfa9b44ebb51c7507c5376ba4819215b6c289c38454c
-SHA1: 57f9f7759a6b7a23f7d4cc804a7ae20888ff1d11
-MD5sum: 1f312fca95a4fb07c97ecb8346308dd9
+Filename: pool/main/p/php7.0/php7.0-readline_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 12560
+SHA256: 2c22b2b8de3080157628c722c2e8662b5ddd29d40bfe3be1ea1bff34e600e1c5
+SHA1: 2790e177c2ec799ab73eaecca4114f1119365960
+MD5sum: fb4366af78c7381bec6cea656b7f0839
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
  .
@@ -3211,20 +3211,20 @@ Description: readline module for PHP
 
 Package: php7.0-recode
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 43
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), librecode0 (>= 3.6)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), librecode0 (>= 3.6)
 Provides: php-recode
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-recode_7.0.33-102001~bullseye50180653516_amd64.deb
+Filename: pool/main/p/php7.0/php7.0-recode_7.0.33-102001~bullseye50196033599_amd64.deb
 Size: 5708
-SHA256: 2e0844b834bc819183ec6c53f8d80c70d629ab738b31bc238c6ad18cbbc859b3
-SHA1: ee54fd9dfb7dbf298a7e8a030c8422590866910f
-MD5sum: e99bdb29691e1abbb2f6943880e8eab7
+SHA256: effe9ee24d485a76e5f2901c0f23e2747bb5892ec15dbdb022a0a80e76e9188f
+SHA1: 6fdd58bc4e5b97cfdd0d38ad8ce5d43d4ab8f98a
+MD5sum: fdea9863561a8d8d08da89e5b831aaec
 Description: recode module for PHP
  This package provides the recode module(s) for PHP.
  .
@@ -3234,21 +3234,21 @@ Description: recode module for PHP
 
 Package: php7.0-snmp
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 91
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg)
 Recommends: snmp
 Provides: php-snmp
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-snmp_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 19384
-SHA256: 69cacbcd847ef19ca36791a78ab38a338fbee18b22302602287c50c0d94482a8
-SHA1: 7885a8aae193ddf9f43d306484b2d696f1f9c7f7
-MD5sum: bf11978dffc3adb245a112189850e24b
+Filename: pool/main/p/php7.0/php7.0-snmp_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 19388
+SHA256: 038179f7557d317a9604827b41cac6a7c85530831153eb5c6550fe96bdb3983d
+SHA1: 0a794b7fe38e1cc1ffe5912b97b6feb52f1b3256
+MD5sum: a225fafa7df386cb9b0d83d92994c70a
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
  .
@@ -3258,20 +3258,20 @@ Description: SNMP module for PHP
 
 Package: php7.0-soap
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 351
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libxml2 (>= 2.7.4)
 Provides: php-soap
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-soap_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 119520
-SHA256: d70ad7b98c3eb0dc5dccd2d03028dc7e28ca0158363b2c87a1f2780f6818d2d6
-SHA1: dc0e4099db9c303b75fab5737db73da87691fd8b
-MD5sum: c9332f9eb02b6a8c21e4ffc4d9c40a01
+Filename: pool/main/p/php7.0/php7.0-soap_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 119308
+SHA256: 959e727014c95a84ab8e3317350b4dd8427479066dbdf810bbb6420a77b04bb9
+SHA1: ff68e4220549e1a0f50c145e2509bff60e7817c6
+MD5sum: 0c10dc6581eb9a4feb456d39e466bb78
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
  .
@@ -3281,20 +3281,20 @@ Description: SOAP module for PHP
 
 Package: php7.0-sqlite3
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 124
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libsqlite3-0 (>= 3.7.15)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libsqlite3-0 (>= 3.7.15)
 Provides: php-pdo-sqlite, php-sqlite3, php7.0-pdo-sqlite
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-sqlite3_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 26584
-SHA256: 31f5c5af2d351449e5ffc805b681fb1d88fb0a9109852b650fc12043f8261f75
-SHA1: 3066aa360312c8d8827c4ca9b0ded1c06aec156f
-MD5sum: 96d5dc9ed23d28d05b288bdcb84bd7d1
+Filename: pool/main/p/php7.0/php7.0-sqlite3_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 26532
+SHA256: d5a7653aa2b6590462bea9ffc2a109d28f74d8f209dbe405e72030c26f5f932a
+SHA1: f8533d2af8800434946b1cfa6c34a4b4452662a4
+MD5sum: b6d586db1eeebc286f2693a5f15d595d
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
  .
@@ -3304,20 +3304,20 @@ Description: SQLite3 module for PHP
 
 Package: php7.0-sybase
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 59
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libsybdb5 (>= 0.63)
 Provides: php-pdo-dblib, php7.0-pdo-dblib
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-sybase_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 11216
-SHA256: 99ef5060730979743f32c72afdfc923d1fd33d4a485ee617e3c55b379703ddcb
-SHA1: b77ea9c6c185a531e711f929722fe674eb25616a
-MD5sum: 59538a2715b2096ce091586c5cc7e3f1
+Filename: pool/main/p/php7.0/php7.0-sybase_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 11220
+SHA256: 82c2ca64e96079428da5624bb746cc1651ba36c28ce82dbfef313581853aefd6
+SHA1: bb02b56f174cff4d837461b71495fd8d11dbced5
+MD5sum: 28c8cad93c75b007db89202f84e73183
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
  .
@@ -3327,20 +3327,20 @@ Description: Sybase module for PHP
 
 Package: php7.0-tidy
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 87
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
 Provides: php-tidy
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-tidy_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 17236
-SHA256: bf7ec73cc842ed593e05977223310c651c4b519f9b12518201cc9a0276fdb9e6
-SHA1: fb76fa4e2d4bc10b55a315351d87f99a3f583b3d
-MD5sum: 9317d9f545eb37c69439d0097d1409e0
+Filename: pool/main/p/php7.0/php7.0-tidy_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 17172
+SHA256: 4e50ddd905f6cdb0ab24d8eea343bc70e22ac3110c8f5b08d2579764ff017481
+SHA1: 67c939ae0c0c788a444963969c4a224031fb2f75
+MD5sum: 9d75181173e580f1fc60fd4e4320b1b0
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
  .
@@ -3350,22 +3350,22 @@ Description: tidy module for PHP
 
 Package: php7.0-xml
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 533
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php7.0-xsl (<< 7.0.3-6~)
 Replaces: php7.0-xsl (<< 7.0.3-6~)
 Provides: php-dom, php-simplexml, php-wddx, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.0-dom, php7.0-simplexml, php7.0-wddx, php7.0-xmlreader, php7.0-xmlwriter, php7.0-xsl
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-xml_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 119148
-SHA256: e59091f23d856bb265531912c096b8304d92790b8fff8cbbe5520af2e854aa4c
-SHA1: c3b5faab7aa9bf0bd38a15b9b7bd82d8a4281afa
-MD5sum: ec9204d49f356cb70a3fb2063574cbaf
+Filename: pool/main/p/php7.0/php7.0-xml_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 119312
+SHA256: 1e687a716acbfd36c53425c5430c63d2b29c0c633e741a7b822148ff0f1adc33
+SHA1: 6ddbeae06e92c21c4499b6b340e2461c964d44cf
+MD5sum: 07839587dd2c44fe2647cfefb925c2b4
 Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, WDDX, XML, and XSL module(s) for PHP.
  .
@@ -3375,20 +3375,20 @@ Description: DOM, SimpleXML, WDDX, XML, and XSL module for PHP
 
 Package: php7.0-xmlrpc
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.14), libxmlrpc-epi0
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.14), libxmlrpc-epi0
 Provides: php-xmlrpc
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-xmlrpc_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 13408
-SHA256: db7415c98d3da0c22b392cb242db5fb66945709a8d95b0b356397594d991645d
-SHA1: 460ba71b92ed7eb9caef7b4ee7a9c0f5b8f7168e
-MD5sum: 66bcc65360565cae394586013437a2f2
+Filename: pool/main/p/php7.0/php7.0-xmlrpc_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 13308
+SHA256: f0c5a480e85104d8252de346b1fb5cc0e2048712526d9b05171387b8a2aee70f
+SHA1: 9cf9e3a7aa9502828917f9e2237e1ddd271fd448
+MD5sum: 45bdfde73596735043666d8e8c3f6148
 Description: XMLRPC-EPI module for PHP
  This package provides the XMLRPC-EPI module(s) for PHP.
  .
@@ -3398,7 +3398,7 @@ Description: XMLRPC-EPI module for PHP
 
 Package: php7.0-xsl
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 92
@@ -3406,31 +3406,31 @@ Depends: php7.0-common, php7.0-xml
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-xsl_7.0.33-102001~bullseye50180653516_all.deb
-Size: 70868
-SHA256: bb32a101622e673b39be8cb4e381f506aeeb3f3f14e069328ea241afd78f080f
-SHA1: bfa6ffc6c714bd837682c4fb5701b7d083b891b7
-MD5sum: 6bbbde089e761b26eb2609636a8a48b2
+Filename: pool/main/p/php7.0/php7.0-xsl_7.0.33-102001~bullseye50196033599_all.deb
+Size: 70876
+SHA256: 7d24cef601c720fffc8492cf136b02c5b8c663b58cbe7872aaa860ce6310d3d1
+SHA1: 3e2d4e85f5a594319258d5605bc97239808a36ef
+MD5sum: a643741444af46311e9671ab7a083db5
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
  removed.
 
 Package: php7.0-zip
 Source: php7.0
-Version: 7.0.33-102001~bullseye50180653516
+Version: 7.0.33-102001~bullseye50196033599
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 91
-Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50180653516), libc6 (>= 2.27), libzip4 (>= 1.0)
+Depends: php-common (>= 2:103~), ucf, php7.0-common (= 7.0.33-102001~bullseye50196033599), libc6 (>= 2.27), libzip4 (>= 1.0)
 Provides: php-zip
 Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php7.0/php7.0-zip_7.0.33-102001~bullseye50180653516_amd64.deb
-Size: 20824
-SHA256: 7b5759a6b4a3b28347b5ea85af24bfdbb9ef1b0c91643cc0badd40d6d195c32f
-SHA1: ba7f1bb9edf7fc04a54d8755ea301f50331cfdc1
-MD5sum: 95bb6e259f115a9092adc2c36ea3f8ad
+Filename: pool/main/p/php7.0/php7.0-zip_7.0.33-102001~bullseye50196033599_amd64.deb
+Size: 20808
+SHA256: 3497cb743321cecc39347683e955ffe48b1fda384eb3d6249dd6bda86a8d3fe9
+SHA1: 84ba4b2f8e6eb2454454cbaa64e258cd753fcfda
+MD5sum: e3eeb05f646f742fbe40c46178129be2
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
  .
