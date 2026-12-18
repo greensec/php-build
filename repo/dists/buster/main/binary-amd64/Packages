@@ -264,22 +264,22 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libapache2-mod-php8.2
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5484
-Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.36-2001~buster40), php8.2-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5492
+Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.37-1001~buster50186694120), php8.2-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
 Suggests: php-pear
 Provides: libapache2-mod-php, php-json, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: httpd
-Filename: pool/main/p/php8.2/libapache2-mod-php8.2_8.2.36-2001~buster40_amd64.deb
-Size: 1670824
-SHA256: 2f3946b898ecd6b9ddb24f1461c97fe0ec2095489bd9df7a9d83630002aeae10
-SHA1: ba705781f771a80863db4a813b183aba8de20996
-MD5sum: f29b4e289ff22aa8cb6bb05b13b70755
+Filename: pool/main/p/php8.2/libapache2-mod-php8.2_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1675848
+SHA256: 29e1acbd4276c9df0d29cb898529824711b30e7ee7462b7239b12d585a2ed38f
+SHA1: e97f386383cbf3f71963e267b51c5768eb629e53
+MD5sum: 179b19743f53935b137c150740e8f4f4
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
  found in the apache2-mpm-prefork package).  Please note that this package
@@ -697,21 +697,21 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: libphp8.2-embed
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5480
-Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.36-2001~buster40), php8.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5484
+Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.37-1001~buster50186694120), php8.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear
 Provides: libphp-embed, php-json, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/libphp8.2-embed_8.2.36-2001~buster40_amd64.deb
-Size: 1673100
-SHA256: 51766d8f88f9764a3812a9b8f9fa91bfdb1ff5359661d2fd8b2019a5dc33c71f
-SHA1: 61471ab34c5db599ec9e2bfc1d1d1cbdeba41ba6
-MD5sum: ec8905262c5fb893c0fb6673f99e06cb
+Filename: pool/main/p/php8.2/libphp8.2-embed_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1673180
+SHA256: a78dcea9bcded7a5d8798da1f2ced9cb05c92a3ff3883bf092165d369c77ac79
+SHA1: 041b6fe923afe354646768e9203a68dcfb91eb6b
+MD5sum: 009066aa2fe6da453be769905cecfbf6
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp8.2.so which can
  be used by application developers to embed PHP scripting functionality.
@@ -8606,20 +8606,20 @@ Description: Zip module for PHP
  for web development and can be embedded into HTML.
 
 Package: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 90
+Installed-Size: 91
 Depends: libapache2-mod-php8.2 | php8.2-fpm | php8.2-cgi, php8.2-common
 Provides: php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2_8.2.36-2001~buster40_all.deb
-Size: 55724
-SHA256: 761a5b3187e9b1a1f63bb7504105749f2ee3b1e0a2694261e0967bf73405f4a3
-SHA1: 27723d8f7b6469a993fa2af596d3747f9f391897
-MD5sum: 64c3a2230cd1e372542dbdfc966385d9
+Filename: pool/main/p/php8.2/php8.2_8.2.37-1001~buster50186694120_all.deb
+Size: 57308
+SHA256: 6001256d7aebc7913ee2d56204213d719fddce62b2f744866f4fd82457216b11
+SHA1: bd256b7196457addefc66dc3ce1f513c914a7eee
+MD5sum: 2d2e8967e06f86b3e61e243761bac2b2
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you
  have at least one of the four server-side versions of the PHP interpreter
@@ -8632,20 +8632,20 @@ Description: server-side, HTML-embedded scripting language (metapackage)
 
 Package: php8.2-bcmath
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 68
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14)
+Installed-Size: 67
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14)
 Provides: php-bcmath
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-bcmath_8.2.36-2001~buster40_amd64.deb
-Size: 15452
-SHA256: 8a40422de31051b4511c696a04e67129359b53d4519d88b30e55c4570906e420
-SHA1: 02eb4e828ede2a720097d25ce3e9f4cb6503a6eb
-MD5sum: bcf5ca2bd65fa1cee2696b78eb0bcb75
+Filename: pool/main/p/php8.2/php8.2-bcmath_8.2.37-1001~buster50186694120_amd64.deb
+Size: 15296
+SHA256: 8d52c7265484d091deae0243249bb49badfac7a9680a7c7ae9a7a9dcbf0ed6a5
+SHA1: c1a124871a85b097d02bb7c87adeceda12bcd61c
+MD5sum: 9342255122625a5b81c6da8d51a89f5c
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
  .
@@ -8655,20 +8655,20 @@ Description: Bcmath module for PHP
 
 Package: php8.2-bz2
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 56
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libbz2-1.0, libc6 (>= 2.14)
+Installed-Size: 55
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libbz2-1.0, libc6 (>= 2.14)
 Provides: php-bz2
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-bz2_8.2.36-2001~buster40_amd64.deb
-Size: 10656
-SHA256: a51c9bd57cc8a5213b95ede7107496f91c4c5816e74ed63061e795fad2e57a0e
-SHA1: ba5314ae42912a00ccb88c3871875798ef154dc1
-MD5sum: 8b72ad0da13055cd98c748bbb672e6f7
+Filename: pool/main/p/php8.2/php8.2-bz2_8.2.37-1001~buster50186694120_amd64.deb
+Size: 10512
+SHA256: 66aca602b36e827ff5bcad607a63225b48d6a6b40149ce052132a4b9562d2746
+SHA1: fc622b8982b3a3ab6a96445c03478fe08a67e28e
+MD5sum: cfb4bcf9312d82205b9ce1f3616967fb
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
  .
@@ -8678,21 +8678,21 @@ Description: bzip2 module for PHP
 
 Package: php8.2-cgi
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 10877
-Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.36-2001~buster40), php8.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 10882
+Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.37-1001~buster50186694120), php8.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear
 Provides: php-cgi, php-json, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-cgi_8.2.36-2001~buster40_amd64.deb
-Size: 1687136
-SHA256: b1e28b2def88eb9227a9650287e3fc445839a3aa69bc18627402545a497439c8
-SHA1: 9c938da015c7eb94e6c0f7d991eed0b244a45199
-MD5sum: 1d02b8bce4562058c96015c213dfb85e
+Filename: pool/main/p/php8.2/php8.2-cgi_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1688472
+SHA256: 44d0d025a986499dc83b68840be9840f895f0a16b14bf15191dc5f383d31d008
+SHA1: 9909759353f2a6ec4b119a0838e55f951ae553f4
+MD5sum: 678d806088dfda4e19db03a9feee13d2
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
  for use in Apache 2 with mod_actions, or any other CGI httpd that
@@ -8708,21 +8708,21 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php8.2-cli
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5606
-Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php8.2-common (= 8.2.36-2001~buster40), php8.2-opcache, php8.2-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5610
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php8.2-common (= 8.2.37-1001~buster50186694120), php8.2-opcache, php8.2-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear
 Provides: php-cli, php-json, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-cli_8.2.36-2001~buster40_amd64.deb
-Size: 1731480
-SHA256: c56df074e4aeae54b74fdcf0992f9559a285eb0312974660abd14c86980d2809
-SHA1: 1f4e41e96362a429727ab646bb89324f7138b327
-MD5sum: b34cf6a588d60d7a4a1aeea33788ded1
+Filename: pool/main/p/php8.2/php8.2-cli_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1733448
+SHA256: d4e55a362c639882a62b546281b28a0f3692168130d2e1d1fdc55bc750d1e5eb
+SHA1: a61051eb96d1270db9368bb5970f4abcab20455e
+MD5sum: 560f1d5ea3d34df6f2cc5063540458b9
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php8.2 command interpreter, useful for
  testing PHP scripts from a shell or performing general shell scripting tasks.
@@ -8736,21 +8736,21 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php8.2-common
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 8469
-Depends: php-common (>= 1:81~), ucf, libc6 (>= 2.27), libffi6 (>= 3.0.10~rc8), libssl1.1 (>= 1.1.0)
+Depends: php-common (>= 2:103~), ucf, libc6 (>= 2.27), libffi6 (>= 3.0.10~rc8), libssl1.1 (>= 1.1.0)
 Breaks: php8.2-apcu (<< 5.1.23-1~), php8.2-imagick (<< 3.7.0-5~), php8.2-oauth (<< 2.0.7++-1~)
 Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php8.2-calendar, php8.2-ctype, php8.2-exif, php8.2-ffi, php8.2-fileinfo, php8.2-ftp, php8.2-gettext, php8.2-iconv, php8.2-pdo, php8.2-phar, php8.2-posix, php8.2-shmop, php8.2-sockets, php8.2-sysvmsg, php8.2-sysvsem, php8.2-sysvshm, php8.2-tokenizer
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-common_8.2.36-2001~buster40_amd64.deb
-Size: 698200
-SHA256: 9390ce78d08f8896efb55de3f946b963b8b84575b356204749d3d35b7fa10683
-SHA1: 53f6c7ce34e2bfc26dea30501e710ffcadb78dea
-MD5sum: e3d1084180ed7ba8ffc1717cbf651c85
+Filename: pool/main/p/php8.2/php8.2-common_8.2.37-1001~buster50186694120_amd64.deb
+Size: 699580
+SHA256: 2a582b5f64e56e252dd84d795e24fb47ddc5998ee2857b3a726ad7e738c406f6
+SHA1: d067b18c35578fb8ffe79c608cbd46a352ef126d
+MD5sum: 3c55ef7e4688a7483d4ccd3099759c7f
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
  .
@@ -8760,21 +8760,21 @@ Description: documentation, examples and common module for PHP
 
 Package: php8.2-curl
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 144
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libcurl4 (>= 7.63.0)
+Installed-Size: 143
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libcurl4 (>= 7.63.0)
 Breaks: php7.0-curl (<< 7.0.33-1~)
 Provides: php-curl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-curl_8.2.36-2001~buster40_amd64.deb
-Size: 35372
-SHA256: 70df47aa7c9a975166d29c5c906a5ef5930b88904c1f80a931d1c9f7069ea8d5
-SHA1: d7fbe1eb890bebba6f3bf67c01404fc22653126b
-MD5sum: 144399b6a38b6fe16017d0c57e5cfd1f
+Filename: pool/main/p/php8.2/php8.2-curl_8.2.37-1001~buster50186694120_amd64.deb
+Size: 35168
+SHA256: a881d24a9b45d3734ee9c4644a42a447f3893bbb16f255536161360553d8a118
+SHA1: ad40fef211fae7a86307d05428483e6cf4ffc48b
+MD5sum: 13eb9f754ee251cdab999bce17819cd1
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
  .
@@ -8784,20 +8784,20 @@ Description: CURL module for PHP
 
 Package: php8.2-dba
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 96
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Installed-Size: 95
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
 Provides: php-dba
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-dba_8.2.36-2001~buster40_amd64.deb
-Size: 24116
-SHA256: 1025d5a5a5fd82b656fddd0857654af34a9914be594d84bec643b172264064fd
-SHA1: 066eacf47f0609561faf41f59efaaf78c4ebb7bb
-MD5sum: 107038fad3b589e03fda4cfd8f99a30d
+Filename: pool/main/p/php8.2/php8.2-dba_8.2.37-1001~buster50186694120_amd64.deb
+Size: 23932
+SHA256: d4a03e167707b86f26e98e3a2cb8ee1b2902fcb5266a29251dfc7a0d6517586b
+SHA1: 66e5a2fa20b3e4d3eb93279bcdafe27fd06361a7
+MD5sum: 8d700f648623e58cae8680c3cff60678
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
  .
@@ -8807,21 +8807,21 @@ Description: DBA module for PHP
 
 Package: php8.2-dev
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5447
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php8.2-cli (>= 8.2.36-2001~buster40), php8.2-common (= 8.2.36-2001~buster40), pkg-config, shtool, libtool (>= 2.4.6-0.1~)
+Installed-Size: 5450
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php8.2-cli (>= 8.2.37-1001~buster50186694120), php8.2-common (= 8.2.37-1001~buster50186694120), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-dev_8.2.36-2001~buster40_amd64.deb
-Size: 517036
-SHA256: c2bb379284213798b07692849094e88ebfaa670d8891933148fde9da678cdb6b
-SHA1: ce4c95be03a8e37d2852d53deb6b0960a43eb46e
-MD5sum: ae113f7f297e863ecc8b10c590e05823
+Filename: pool/main/p/php8.2/php8.2-dev_8.2.37-1001~buster50186694120_amd64.deb
+Size: 517520
+SHA256: c4a120771311d0842dbe72d9f66222dbc81d3bb5a08364b4211fde69daaa890b
+SHA1: 824546138d658ea89dd94e51ba2ef630021ca40e
+MD5sum: 2893be89bf02cd9760958619fb8005ad
 Description: Files for PHP8.2 module development
  This package provides the files from the PHP8.2 source needed for compiling
  additional modules.
@@ -8832,20 +8832,20 @@ Description: Files for PHP8.2 module development
 
 Package: php8.2-enchant
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 56
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
+Installed-Size: 55
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
 Provides: php-enchant
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-enchant_8.2.36-2001~buster40_amd64.deb
-Size: 9736
-SHA256: 4046bda26049d460d015fd61708bb5f7c5c264be622467dce76786a5424f5261
-SHA1: a330908030c2b9193cb0ec25ef5fc5f5f77b014a
-MD5sum: 29573cdcfdff96d5ac9f2a49f0aeb5e0
+Filename: pool/main/p/php8.2/php8.2-enchant_8.2.37-1001~buster50186694120_amd64.deb
+Size: 9560
+SHA256: d5ee32a80646a02db045c6f291e4d7da2125f5dabad9a5d7e37bd8bba1d1a706
+SHA1: 33b42b81ac994fea65b389446d112f715e6ca564
+MD5sum: 87390532fe026c0aaef0d017b37ae240
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
  .
@@ -8855,21 +8855,21 @@ Description: Enchant module for PHP
 
 Package: php8.2-fpm
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5630
-Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.36-2001~buster40), php8.2-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5634
+Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.37-1001~buster50186694120), php8.2-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear
 Provides: php-fpm, php-json, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-fpm_8.2.36-2001~buster40_amd64.deb
-Size: 1741100
-SHA256: 7d32c13201cb6f2fdad16966176c618ed27e4d183a7136fc9ba8ff85c2ffc261
-SHA1: c674a695012209393326f856dd053b9f94fd768b
-MD5sum: 62b4029ac84cbb45de5d7a3560963079
+Filename: pool/main/p/php8.2/php8.2-fpm_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1742360
+SHA256: 1bc0812f0196aab8522b2ae32fddbd27e816756f11f2a47f5002b6e88e71b518
+SHA1: 31e8ad97b9c703bfeab404c448c1e9840b590e5a
+MD5sum: ea236e08cf7bd1f93bb008cb2406e0c5
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
  as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
@@ -8884,20 +8884,20 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php8.2-gd
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 136
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Installed-Size: 135
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.4), libgd3 (>= 2.1.1)
 Provides: php-gd
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-gd_8.2.36-2001~buster40_amd64.deb
-Size: 28784
-SHA256: df88ec84b23fdbe3a9376cfd926f6697f551c4d877f1198e2d07ffed83d97370
-SHA1: 1ebac29303e332b5398c4f0363e352a6f20404e8
-MD5sum: e6b8ce54fdae3e42df77acae084b1ad5
+Filename: pool/main/p/php8.2/php8.2-gd_8.2.37-1001~buster50186694120_amd64.deb
+Size: 28812
+SHA256: a861dbee5699c2d04e943a23f465b009e880d414f7a84c12a30a16b7662e26de
+SHA1: 929b4992f2b214dfb04b41ac0dcf72ddf16d806e
+MD5sum: cd75a376342b5af37614636d371c8a11
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
  .
@@ -8907,20 +8907,20 @@ Description: GD module for PHP
 
 Package: php8.2-gmp
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 112
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.4), libgmp10
+Installed-Size: 111
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.4), libgmp10
 Provides: php-gmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-gmp_8.2.36-2001~buster40_amd64.deb
-Size: 23256
-SHA256: a58feabcdc2560ecb432420233f247479e3248cc741e8157d26cfcd3e6023c86
-SHA1: 9284314aac552769aa50e9f0504d04a63711753b
-MD5sum: cfd6ffcc55f81e54f02e2219f64ab1f8
+Filename: pool/main/p/php8.2/php8.2-gmp_8.2.37-1001~buster50186694120_amd64.deb
+Size: 22980
+SHA256: 12ae983441e83268a26caaa884487465c3e5a8b336091a8188b6becea8b37118
+SHA1: 0c58f07a54e4012df2b04e78f84700515a4d392a
+MD5sum: 12a1f7ce8fc2f169c53d50abc2d30577
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
  .
@@ -8930,20 +8930,20 @@ Description: GMP module for PHP
 
 Package: php8.2-imap
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 136
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc-client2007e, libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
+Installed-Size: 135
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc-client2007e, libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
 Provides: php-imap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-imap_8.2.36-2001~buster40_amd64.deb
-Size: 32876
-SHA256: 425c2cae190bf5477dd6c78a2b8a570088e1f0c7493669856d29a333a8b826f2
-SHA1: a27a04eea5063c9a37a88992e69e17c87f8587bd
-MD5sum: 6496b486ffd37d8306bc5a48dab317f0
+Filename: pool/main/p/php8.2/php8.2-imap_8.2.37-1001~buster50186694120_amd64.deb
+Size: 32576
+SHA256: dc4c8d0a87d9c06721b70775c69d792c7172f02b8aed1f4ff8578b7d47558def
+SHA1: c81a145ebbe05c939239c86710149ef052c47d21
+MD5sum: a4eebe18ac7bb7de2c92047aeb524472
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
  .
@@ -8953,20 +8953,20 @@ Description: IMAP module for PHP
 
 Package: php8.2-interbase
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 64
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
 Provides: php-pdo-firebird, php8.2-pdo-firebird
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-interbase_8.2.36-2001~buster40_amd64.deb
-Size: 15480
-SHA256: 6c3bfbef7fcd5084c3b7031470f903281fb83452c0cc940761c3fdbde4b0dbb4
-SHA1: 50131c8ca86b646d5a295d629576fc763e4663f2
-MD5sum: 5e1e57ba89e1fbd2345ecab33668f84f
+Filename: pool/main/p/php8.2/php8.2-interbase_8.2.37-1001~buster50186694120_amd64.deb
+Size: 15328
+SHA256: e2f78a072fb54f3bef668633fc529db9825b61e3dd849c421c26e8fb6ebc59af
+SHA1: 20c212e06fd86008e9a73b83c6b145487c5f6c19
+MD5sum: 306805c40c3b4c3e8769672525b798f3
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
  .
@@ -8976,20 +8976,20 @@ Description: Interbase module for PHP
 
 Package: php8.2-intl
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 588
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
+Installed-Size: 587
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
 Provides: php-intl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-intl_8.2.36-2001~buster40_amd64.deb
-Size: 138772
-SHA256: f0809a5a08111eaf4c36abbed85ae6f3e062c6eb19b80129b4baccffbb839b05
-SHA1: 96792411abdda09cb1830cb9e5031b6dbe581965
-MD5sum: 47cbe7e70e504879b138ed9f94352b58
+Filename: pool/main/p/php8.2/php8.2-intl_8.2.37-1001~buster50186694120_amd64.deb
+Size: 138508
+SHA256: 4f25631eb3e49d94d0a7203ddedc5fd54ed60ebe0cb070fd883ad718dca68f02
+SHA1: 506268ff6672fc799c492cf17b814538f6a06b2d
+MD5sum: 58a4aae9b59cd211f0c2228a72d07162
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
  .
@@ -8999,20 +8999,20 @@ Description: Internationalisation module for PHP
 
 Package: php8.2-ldap
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 128
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25), libsasl2-2 (>= 2.1.27+dfsg)
+Installed-Size: 127
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25), libsasl2-2 (>= 2.1.27+dfsg)
 Provides: php-ldap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-ldap_8.2.36-2001~buster40_amd64.deb
-Size: 31068
-SHA256: 888e5832fd026b3a9184fac51fd901191f0b5f452468f15f82c2bae1a91ce503
-SHA1: ab834ec8e780ec35e1507f0db9945f620760e124
-MD5sum: 96583d5fdca4e324eacf8c3f91e058d8
+Filename: pool/main/p/php8.2/php8.2-ldap_8.2.37-1001~buster50186694120_amd64.deb
+Size: 30896
+SHA256: 1721e86442228e2e35a8ce798a593efc4e11fdac4c29a4bce6bc637bb01eb8ab
+SHA1: 4365715e7d15712060005e0a32427aaa54b07d1f
+MD5sum: 3d5930ba5009d5d62577c0345254f9e2
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
  .
@@ -9022,21 +9022,21 @@ Description: LDAP module for PHP
 
 Package: php8.2-litespeed
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5456
-Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.36-2001~buster40), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5457
+Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.37-1001~buster50186694120), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear
 Provides: php-json, php-litespeed, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-litespeed_8.2.36-2001~buster40_amd64.deb
-Size: 1688316
-SHA256: a9a9aa137bf939b12b974309636fed11ce7408ed7fe469c4412383d61a485183
-SHA1: 8f5b0be118afbc8e349953a44f703aa2dc05de3f
-MD5sum: f0fdc64354891e113f888eed4a092408
+Filename: pool/main/p/php8.2/php8.2-litespeed_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1690232
+SHA256: a87e71918a135da468393054be2c5e18b4575975e5169d97981b8ef4e8dbe558
+SHA1: 9bc966a06a2f5dd84437a2206e445fb393bcade0
+MD5sum: a0fa08d49a93a0fb4d0e4bd81e3cd62e
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
  interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
@@ -9050,20 +9050,20 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php8.2-mbstring
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 1214
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libonig5 (>= 6.8.1)
+Installed-Size: 1213
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libonig5 (>= 6.8.1)
 Provides: php-mbstring
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-mbstring_8.2.36-2001~buster40_amd64.deb
-Size: 441056
-SHA256: 87ea2d064bed5695e29fd09103100bcc4390d592923389b574ed10961de3604b
-SHA1: 25b342eefd3ceff62d847c9aa86165e5505fffee
-MD5sum: 347b933d18c25f6365802cce26071379
+Filename: pool/main/p/php8.2/php8.2-mbstring_8.2.37-1001~buster50186694120_amd64.deb
+Size: 441688
+SHA256: b79f3c1c325b48df26d0d7a26350a88df9154643024bbf518340636fcd923acb
+SHA1: 92efe50f132e27b3b6b22c6fd61c4e54463ea70f
+MD5sum: 2a3249739da86dcd85be21531a389c22
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
  .
@@ -9073,20 +9073,20 @@ Description: MBSTRING module for PHP
 
 Package: php8.2-mysql
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 455
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.15)
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.15)
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php8.2-mysqli, php8.2-mysqlnd, php8.2-pdo-mysql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-mysql_8.2.36-2001~buster40_amd64.deb
-Size: 118036
-SHA256: 5269479fa47aa5f5031e54bebd73079e45299234cbfd218ce87b1e708c8bcd57
-SHA1: 2e500978cff2d85f3b42a6f4451ae51d13e6d28c
-MD5sum: 30e77995b4f1693892ac1445850c85a6
+Filename: pool/main/p/php8.2/php8.2-mysql_8.2.37-1001~buster50186694120_amd64.deb
+Size: 117764
+SHA256: 89b592c4ea630d9a0f088ad3dd865fe2a44a2a6d13a26fb6b7790d0097a774e5
+SHA1: bc5bf92fa2f970127b4b846d557b6283530f5788
+MD5sum: 8af47f166e071ba1d0b838fc5480048a
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
  .
@@ -9096,20 +9096,20 @@ Description: MySQL module for PHP
 
 Package: php8.2-odbc
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 140
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Installed-Size: 139
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
 Provides: php-odbc, php-pdo-odbc, php8.2-pdo-odbc
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-odbc_8.2.36-2001~buster40_amd64.deb
-Size: 33548
-SHA256: 8265120a5b1031ca247b01254ccece8055657aecb983bad133d2e5ad2aafa2f7
-SHA1: 75872ecb6a03f4dc2a85825782a3de4a9c99b347
-MD5sum: 90957807ac5f8c48f12c3d00da826619
+Filename: pool/main/p/php8.2/php8.2-odbc_8.2.37-1001~buster50186694120_amd64.deb
+Size: 33452
+SHA256: 664d8c90cd0b934e160ce71c0dc9bd354d708c4cd2fab275f21070dc93f22375
+SHA1: 3131792c374cc6a49a6d89a774251073f2bd8e4d
+MD5sum: c948766c9a15a95cba8c801087e90ca9
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
  .
@@ -9119,20 +9119,20 @@ Description: ODBC module for PHP
 
 Package: php8.2-opcache
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 1016
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.27), libgcc1 (>= 1:3.3)
+Installed-Size: 1015
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.27), libgcc1 (>= 1:3.3)
 Provides: php-opcache
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-opcache_8.2.36-2001~buster40_amd64.deb
-Size: 336752
-SHA256: 928e10b5ecf258da738bee2b4eb24b63b327f5a4bc1bf2cc96c71481a76e3204
-SHA1: 84b83d2164defa1d9be81e1fa0daca7af345c7c2
-MD5sum: 2cdb0e385df390d8d25f3c999da7b671
+Filename: pool/main/p/php8.2/php8.2-opcache_8.2.37-1001~buster50186694120_amd64.deb
+Size: 336804
+SHA256: 1c3bea075dcb8126fc7871220d86c80f8c745e17918f9441f2789c8c0e7c53b1
+SHA1: 0fd85a402b404ea1dd769dc39b99e5b34db87355
+MD5sum: 9ffe570f297ef15c76c6f57f58ecd2a4
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
  .
@@ -9142,20 +9142,20 @@ Description: Zend OpCache module for PHP
 
 Package: php8.2-pgsql
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 232
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Installed-Size: 231
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libpq5 (>= 9.3~)
 Provides: php-pdo-pgsql, php-pgsql, php8.2-pdo-pgsql
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-pgsql_8.2.36-2001~buster40_amd64.deb
-Size: 61160
-SHA256: b37ffc3c08f4a71c1cb9d42835d7339e847ce00b44d111cf6a4efa9e76c7d83b
-SHA1: ce286cb1e962ade6414d3ca4b6e5aed27f8eaeee
-MD5sum: 1bb99ebaec93f31cefc032f2107bd433
+Filename: pool/main/p/php8.2/php8.2-pgsql_8.2.37-1001~buster50186694120_amd64.deb
+Size: 61176
+SHA256: a63151bb4b676c12b528f018f4ac34fe26acee2bfdd403f871ec80cc71b78232
+SHA1: 5a189a8918a4fe10597fd9a0c89fa6eb17b840cb
+MD5sum: a20a3d0ab1b234bc7649ab60bc6899e8
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
  .
@@ -9165,21 +9165,21 @@ Description: PostgreSQL module for PHP
 
 Package: php8.2-phpdbg
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 5630
-Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.36-2001~buster40), php8.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 5631
+Depends: media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.37-1001~buster50186694120), php8.2-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.27), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.1), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
 Provides: php-json, php-phpdbg, php8.2-json, phpapi-20220829
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-phpdbg_8.2.36-2001~buster40_amd64.deb
-Size: 1747024
-SHA256: 9c181db6b8cca3adf3948b510209d51dfe44b79624c263fddb4a2dd4c1f351c9
-SHA1: 6893f2305482898aaa5dcaff8cac461bb1a9c37a
-MD5sum: 2135fe1a9a1e3f03bea21080234099ec
+Filename: pool/main/p/php8.2/php8.2-phpdbg_8.2.37-1001~buster50186694120_amd64.deb
+Size: 1748932
+SHA256: fd7e27f9f2833b337fa3e79aa1620afee0f2c30337a7e8b825062d91673252c3
+SHA1: 5593e11406398a7088c6bf89adc49aa3fec43be5
+MD5sum: c3927d1db73582c3ecbbd10e4f2164b5
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
  stepthrough debugging of PHP code.
@@ -9193,20 +9193,20 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php8.2-pspell
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 56
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libaspell15, libc6 (>= 2.4)
+Installed-Size: 55
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libaspell15, libc6 (>= 2.4)
 Provides: php-pspell
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-pspell_8.2.36-2001~buster40_amd64.deb
-Size: 8860
-SHA256: a45e280bbb454dab4639fef39d6125e2e5feffdc091a8bfe1f32ad09585f5485
-SHA1: e4feb0d7b9af36f3c126743fcf69aeaced200194
-MD5sum: 6a6e4fe680a0ed240e82dc9b844d7473
+Filename: pool/main/p/php8.2/php8.2-pspell_8.2.37-1001~buster50186694120_amd64.deb
+Size: 8696
+SHA256: 0ef98167445f3fd6d08a0360bd5f1a7cd1d972ac5de76228f5538474ee646671
+SHA1: 8ca726d02d9922bc302991972ce82d842cce2a00
+MD5sum: e373df5c54f162335bed79f92735d0d6
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
  .
@@ -9216,20 +9216,20 @@ Description: pspell module for PHP
 
 Package: php8.2-readline
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 64
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0), libncurses6 (>= 6), libtinfo6 (>= 6)
+Installed-Size: 63
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0), libncurses6 (>= 6), libtinfo6 (>= 6)
 Provides: php-readline
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-readline_8.2.36-2001~buster40_amd64.deb
-Size: 12664
-SHA256: b0c2fb57d096a99a0fee0170cdffe49d9ccb95e26580c9e4195a4efe28bf2e02
-SHA1: 85f57a68906454dbf089a1fdcee7091f81959bf1
-MD5sum: c55d93b52223a1d4101d1297ec8ab394
+Filename: pool/main/p/php8.2/php8.2-readline_8.2.37-1001~buster50186694120_amd64.deb
+Size: 12488
+SHA256: 431c3af66bd8d405cf7047b560b4faf7c01191fe840a39dd2ed108a53e8aabe4
+SHA1: ecf4ee99f5ce6d85b67c744798ba45228d9c9f1a
+MD5sum: e5ef0c3cfd2d21660b011e7fc72e8ec1
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
  .
@@ -9239,21 +9239,21 @@ Description: readline module for PHP
 
 Package: php8.2-snmp
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 92
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg), libssl1.1 (>= 1.1.0)
+Installed-Size: 91
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg), libssl1.1 (>= 1.1.0)
 Recommends: snmp
 Provides: php-snmp
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-snmp_8.2.36-2001~buster40_amd64.deb
-Size: 21932
-SHA256: e9bc0622d1246a403d2880b2f48d84b7709f82f12651f1963f3c7c5e64b357f9
-SHA1: f3f0dc0ea8abca8e27df4e819e1d7f6904466710
-MD5sum: 5fa99affcdb7dfc35281a56c77b94e7a
+Filename: pool/main/p/php8.2/php8.2-snmp_8.2.37-1001~buster50186694120_amd64.deb
+Size: 21736
+SHA256: 883ce77f5872254a4d9f4f0472fe0f2b2ad46b71b9d4fd7f41bc8669bfe1cc51
+SHA1: 082e28621d7e0e91aa5c0fd9e920c22ed4a5ac37
+MD5sum: 35d22355d9b3e73fc0934cce2e235538
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
  .
@@ -9263,20 +9263,20 @@ Description: SNMP module for PHP
 
 Package: php8.2-soap
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 364
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Installed-Size: 363
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libxml2 (>= 2.7.4)
 Provides: php-soap
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-soap_8.2.36-2001~buster40_amd64.deb
-Size: 124880
-SHA256: 2be9450dea51d7662f5251009191053a32185746bd9507457196746faf8bbb03
-SHA1: dad6a8f4cd540a7728fbb71028c2e8be02fd04bb
-MD5sum: 52018114c71d476eb20db30068a2b6d2
+Filename: pool/main/p/php8.2/php8.2-soap_8.2.37-1001~buster50186694120_amd64.deb
+Size: 125316
+SHA256: 5d0907364b9e366bfbdb49be2c97567cda7c3e022de0dba3cbe8857f3bf6cbe0
+SHA1: 63a284efab7b64293633cdc5fb7e219eb2c171aa
+MD5sum: 6d4267669a74e666927e935a0980e134
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
  .
@@ -9286,20 +9286,20 @@ Description: SOAP module for PHP
 
 Package: php8.2-sqlite3
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 140
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Installed-Size: 139
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
 Provides: php-pdo-sqlite, php-sqlite3, php8.2-pdo-sqlite
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-sqlite3_8.2.36-2001~buster40_amd64.deb
-Size: 30560
-SHA256: 4bc28c3f957e5abd03b9665a16c1165bba698727b43c77e884fce4843ce401f0
-SHA1: c0596192ac2c4ebb4a619907e5db2ac91eeb8601
-MD5sum: 86544ef7350161351180470f53941ccd
+Filename: pool/main/p/php8.2/php8.2-sqlite3_8.2.37-1001~buster50186694120_amd64.deb
+Size: 30500
+SHA256: 5ab649239fe6b21d7f5bce515779b570b30208ec7acb630eaa662d7fa5d0303c
+SHA1: c1bda493a4143d0069c77966b6e2b9bc65c8515b
+MD5sum: c5cd1074162d7e42465b56663af23bf7
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
  .
@@ -9309,20 +9309,20 @@ Description: SQLite3 module for PHP
 
 Package: php8.2-sybase
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 60
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Installed-Size: 59
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libsybdb5 (>= 0.63)
 Provides: php-pdo-dblib, php8.2-pdo-dblib
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-sybase_8.2.36-2001~buster40_amd64.deb
-Size: 12032
-SHA256: 673fe61148f8abe60be763501a0fcfb66138edb411717135bb3756c9b8aae18e
-SHA1: 2c7c1b76c0c44157eb5cb934f2173211f25f800c
-MD5sum: 2fdf26c7bffffef0bcb492c4c2e999ef
+Filename: pool/main/p/php8.2/php8.2-sybase_8.2.37-1001~buster50186694120_amd64.deb
+Size: 11844
+SHA256: 893930cd9db5b7fcce5ac41de65803ffebc66485c0344c392ef0ac992d43dfdf
+SHA1: cd059e011bcdbc03241db6ad125d91029f937d7f
+MD5sum: 884c72624babbea6873f2e34ffe55652
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
  .
@@ -9332,20 +9332,20 @@ Description: Sybase module for PHP
 
 Package: php8.2-tidy
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 92
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Installed-Size: 91
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
 Provides: php-tidy
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-tidy_8.2.36-2001~buster40_amd64.deb
-Size: 18960
-SHA256: d52dbb5136f7a668f0f522aee48a0a61dbb671de55d3922807aaffb2659e9364
-SHA1: 2668b490389aaa2f15d507cfe61732b0bdf82fe9
-MD5sum: 87ae1e8f3018975349aa46e1c6564a6e
+Filename: pool/main/p/php8.2/php8.2-tidy_8.2.37-1001~buster50186694120_amd64.deb
+Size: 18800
+SHA256: ef1e87e6c6aca0c321fb74964eb8dadc50c4bc4a4ef2cef884400d13721a88c1
+SHA1: 4d8a8ecbbb936d8adee940e251cc68914d0819c1
+MD5sum: 171f5d7d4d4a173f3b689c59264f68cb
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
  .
@@ -9355,22 +9355,22 @@ Description: tidy module for PHP
 
 Package: php8.2-xml
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 477
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php8.2-xsl (<< 7.0.3-6~)
 Replaces: php8.2-xsl (<< 7.0.3-6~)
 Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php8.2-dom, php8.2-simplexml, php8.2-xmlreader, php8.2-xmlwriter, php8.2-xsl
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-xml_8.2.36-2001~buster40_amd64.deb
-Size: 112768
-SHA256: dfdef91d32d57fa3e940dec38fdbd05433038a3f52d78bee81b948bf3e015f2c
-SHA1: c1f5a8d10cc0e28bd1a8c17618467baa099b3b2f
-MD5sum: 0d1a6b9fe0e5e67f57f55dd873e9e8d1
+Filename: pool/main/p/php8.2/php8.2-xml_8.2.37-1001~buster50186694120_amd64.deb
+Size: 113068
+SHA256: 9e782f5d1d1f68636d7ded74d6a51e87426fc3ab98804f81702f0ec9491abbaa
+SHA1: 46b39d3130b569f3cd8abdad9d9e076d8d018e08
+MD5sum: afd0aa9c72a4a3c9a7490804b72ec4a9
 Description: DOM, SimpleXML, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
  .
@@ -9380,39 +9380,39 @@ Description: DOM, SimpleXML, XML, and XSL module for PHP
 
 Package: php8.2-xsl
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: all
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 87
+Installed-Size: 88
 Depends: php8.2-common, php8.2-xml
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-xsl_8.2.36-2001~buster40_all.deb
-Size: 55384
-SHA256: 50913947073a974025a6319f6e8dd938578ba894241bbd21bec50ae8e22a2d72
-SHA1: 1093c00762316110219aa87528b4fc437ecd6ee8
-MD5sum: 9f2efa9a73ddde2100142c811d64258c
+Filename: pool/main/p/php8.2/php8.2-xsl_8.2.37-1001~buster50186694120_all.deb
+Size: 56968
+SHA256: 51d35d6b892e52832c79ea191c36e97df6171198e4cddc5783b1288709f46c64
+SHA1: 34608d2cd578bf5d0dcfefa4f8a7f05693678072
+MD5sum: 630e89c37211267c7fe80b9a829445b4
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
  removed.
 
 Package: php8.2-zip
 Source: php8.2
-Version: 8.2.36-2001~buster40
+Version: 8.2.37-1001~buster50186694120
 Architecture: amd64
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 116
-Depends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.36-2001~buster40), libc6 (>= 2.27), libzip4 (>= 1.3.2)
+Installed-Size: 115
+Depends: php-common (>= 2:103~), ucf, php8.2-common (= 8.2.37-1001~buster50186694120), libc6 (>= 2.27), libzip4 (>= 1.3.2)
 Provides: php-zip
-Homepage: http://www.php.net/
+Homepage: https://www.php.net/
 Priority: optional
 Section: php
-Filename: pool/main/p/php8.2/php8.2-zip_8.2.36-2001~buster40_amd64.deb
-Size: 25416
-SHA256: 4d68181336b18cd1d4deafac5308d1bce73f7a3efd76b81142943b2eb1baca73
-SHA1: 32d54f2909711080deb5fa9bfdd615cd070cd64e
-MD5sum: 645e56c63a8a82624be995548ae4075e
+Filename: pool/main/p/php8.2/php8.2-zip_8.2.37-1001~buster50186694120_amd64.deb
+Size: 25288
+SHA256: fad8ebeb3a6f9796e52759e21bcc8cbeb9020e1a318132ce82d806474bec4f97
+SHA1: f33acf39291e26436d232351055d019553b6434a
+MD5sum: be95a604f145779af2268012ac0a045b
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
  .
