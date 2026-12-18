@@ -1,17 +1,17 @@
 Codename: bullseye
-Date: Thu, 17 Dec 2026 23:48:10 UTC
+Date: Fri, 18 Dec 2026 00:08:13 UTC
 Architectures: amd64
 Components: main
 Description: greensec/php-build
 MD5Sum:
- 33990ff78bef93cfeefa1712094259ae 553214 main/binary-amd64/Packages
- c5602640983b98895336126c75acb97d 89106 main/binary-amd64/Packages.gz
+ 38eea68ad80bc0f0c9007ce6ddda75aa 554229 main/binary-amd64/Packages
+ e72c787954c206808e1b99d6ae7173af 89097 main/binary-amd64/Packages.gz
  c6ae360c4aadc68d3088ffb3af10b507 68 main/binary-amd64/Release
 SHA1:
- db02dbe76fa72941c09750f01c12ef0eb2c3a86f 553214 main/binary-amd64/Packages
- 53789e91b533005c78587f7719aa195a4d6cc78e 89106 main/binary-amd64/Packages.gz
+ 90f61f83658caae0515ec8269a7adc4b32deed6c 554229 main/binary-amd64/Packages
+ 235a00572de65365f5e5243c1fd23f1ce1b5b2f0 89097 main/binary-amd64/Packages.gz
  ebefbce4f10dd822911a8f92724248d7d306b445 68 main/binary-amd64/Release
 SHA256:
- d64c71ad39fa1aa90509842d8e321472cebe9792cab3c2aa384ef6ac2cfe7eb4 553214 main/binary-amd64/Packages
- 3e542578bd5f21028df3049f8b419dc2f39d9348e207f5a6755457bb20c4216e 89106 main/binary-amd64/Packages.gz
+ 501e9900edecc6fe44373c9943c939ad228cc0aaf4ab49a8a255e6908beac060 554229 main/binary-amd64/Packages
+ a1c7abf40321cb05d862c3404ace908485db531aa8e553ec24816e08d9252eb9 89097 main/binary-amd64/Packages.gz
  c26d10b961eeda41e21dcb5126caaaefdc4d4289a635d2adc63ac2fefb8150a5 68 main/binary-amd64/Release
