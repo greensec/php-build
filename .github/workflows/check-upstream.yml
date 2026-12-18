@@ -54,7 +54,7 @@ jobs:
             echo "rc=$rc"
           } >>"$GITHUB_OUTPUT"
         env:
-          DISTS: bullseye buster
+          DISTS: bullseye buster noble
 
   build:
     needs: check

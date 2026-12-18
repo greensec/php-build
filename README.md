@@ -1,8 +1,8 @@
 # php-build
 
 PHP packages for suites [sury](https://packages.sury.org/php/) stopped
-building (currently: **Debian buster + bullseye, amd64**), published as
-an apt repository via GitHub Pages:
+building (currently: **Debian buster + bullseye, Ubuntu noble, amd64**),
+published as an apt repository via GitHub Pages:
 
 ```
 deb [signed-by=/usr/share/keyrings/greensec-php-build.key arch=amd64] \
@@ -12,9 +12,9 @@ deb [signed-by=/usr/share/keyrings/greensec-php-build.key arch=amd64] \
 `./add-repository.sh` on a host wires it up (or let the ansible
 `repositories` role manage it).
 
-## Freexian Extended LTS required
+## Freexian Extended LTS required (Debian only)
 
-Both dists are EOL - Debian publishes no more security updates for them.
+The Debian dists are EOL - Debian publishes no more security updates for them.
 Our builds link against the libraries from
 [Freexian Extended LTS](https://www.freexian.com/lts/extended/) (`o=Freexian`
 variants take precedence over the frozen archive ones), so hosts **must
@@ -30,6 +30,8 @@ echo "deb [signed-by=/usr/share/keyrings/freexian-elts.gpg] \
 ```
 
 `./add-repository.sh` sets this up automatically alongside our repo.
+Ubuntu noble is still a supported LTS - its own `-security` updates cover
+the base system, so no ELTS repo is configured there.
 
 ## How it works
 
@@ -54,9 +56,10 @@ which still serves the last builds.
 
 GitHub Actions → `build php packages` → pick branch + dist, tick
 `release` to publish to gh-pages. Choosing `all` fans out to one matrix
-job per `phpnet` branch from `conf/branches.map`; choosing `both` as the
-dist includes bullseye and buster (all serialized on the runner).
-Artifact-only runs leave the .debs as a workflow artifact.
+job per `phpnet` branch from `conf/branches.map`; choosing `all` (or
+`both`) as the dist includes every suite in `conf/dists.map` (all
+serialized on the runner). Artifact-only runs leave the .debs as a
+workflow artifact.
 
 The runner's uplink is slow, so downloaded debs and repo indices persist
 in the actions cache (`cache/apt/<dist>/`) across runs. For heavier reuse
@@ -74,15 +77,15 @@ Locally:
 ```sh
 docker build -f docker/Dockerfile.bullseye -t php-build-bullseye .
 docker run --rm -v "$PWD:/php-build" -e PHP_BRANCH=8.2 -e DIST=bullseye php-build-bullseye
-# (docker/Dockerfile.buster + DIST=buster for buster)
+# (docker/Dockerfile.<dist> + DIST=<dist> for buster/noble)
 # or directly on a matching host:
 PHP_BRANCH=8.2 DIST=bullseye ./scripts/build.sh
 ```
 
-`check-upstream.sh` (daily cron workflow) compares php.net with both
+`check-upstream.sh` (daily cron workflow) compares php.net with all
 published suites. When a `phpnet` branch is behind and sury's source
 repository already carries the matching upstream release, the workflow
-automatically builds exactly those branches for bullseye + buster and
+automatically builds exactly those branches for every suite and
 publishes them. If php.net is ahead but sury has not packaged the release
 yet, the run reports `WAIT-SURY` and retries on the next schedule instead
 of wasting a build that would still produce the old version.

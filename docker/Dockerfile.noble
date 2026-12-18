@@ -1,0 +1,10 @@
+# Local build environment for php-build (CI uses ubuntu:<dist> directly).
+FROM ubuntu:noble
+
+RUN apt-get update -qq && apt-get install -y --no-install-recommends \
+    build-essential devscripts quilt dpkg-dev equivs ca-certificates \
+    curl xz-utils git gnupg rsync locales-all tzdata \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /php-build
+ENTRYPOINT ["./scripts/build.sh"]

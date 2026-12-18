@@ -23,14 +23,16 @@ on:
           - '7.0'
           - '5.6'
       dist:
-        description: 'Target suite'
+        description: 'Target suite ("all"/"both" = every suite in conf/dists.map)'
         type: choice
         required: true
         default: 'bullseye'
         options:
           - 'bullseye'
           - 'buster'
+          - 'noble'
           - 'both'
+          - 'all'
       release:
         description: 'publish to apt repository'
         type: boolean
@@ -43,7 +45,7 @@ on:
         type: string
         required: true
       dist:
-        description: 'bullseye, buster, or both'
+        description: 'suite name(s), "all"/"both", or a comma-separated list'
         type: string
         required: true
       release:
@@ -63,6 +65,7 @@ jobs:
     outputs:
       branches: ${{ steps.list.outputs.branches }}
       dists: ${{ steps.list.outputs.dists }}
+      images: ${{ steps.list.outputs.images }}
     steps:
       - uses: actions/checkout@v7
       - id: list
@@ -91,9 +94,11 @@ jobs:
             fi
           done </tmp/branches.txt
 
+          awk '$1 !~ /^#/ && NF {print $1, $2}' conf/dists.map \
+            >/tmp/dists-map.txt
           case "$DIST_INPUT" in
             both|all)
-              printf 'bullseye\nbuster\n' >/tmp/dists.txt
+              awk '{print $1}' /tmp/dists-map.txt >/tmp/dists.txt
               ;;
             *)
               printf '%s\n' "$DIST_INPUT" | tr ',' '\n' \
@@ -102,21 +107,21 @@ jobs:
               ;;
           esac
           while read -r dist; do
-            case "$dist" in
-              bullseye|buster) ;;
-              *)
-                echo "ERROR: unknown dist '$dist'" >&2
-                exit 1
-                ;;
-            esac
+            if ! awk -v d="$dist" '$1 == d {found=1} END {exit !found}' /tmp/dists-map.txt; then
+              echo "ERROR: unknown dist '$dist'" >&2
+              exit 1
+            fi
           done </tmp/dists.txt
 
           jq -R . /tmp/branches.txt | jq -sc . >/tmp/branches.json
           jq -R . /tmp/dists.txt | jq -sc . >/tmp/dists.json
+          jq -Rn '[inputs|select(length>0)|split(" ")|{(.[0]):.[1]}]|add' \
+            /tmp/dists-map.txt >/tmp/images.json
           echo "branches: $(jq -c . /tmp/branches.json)"
           echo "dists: $(jq -c . /tmp/dists.json)"
           echo "branches=$(jq -c . /tmp/branches.json)" >>"$GITHUB_OUTPUT"
           echo "dists=$(jq -c . /tmp/dists.json)" >>"$GITHUB_OUTPUT"
+          echo "images=$(jq -c . /tmp/images.json)" >>"$GITHUB_OUTPUT"
 
   build:
     needs: branches
@@ -137,7 +142,7 @@ jobs:
       cancel-in-progress: false
     runs-on: [self-hosted, linux, x64]
     container:
-      image: "debian:${{ matrix.dist }}"
+      image: "${{ fromJSON(needs.branches.outputs.images)[matrix.dist] }}"
       # tmpfs workdir for the build tree (runner has 125G RAM)
       options: --shm-size=32g
     steps:
@@ -234,12 +239,20 @@ jobs:
           path: out/buster
           merge-multiple: true
 
+      - name: Download noble packages
+        if: contains(needs.branches.outputs.dists, 'noble')
+        uses: actions/download-artifact@v7
+        with:
+          pattern: "php*-noble"
+          path: out/noble
+          merge-multiple: true
+
       - name: Count downloaded packages
         id: debs
         run: |
           set -euo pipefail
           shopt -s nullglob
-          for d in bullseye buster; do
+          for d in bullseye buster noble; do
             f=(out/$d/*.deb)
             echo "$d: ${#f[@]} debs"
             echo "$d=${#f[@]}" >>"$GITHUB_OUTPUT"
@@ -269,6 +282,21 @@ jobs:
           repo_supported_version: buster
           file: |
             ./out/buster/*.deb
+          version_by_filename: true
+          private_key: ${{ secrets.APT_SIGNING_KEY }}
+          public_key: ${{ vars.APT_PUBLIC_KEY }}
+          key_passphrase: ""
+          skip_duplicates: true
+
+      - name: Publish noble to gh-pages apt repo
+        if: steps.debs.outputs.noble != '0'
+        uses: smeinecke/apt-repo-action@v2.3.0
+        with:
+          github_token: ${{ github.token }}
+          repo_supported_arch: amd64
+          repo_supported_version: noble
+          file: |
+            ./out/noble/*.deb
           version_by_filename: true
           private_key: ${{ secrets.APT_SIGNING_KEY }}
           public_key: ${{ vars.APT_PUBLIC_KEY }}

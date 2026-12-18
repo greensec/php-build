@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Build php<BRANCH> packages for Debian <DIST> (runs in a debian:<DIST>
-# container in CI; works locally on a matching host too).
+# Build php<BRANCH> packages for <DIST> (runs in the suite's container in
+# CI - debian:<DIST> or ubuntu:<DIST>; works locally on a matching host
+# too).
 #
 # Required env:
 #   PHP_BRANCH   e.g. 8.2
@@ -172,7 +173,10 @@ esac
 # mirror pool that outrank the distro). Building against them would leak
 # Depends: entries (e.g. libpcre2-8-0 >= 10.38) that plain DIST cannot
 # satisfy, so pin them to the distro version. Priority 1001 also permits the
-# downgrade if they get installed by a build-dep first.
+# downgrade if they get installed by a build-dep first. Only relevant on the
+# Debian EOL dists - noble gets neither a sury binary repo nor Freexian.
+case "$DIST" in
+    buster|bullseye)
 cat >/etc/apt/preferences.d/php-build-distro-libs.pref <<'EOF'
 Package: libpcre2-8-0 libpcre2-16-0 libpcre2-32-0 libpcre2-posix2 libpcre2-dev libpcre3 libpcre3-dev libpcre16-3 libpcre32-3 libpcrecpp0v5 libgd3 libgd-dev libxml2 libxml2-dev libxml2-utils
 Pin: release o=Debian
@@ -184,12 +188,19 @@ Package: libpcre2-8-0 libpcre2-16-0 libpcre2-32-0 libpcre2-posix2 libpcre2-dev l
 Pin: release o=Freexian
 Pin-Priority: 1001
 EOF
+        ;;
+esac
 
 # route HTTPS repo payloads through the caching proxy as well: the
-# HTTPS/// prefix makes apt-cacher-ng fetch over TLS and cache the body
+# HTTPS/// prefix makes apt-cacher-ng fetch over TLS and cache the body.
+# ubuntu images use deb822 .sources (no top-level sources.list) - rewrite
+# whatever source files exist.
 if [ -n "$APT_PROXY" ]; then
-    sed -i -e "s|https://|${APT_PROXY}/HTTPS///|g" \
-        /etc/apt/sources.list /etc/apt/sources.list.d/*.list
+    for sf in /etc/apt/sources.list /etc/apt/sources.list.d/*.list \
+            /etc/apt/sources.list.d/*.sources; do
+        [ -f "$sf" ] || continue
+        sed -i -e "s|https://|${APT_PROXY}/HTTPS///|g" "$sf"
+    done
 fi
 apt-get update -qq
 

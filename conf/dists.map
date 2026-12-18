@@ -1,0 +1,10 @@
+# Target suite -> container image for the build job
+#
+# The workflow validates `dist` inputs and picks the container image
+# from this file; build.sh keys EOL handling off the suite name.
+#
+# bullseye/buster  Debian EOL - archive.debian.org + Freexian ELTS
+# noble            Ubuntu 24.04 LTS - archive.ubuntu.com (deb822 sources)
+bullseye    debian:bullseye
+buster      debian:buster
+noble       ubuntu:noble
