@@ -119,8 +119,8 @@ mkdir -p "$CCACHE_DIR"
 # key/tarball fetches hit the runner's slow uplink - retry transient
 # connection failures instead of dying on the first packet loss
 fetch() { # url out
-    local n
-    for n in 1 2 3 4 5; do
+    local _
+    for _ in 1 2 3 4 5; do
         curl -fsSL "$1" -o "$2" && return 0
         sleep 5
     done

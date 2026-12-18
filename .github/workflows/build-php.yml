@@ -211,13 +211,85 @@ jobs:
           name: "php${{ matrix.php_branch }}-${{ matrix.dist }}"
           path: ./out/*.deb
 
+  # Smoke-test every built cell in a clean suite container before the debs
+  # get anywhere near the apt repo: install all produced packages, then
+  # check the runtime (version, extensions, SAPIs). Only cells that pass
+  # re-upload their debs as tested-* artifacts - a failed build or test
+  # cell simply produces no tested artifact, so publish skips it.
+  test:
+    needs: [branches, build]
+    if: always() && needs.build.result != 'cancelled'
+    name: "test php${{ matrix.php_branch }} for ${{ matrix.dist }}"
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        php_branch: ${{ fromJSON(needs.branches.outputs.branches) }}
+        dist: ${{ fromJSON(needs.branches.outputs.dists) }}
+    # serialize with builds and the publish job (one box, shared artifacts)
+    concurrency:
+      group: php-build
+      cancel-in-progress: false
+    runs-on: [self-hosted, linux, x64]
+    container:
+      image: "${{ fromJSON(needs.branches.outputs.images)[matrix.dist] }}"
+    steps:
+      - name: Point EOL suites at archive.debian.org
+        if: matrix.dist == 'bullseye' || matrix.dist == 'buster'
+        run: |
+          sed -i -e '/${{ matrix.dist }}-updates/d' \
+              -e 's|deb\.debian\.org/debian-security|archive.debian.org/debian-security|g' \
+              -e 's|deb\.debian\.org/debian|archive.debian.org/debian|g' \
+              -e 's|security\.debian\.org/debian-security|archive.debian.org/debian-security|g' \
+              /etc/apt/sources.list
+          if [ "${{ matrix.dist }}" = bullseye ]; then
+            sed -i '/bullseye-backports/d' /etc/apt/sources.list
+          fi
+
+      - name: Install git for checkout
+        run: apt-get update -qq && apt-get install -y --no-install-recommends git ca-certificates
+
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Download built packages
+        id: debs
+        continue-on-error: true
+        uses: actions/download-artifact@v7
+        with:
+          name: "php${{ matrix.php_branch }}-${{ matrix.dist }}"
+          path: out/
+
+      - name: Note skipped cells
+        if: steps.debs.outcome != 'success'
+        run: |
+          echo "::warning::no artifact for php${{ matrix.php_branch }}-${{ matrix.dist }} (build cell failed) - nothing to test"
+
+      - name: Smoke-test installed packages
+        if: steps.debs.outcome == 'success'
+        run: ./scripts/test-debs.sh
+        env:
+          PHP_BRANCH: ${{ matrix.php_branch }}
+          DIST: ${{ matrix.dist }}
+          # optional apt caching proxy for the runner's slow uplink
+          APT_PROXY: ${{ vars.APT_PROXY }}
+
+      - name: Upload tested packages
+        if: steps.debs.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: "tested-php${{ matrix.php_branch }}-${{ matrix.dist }}"
+          path: ./out/*.deb
+
   # Publishing runs on GitHub-hosted runners: apt-repo-action clones the full
   # gh-pages repo and the self-hosted box's uplink is the bottleneck. The
   # shared php-build concurrency group keeps repo pushes serialized with the
   # builds (a publish occupies the group until done, like the old in-job step).
+  # Only tested-* artifacts are downloaded, so a cell whose build or smoke
+  # test failed can never reach the repository.
   publish:
-    needs: [branches, build]
-    if: always() && inputs.release == true && needs.build.result != 'cancelled'
+    needs: [branches, build, test]
+    if: always() && inputs.release == true && needs.build.result != 'cancelled' && needs.test.result != 'cancelled'
     runs-on: ubuntu-latest
     concurrency:
       group: php-build
@@ -227,7 +299,7 @@ jobs:
         if: contains(needs.branches.outputs.dists, 'bullseye')
         uses: actions/download-artifact@v7
         with:
-          pattern: "php*-bullseye"
+          pattern: "tested-php*-bullseye"
           path: out/bullseye
           merge-multiple: true
 
@@ -235,7 +307,7 @@ jobs:
         if: contains(needs.branches.outputs.dists, 'buster')
         uses: actions/download-artifact@v7
         with:
-          pattern: "php*-buster"
+          pattern: "tested-php*-buster"
           path: out/buster
           merge-multiple: true
 
@@ -243,7 +315,7 @@ jobs:
         if: contains(needs.branches.outputs.dists, 'noble')
         uses: actions/download-artifact@v7
         with:
-          pattern: "php*-noble"
+          pattern: "tested-php*-noble"
           path: out/noble
           merge-multiple: true
 

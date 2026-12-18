@@ -61,6 +61,24 @@ job per `phpnet` branch from `conf/branches.map`; choosing `all` (or
 serialized on the runner). Artifact-only runs leave the .debs as a
 workflow artifact.
 
+Every built cell is then smoke-tested in a clean suite container:
+`scripts/test-debs.sh` installs all produced packages (resolving deps
+against the dist + Freexian ELTS like a real host) and checks the
+runtime - version/`~<dist>` marker, clean module startup, every
+`mods-available` extension loading, script execution, and each
+installed SAPI (`cli`, `cgi`, `fpm -t`, `phpdbg`). Only cells that pass
+re-upload their debs as `tested-*` artifacts, which is all the publish
+job sees - a failed build or test publishes nothing for that cell.
+Local equivalent:
+
+```sh
+docker run --rm -v "$PWD:/php-build" -e PHP_BRANCH=8.2 -e DIST=bullseye \
+    debian:bullseye /php-build/scripts/test-debs.sh
+```
+
+The `ci` workflow runs cheap checks on every push/PR: bash syntax,
+shellcheck, and validation of `conf/*.map` and the workflow YAML.
+
 The runner's uplink is slow, so downloaded debs and repo indices persist
 in the actions cache (`cache/apt/<dist>/`) across runs. For heavier reuse
 set the repo variable `APT_PROXY` (e.g. `http://192.168.1.5:3142` for an
