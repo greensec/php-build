@@ -257,7 +257,7 @@ jobs:
       - name: Download built packages
         id: debs
         continue-on-error: true
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: "php${{ matrix.php_branch }}-${{ matrix.dist }}"
           path: out/
@@ -299,7 +299,7 @@ jobs:
     steps:
       - name: Download bullseye packages
         if: contains(needs.branches.outputs.dists, 'bullseye')
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: "tested-php*-bullseye"
           path: out/bullseye
@@ -307,7 +307,7 @@ jobs:
 
       - name: Download buster packages
         if: contains(needs.branches.outputs.dists, 'buster')
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: "tested-php*-buster"
           path: out/buster
@@ -315,7 +315,7 @@ jobs:
 
       - name: Download noble packages
         if: contains(needs.branches.outputs.dists, 'noble')
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: "tested-php*-noble"
           path: out/noble
