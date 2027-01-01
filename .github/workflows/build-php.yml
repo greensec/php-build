@@ -334,7 +334,7 @@ jobs:
 
       - name: Publish bullseye to gh-pages apt repo
         if: steps.debs.outputs.bullseye != '0'
-        uses: smeinecke/apt-repo-action@v2.3.0
+        uses: smeinecke/apt-repo-action@v2.3.1
         with:
           github_token: ${{ github.token }}
           repo_supported_arch: amd64
@@ -349,7 +349,7 @@ jobs:
 
       - name: Publish buster to gh-pages apt repo
         if: steps.debs.outputs.buster != '0'
-        uses: smeinecke/apt-repo-action@v2.3.0
+        uses: smeinecke/apt-repo-action@v2.3.1
         with:
           github_token: ${{ github.token }}
           repo_supported_arch: amd64
@@ -364,7 +364,7 @@ jobs:
 
       - name: Publish noble to gh-pages apt repo
         if: steps.debs.outputs.noble != '0'
-        uses: smeinecke/apt-repo-action@v2.3.0
+        uses: smeinecke/apt-repo-action@v2.3.1
         with:
           github_token: ${{ github.token }}
           repo_supported_arch: amd64
